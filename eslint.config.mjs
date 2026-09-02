@@ -35,6 +35,7 @@ export default defineConfig([
     },
     files: ["**/*.vue"],
     ignores: ["dist/*"],
+    ignores: ["docs/*"],
   },
   {
     rules: {
@@ -46,5 +47,6 @@ export default defineConfig([
     },
     files: ["**/*.{js,mjs,jsx}"],
     ignores: ["dist/*"],
+    ignores: ["docs/*/**"],
   },
 ])
