@@ -12,6 +12,8 @@ export default defineConfig([
     "styleguide/**/*",
     "test-results/**/*",
     ".devbox/**/*",
+    "docs/.vitepress/cache/**/*",
+    "docs/.vitepress/dist/**/*",
   ]),
   pluginVue.configs["flat/essential"],
   pluginPrettier,
@@ -34,8 +36,6 @@ export default defineConfig([
       "prefer-const": "error",
     },
     files: ["**/*.vue"],
-    ignores: ["dist/*"],
-    ignores: ["docs/*"],
   },
   {
     rules: {
@@ -45,8 +45,12 @@ export default defineConfig([
       "vue/no-deprecated-v-on-native-modifier": process.env.NODE_ENV === "production" ? "warn" : 1,
       "prefer-const": "error",
     },
+<<<<<<< HEAD
     files: ["**/*.{js,mjs,jsx}"],
     ignores: ["dist/*"],
     ignores: ["docs/*/**"],
+=======
+    files: ["**/*.(m)js?(x)"],
+>>>>>>> 0459469d (Update lint-staged.config.js to receive only the stage files)
   },
 ])
