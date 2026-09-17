@@ -80,8 +80,8 @@ const source = ref(props.src)
 </script>
 
 <style lang="scss" scoped>
-@use "../assets/styles/spacing.scss" as *;
-@use "../assets/styles/mixins.scss" as *;
+@use "/src/assets/styles/spacing.scss" as *;
+@use "/src/assets/styles/mixins.scss" as *;
 
 .lux-media-image {
   --lux-stack-space: var(--space-base);
