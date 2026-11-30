@@ -1,5 +1,8 @@
 <template>
-  <div class="lux-media-image" :class="[height, { 'lux-default-thumbnail': !source }]">
+  <div
+    class="lux-media-image lux-stack lux-reset"
+    :class="[height, { 'lux-default-thumbnail': !source }]"
+  >
     <img
       v-if="source"
       @error="source = null"
@@ -77,12 +80,10 @@ const source = ref(props.src)
 </script>
 
 <style lang="scss" scoped>
-@use "/src/assets/styles/spacing.scss" as *;
 @use "/src/assets/styles/mixins.scss" as *;
 
 .lux-media-image {
-  @include reset;
-  @include stack-space(var(--space-base));
+  --lux-stack-space: var(--space-base);
   font-family: var(--font-family-text);
   line-height: var(--line-height-base);
   color: var(--color-rich-black);

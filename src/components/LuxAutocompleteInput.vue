@@ -1,5 +1,5 @@
 <template>
-  <div class="lux-autocomplete" ref="root">
+  <div class="lux-autocomplete lux-stack" ref="root">
     <label v-if="label" :class="{ 'lux-hidden': hideLabel }" :for="displayInputDomId">{{
       label
     }}</label>
@@ -308,7 +308,6 @@ $color-placeholder: tint($color-grayscale, 50%);
   display: flex;
   flex-direction: column;
   gap: var(--space-x-small);
-  @include stack-space($space-small);
   font-weight: var(--font-weight-regular);
   font-family: var(--font-family-text);
   font-size: var(--font-size-base);

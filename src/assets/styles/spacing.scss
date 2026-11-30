@@ -7,7 +7,6 @@ $spacing-ratio: 1.7;
 /*
   INSET-SPACE: For interface containers.
   INSET-SQUISH-SPACE: For buttons, form elements, cells.
-  STACK-SPACE: For vertically stacked content.
   INLINE-SPACE: For things displayed inline.
 */
 
@@ -24,17 +23,6 @@ $spacing-ratio: 1.7;
 @mixin inset-squish-space($value) {
   padding: math.round(calc($value / $spacing-ratio) - 1px) $value
     math.round(calc($value / $spacing-ratio));
-}
-
-// Create stack-space
-//
-// @param  {Number} stack-space to set
-@mixin stack-space($value) {
-  margin-bottom: $value;
-
-  &:last-child {
-    margin-bottom: 0;
-  }
 }
 
 // Create inline-space

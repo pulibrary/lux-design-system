@@ -1,5 +1,5 @@
 <template>
-  <component :is="wrapper" class="lux-select">
+  <component :is="wrapper" class="lux-select lux-stack">
     <label v-if="label" :for="id" :class="{ 'lux-hidden': hideLabel }">{{ label }}</label>
 
     <select
@@ -192,7 +192,6 @@ defineExpose({ focusSelect })
 $color-placeholder: tint($color-grayscale, 50%);
 
 .lux-select {
-  @include stack-space($space-small);
   font-weight: var(--font-weight-regular);
   font-family: var(--font-family-text);
   font-size: var(--font-size-base);
@@ -208,7 +207,7 @@ $color-placeholder: tint($color-grayscale, 50%);
     display: block;
     font-size: var(--font-size-base);
     color: tint($color-rich-black, 20%);
-    @include stack-space($space-x-small);
+    margin-bottom: var(--space-x-small);
     line-height: 1;
   }
   .lux-error {

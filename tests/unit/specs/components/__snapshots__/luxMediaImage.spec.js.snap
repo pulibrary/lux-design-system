@@ -2,7 +2,7 @@
 
 exports[`LuxMediaImage.vue > has the expected html structure 1`] = `
 <div
-  class="lux-media-image medium lux-default-thumbnail"
+  class="lux-media-image lux-stack lux-reset medium lux-default-thumbnail"
   data-v-327f7a2b=""
 >
   <div

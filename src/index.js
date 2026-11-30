@@ -9,6 +9,8 @@
 import * as components from "./components"
 import VCalendar from "v-calendar"
 import "v-calendar/style.css"
+import "./assets/styles/reset.css"
+import "./assets/styles/stack.css"
 import "./assets/styles/variables.css"
 
 export default {
