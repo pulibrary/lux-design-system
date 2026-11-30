@@ -1,5 +1,5 @@
 <template>
-  <nav v-if="type === 'links'" :class="['lux-nav', theme]">
+  <nav v-if="type === 'links'" :class="['lux-nav', 'lux-stack', theme]">
     <ul>
       <li v-for="(item, index) in menuItems" :key="index">
         <template v-if="item.children">
@@ -56,7 +56,7 @@
 
   <nav
     v-else-if="type === 'main-menu'"
-    :class="['lux-main-menu', theme]"
+    :class="['lux-main-menu', 'lux-stack', theme]"
     aria-label="Main Navigation"
   >
     <button
@@ -257,7 +257,6 @@ const vClickOutside = {
 </script>
 
 <style lang="scss" scoped>
-@use "/src/assets/styles/spacing.scss" as *;
 @use "/src/assets/styles/system.scss" as *;
 @use "/src/assets/styles/media_queries.scss" as mq;
 @use "/src/assets/styles/focus.scss" as *;
@@ -269,7 +268,7 @@ const vClickOutside = {
 }
 
 .lux-nav {
-  @include stack-space($space-base);
+  --lux-stack-space: var(--space-base);
   font-family: var(--font-family-text);
   font-size: var(--font-size-base);
   line-height: var(--line-height-base);
@@ -411,7 +410,7 @@ const vClickOutside = {
 }
 
 .lux-main-menu {
-  @include stack-space($space-base);
+  --lux-stack-space: var(--space-base);
   font-family: var(--font-family-text);
   font-size: var(--font-size-base);
   line-height: var(--line-height-base);

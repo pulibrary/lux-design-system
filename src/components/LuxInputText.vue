@@ -1,5 +1,5 @@
 <template>
-  <component :is="wrapper" class="lux-input" :class="{ 'lux-has-icon': icon }">
+  <component :is="wrapper" class="lux-input lux-stack" :class="{ 'lux-has-icon': icon }">
     <label v-if="label" :for="id" :class="{ 'lux-hidden': hideLabel }">{{ label }}</label>
     <div
       class="lux-input-field"
@@ -311,7 +311,6 @@ onMounted(async () => {
 $color-placeholder: tint(rgb(149, 156, 167), 50%);
 
 .lux-input {
-  @include stack-space(var(--space-small));
   font-weight: var(--font-weight-regular);
   font-family: var(--font-family-text);
   font-size: var(--font-size-base);
@@ -322,7 +321,7 @@ $color-placeholder: tint(rgb(149, 156, 167), 50%);
     display: block;
     font-size: var(--font-size-base);
     color: tint($color-rich-black, 20%);
-    @include stack-space(var(--space-x-small));
+    margin-bottom: var(--space-x-small);
 
     &.lux-hidden {
       @include visually-hidden;

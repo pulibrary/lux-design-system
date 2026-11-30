@@ -1,7 +1,7 @@
 <template>
   <component
     :is="props.level"
-    class="lux-heading"
+    class="lux-heading lux-stack lux-reset"
     :class="[{ 'lux-hidden': props.hidden }, props.size]"
   >
     <!-- @slot The text of your heading. -->
@@ -58,11 +58,9 @@ const props = defineProps({
 
 <style lang="scss">
 @use "/src/assets/styles/mixins.scss" as *;
-@use "/src/assets/styles/spacing.scss" as *;
 
 .lux-heading {
-  @include reset;
-  @include stack-space(var(--space-base));
+  --lux-stack-space: var(--space-base);
   font-family: var(--font-family-heading);
   line-height: var(--line-height-heading);
   color: var(--color-rich-black);

@@ -1,5 +1,5 @@
 <template>
-  <div :class="['lux-date-picker', size]">
+  <div :class="['lux-date-picker', 'lux-stack', size]">
     <DatePicker
       v-if="mode == 'single'"
       mode="single"
@@ -59,7 +59,7 @@
  * existing vCalendar functionality.
  */
 import { DatePicker } from "v-calendar"
-import { ref, watchEffect, computed } from "vue"
+import { ref, computed } from "vue"
 import LuxInputText from "./LuxInputText.vue"
 
 defineOptions({ name: "LuxDatePicker" })
@@ -291,12 +291,7 @@ function stringSeemsLikeDateRange(possibleRange) {
 }
 </script>
 
-<style lang="scss">
-@use "/src/assets/styles/spacing.scss" as *;
-.lux-date-picker {
-  @include stack-space(var(--space-small));
-}
-
+<style>
 .lux-input {
   display: flex;
   flex-wrap: wrap;

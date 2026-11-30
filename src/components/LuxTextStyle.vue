@@ -1,5 +1,8 @@
 <template>
-  <component :is="props.type" :class="['lux-text-style ', props.variation, props.color]">
+  <component
+    :is="props.type"
+    :class="['lux-text-style lux-stack lux-reset', props.variation, props.color]"
+  >
     <!-- @slot The text you'd like to style -->
     <slot />
   </component>
@@ -48,13 +51,10 @@ const props = defineProps({
 </script>
 
 <style lang="scss">
-@use "/src/assets/styles/spacing.scss" as *;
 @use "/src/assets/styles/system.scss" as *;
 $positive-text: #7cb518;
 
 .lux-text-style {
-  @include reset;
-  @include stack-space($space-small);
   color: var(--color-rich-black);
   font-family: var(--font-family-text);
   font-weight: var(--font-weight-regular);

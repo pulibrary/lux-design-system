@@ -2,7 +2,7 @@
 
 exports[`LuxMenuBar.vue > has the expected html structure 1`] = `
 <nav
-  class="lux-nav dark"
+  class="lux-nav lux-stack dark"
   data-v-f328bb9a=""
 >
   <ul

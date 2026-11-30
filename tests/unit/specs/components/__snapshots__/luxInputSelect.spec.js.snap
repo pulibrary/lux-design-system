@@ -2,7 +2,7 @@
 
 exports[`LuxInputSelect.vue > has the expected html structure 1`] = `
 <div
-  class="lux-select"
+  class="lux-select lux-stack"
   data-v-ea76d866=""
 >
   <!--v-if-->

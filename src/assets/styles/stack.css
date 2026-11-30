@@ -1,0 +1,9 @@
+/* Stack successive UI elements with this class vertically */
+.lux-stack {
+  --lux-stack-space: var(--space-small);
+  margin-bottom: var(--lux-stack-space) !important;
+
+    &:last-child {
+    margin-bottom: 0 !important;
+  }
+}

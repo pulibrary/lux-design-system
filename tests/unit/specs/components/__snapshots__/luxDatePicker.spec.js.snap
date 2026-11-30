@@ -2,12 +2,12 @@
 
 exports[`LuxDatePicker.vue > has the expected html structure 1`] = `
 <div
-  class="lux-date-picker medium"
+  class="lux-date-picker lux-stack medium"
 >
   
   
   <div
-    class="lux-input"
+    class="lux-input lux-stack"
     data-v-f2a652b7=""
   >
     <label
