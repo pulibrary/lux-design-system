@@ -85,6 +85,10 @@ const props = defineProps({
         },
         { text: "Privacy Notice", href: "https://www.princeton.edu/privacy-notice" },
         { text: "Accessibility Help", href: "https://accessibility.princeton.edu/help" },
+        {
+          text: "Diversity & Non-Discrimination",
+          href: "https://inclusive.princeton.edu/about/our-commitment-equal-opportunity-and-non-discrimination",
+        },
       ]
     },
   },
