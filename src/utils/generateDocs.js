@@ -53,13 +53,18 @@ export class DocsGenerator {
     if (!descriptor.scriptSetup) return
 
     const componentName = path.basename(filePath, ".vue")
-    const props = this.extractProps(descriptor.scriptSetup.content)
+    const scriptContent = descriptor.scriptSetup.content
+    const props = this.extractProps(scriptContent)
+    const events = this.extractEvents(scriptContent)
     const docsBlock = descriptor.customBlocks.find(block => block.type === "docs")
 
     const outputPath = this.getOutputPath(filePath, componentName)
     fs.mkdirSync(path.dirname(outputPath), { recursive: true })
 
-    fs.writeFileSync(outputPath, this.generateMarkdown(componentName, props, docsBlock?.content))
+    fs.writeFileSync(
+      outputPath,
+      this.generateMarkdown(componentName, props, events, docsBlock?.content)
+    )
   }
 
   getOutputPath(filePath, componentName) {
@@ -102,6 +107,61 @@ export class DocsGenerator {
     return propsObject.properties
       .filter(property => property.type === "ObjectProperty")
       .map(property => this.extractProp(property, scriptContent))
+  }
+
+  extractEvents(scriptContent) {
+    const events = this.findCallArgument(scriptContent, "defineEmits")
+
+    if (events === undefined) return []
+
+    if (events.type === "ArrayExpression") {
+      return events.elements
+        .filter(element => element && element.type === "StringLiteral")
+        .map(element => this.extractEvent(element, scriptContent))
+    }
+
+    if (events.type === "ObjectExpression") {
+      return events.properties
+        .filter(property => property.type === "ObjectProperty")
+        .map(property => this.extractProp(property, scriptContent))
+    }
+
+    return []
+  }
+
+  extractEvent(element, scriptContent) {
+    return {
+      name: element.value,
+      description: this.getCleanComment(element),
+      type: "Function",
+      default: "-",
+    }
+  }
+
+  findCallArgument(scriptContent, macroName) {
+    const ast = parseJS(scriptContent, {
+      sourceType: "module",
+      plugins: ["jsx"],
+      attachComment: true,
+    })
+
+    const call = ast.program.body
+      .flatMap(node => {
+        if (node.type === "VariableDeclaration") {
+          return node.declarations.map(declaration => declaration.init)
+        }
+
+        if (node.type === "ExpressionStatement") {
+          return [node.expression]
+        }
+
+        return []
+      })
+      .find(
+        expression => expression?.type === "CallExpression" && expression.callee?.name === macroName
+      )
+
+    return call?.arguments[0]
   }
 
   extractProp(property, scriptContent) {
@@ -150,15 +210,30 @@ export class DocsGenerator {
       .join(" ")
   }
 
-  generateMarkdown(componentName, props, docsContent = "") {
-    const rows = props
-      .map(
-        prop =>
-          `| \`${prop.name}\` | ${prop.description} | \`${prop.type}\` | \`${prop.default}\` |`
-      )
-      .join("\n")
+  generateMarkdown(componentName, props = [], events = [], docsContent = "") {
+    const makeRows = items =>
+      items
+        .map(
+          item =>
+            `| \`${item.name}\` | ${item.description} | \`${item.type}\` | \`${item.default}\` |`
+        )
+        .join("\n")
 
-    const table = rows || "| - | No props documented for this component. | - | - |"
+    const makeSection = (title, items) => {
+      if (!items || !items.length) return ""
+
+      return (
+        `## ${title}\n\n` +
+        `| ${title} Name | Description | Type | Default |\n` +
+        `| :--- | :--- | :--- | :--- |\n` +
+        makeRows(items)
+      )
+    }
+
+    const sections = [makeSection("Props", props), makeSection("Events", events)]
+      .filter(Boolean)
+      .join("\n\n")
+
     let usage = ""
     if (docsContent) {
       usage =
@@ -171,7 +246,7 @@ export class DocsGenerator {
         `${this.dedent(docsContent).trim()}\n`
     }
 
-    return `# ${componentName}\n\n## Props\n\n| Prop Name | Description | Type | Default |\n| :--- | :--- | :--- | :--- |\n${table}\n${usage}`
+    return `# ${componentName}\n\n${sections}${usage}`
   }
 
   dedent(content) {

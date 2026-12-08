@@ -45,12 +45,8 @@ export default defineConfig([
       "vue/no-deprecated-v-on-native-modifier": process.env.NODE_ENV === "production" ? "warn" : 1,
       "prefer-const": "error",
     },
-<<<<<<< HEAD
     files: ["**/*.{js,mjs,jsx}"],
     ignores: ["dist/*"],
     ignores: ["docs/*/**"],
-=======
-    files: ["**/*.(m)js?(x)"],
->>>>>>> 0459469d (Update lint-staged.config.js to receive only the stage files)
   },
 ])
