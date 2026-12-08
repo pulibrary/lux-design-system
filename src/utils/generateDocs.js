@@ -56,6 +56,7 @@ export class DocsGenerator {
     const scriptContent = descriptor.scriptSetup.content
     const props = this.extractProps(scriptContent)
     const events = this.extractEvents(scriptContent)
+    const slots = this.extractSlots(descriptor.template?.content ?? "")
     const docsBlock = descriptor.customBlocks.find(block => block.type === "docs")
 
     const outputPath = this.getOutputPath(filePath, componentName)
@@ -63,7 +64,7 @@ export class DocsGenerator {
 
     fs.writeFileSync(
       outputPath,
-      this.generateMarkdown(componentName, props, events, docsBlock?.content)
+      this.generateMarkdown(componentName, props, events, docsBlock?.content, slots)
     )
   }
 
@@ -138,6 +139,91 @@ export class DocsGenerator {
     }
   }
 
+  extractSlots(templateContent = "") {
+    if (!templateContent || !templateContent.trim()) return []
+
+    const slotTagRegex = /<slot\b([^>]*)>/g
+    const slots = []
+    let previousSlotEnd = 0
+    let match
+
+    while ((match = slotTagRegex.exec(templateContent))) {
+      const attributes = match[1]
+      const slotStart = match.index
+      const slotEnd = slotStart + match[0].length
+
+      slots.push({
+        name: this.getSlotName(attributes),
+        description: this.getSlotDescription(templateContent.slice(previousSlotEnd, slotStart)),
+        required: this.getSlotRequired(attributes),
+        slotProps: this.getSlotProps(attributes),
+      })
+
+      previousSlotEnd = slotEnd
+    }
+
+    return slots
+  }
+
+  getSlotName(attributes) {
+    const match = attributes.match(/(?:^|\s)name\s*=\s*("[^"]*"|'[^']*'|\S+)/)
+
+    if (!match) return "default"
+
+    const raw = match[1].replace(/^["']|["']$/g, "")
+
+    return raw || "default"
+  }
+
+  getSlotRequired(attributes) {
+    return /(?:^|\s)required(?:\s|=|>|$)/.test(attributes)
+  }
+
+  getSlotProps(attributes) {
+    const slotProps = []
+    const bindingRegex = /(?:^|\s):([\w-]+)/g
+    let match
+
+    while ((match = bindingRegex.exec(attributes))) {
+      const name = match[1]
+
+      if (!slotProps.includes(name)) {
+        slotProps.push(name)
+      }
+    }
+
+    return slotProps
+  }
+
+  getSlotDescription(windowContent) {
+    const commentRegex = /<!--([\s\S]*?)-->/g
+    let slotComment
+    let match
+
+    while ((match = commentRegex.exec(windowContent))) {
+      if (/@slot\b/.test(match[1])) {
+        slotComment = match[1]
+      }
+    }
+
+    if (slotComment === undefined) return "No description provided."
+
+    return this.parseSlotComment(slotComment)
+  }
+
+  parseSlotComment(commentValue) {
+    const atSlotIndex = commentValue.indexOf("@slot")
+    let description = commentValue.slice(atSlotIndex + 5)
+
+    description = description.split(/\n\s*@\w+/)[0]
+    description = description.replace(/^\s*[\w-]+\s+--\s+/, "")
+    description = description.replace(/^\s*-+\s+/, "")
+
+    description = description.replace(/\s+/g, " ").trim()
+
+    return description || "No description provided."
+  }
+
   findCallArgument(scriptContent, macroName) {
     const ast = parseJS(scriptContent, {
       sourceType: "module",
@@ -210,7 +296,7 @@ export class DocsGenerator {
       .join(" ")
   }
 
-  generateMarkdown(componentName, props = [], events = [], docsContent = "") {
+  generateMarkdown(componentName, props = [], events = [], docsContent = "", slots = []) {
     const makeRows = items =>
       items
         .map(
@@ -230,7 +316,33 @@ export class DocsGenerator {
       )
     }
 
-    const sections = [makeSection("Props", props), makeSection("Events", events)]
+    const makeSlotsSection = items => {
+      if (!items || !items.length) return ""
+
+      const rows = items
+        .map(
+          slot =>
+            `| \`${slot.name}\` | ${slot.description} | ${slot.required ? "Yes" : "No"} | ${
+              slot.slotProps && slot.slotProps.length
+                ? slot.slotProps.map(prop => `\`${prop}\``).join(", ")
+                : "-"
+            } |`
+        )
+        .join("\n")
+
+      return (
+        `## Slots\n\n` +
+        `| Slot Name | Description | Required | Props |\n` +
+        `| :--- | :--- | :--- | :--- |\n` +
+        rows
+      )
+    }
+
+    const sections = [
+      makeSection("Props", props),
+      makeSection("Events", events),
+      makeSlotsSection(slots),
+    ]
       .filter(Boolean)
       .join("\n\n")
 

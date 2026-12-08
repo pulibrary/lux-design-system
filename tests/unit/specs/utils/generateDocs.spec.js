@@ -166,6 +166,251 @@ describe("DocsGenerator", () => {
     expect(markdown).toContain("# LuxEmpty")
     expect(markdown).not.toContain("## Props")
     expect(markdown).not.toContain("## Events")
+    expect(markdown).not.toContain("## Slots")
     expect(markdown).not.toContain("| - |")
+  })
+
+  describe("extractSlots()", () => {
+    it("returns no slots for a template with none", () => {
+      expect(generator.extractSlots("")).toEqual([])
+      expect(generator.extractSlots("  \n ")).toEqual([])
+      expect(generator.extractSlots(undefined)).toEqual([])
+    })
+
+    it("parses a default slot with a simple single-line @slot comment", () => {
+      const template = `
+        <template>
+          <lux-card-media />
+          <!-- @slot The heading, media, and other contents of your card. -->
+          <slot></slot>
+        </template>
+      `
+
+      const slots = generator.extractSlots(template)
+
+      expect(slots).toEqual([
+        {
+          name: "default",
+          description: "The heading, media, and other contents of your card.",
+          required: false,
+          slotProps: [],
+        },
+      ])
+    })
+
+    it("strips a leading `-- ` from a slot description", () => {
+      const template = `
+        <!-- @slot -- The default content of the grid container -->
+        <slot />
+      `
+
+      expect(generator.extractSlots(template)[0].description).toBe(
+        "The default content of the grid container"
+      )
+    })
+
+    it("parses a named slot with a `name -- description` comment", () => {
+      const template = `
+        <template>
+          <!-- @slot title -- A title for the dialog -->
+          <slot name="title" />
+        </template>
+      `
+
+      const slots = generator.extractSlots(template)
+
+      expect(slots).toEqual([
+        {
+          name: "title",
+          description: "A title for the dialog",
+          required: false,
+          slotProps: [],
+        },
+      ])
+    })
+
+    it("parses a scoped slot comment with @binding lines without leaking them into the description", () => {
+      const template = `
+        <template>
+          <!--
+          @slot item -- used to style a selected item
+          @binding {object} itemProps an individual item that you would like to style
+          -->
+          <slot name="item" :itemProps="item"></slot>
+        </template>
+      `
+
+      const slots = generator.extractSlots(template)
+
+      expect(slots).toHaveLength(1)
+      expect(slots[0].name).toBe("item")
+      expect(slots[0].description).toBe("used to style a selected item")
+      expect(slots[0].description).not.toContain("@binding")
+      expect(slots[0].slotProps).toEqual(["itemProps"])
+    })
+
+    it("collects multiple scoped bindings in order for a slot", () => {
+      const template = `
+        <!--
+        @slot hidden-input -- a slot that allows a custom hidden input element
+        @binding {array} selectedItems an array of the selected items
+        -->
+        <slot name="hidden-input" :selectedItems="selectedItems"></slot>
+      `
+
+      const slots = generator.extractSlots(template)
+
+      expect(slots).toHaveLength(1)
+      expect(slots[0].name).toBe("hidden-input")
+      expect(slots[0].slotProps).toEqual(["selectedItems"])
+    })
+
+    it("associates the closest preceding @slot comment with each slot, in document order", () => {
+      const template = `
+        <template>
+          <!-- @slot The main content of the component. -->
+          <slot />
+          <!-- @slot A footer for the dialog. -->
+          <slot name="footer" />
+        </template>
+      `
+
+      const slots = generator.extractSlots(template)
+
+      expect(slots).toEqual([
+        {
+          name: "default",
+          description: "The main content of the component.",
+          required: false,
+          slotProps: [],
+        },
+        {
+          name: "footer",
+          description: "A footer for the dialog.",
+          required: false,
+          slotProps: [],
+        },
+      ])
+    })
+
+    it("gives bare, undocumented slots a placeholder description but still lists them", () => {
+      const template = `
+        <template>
+          <div class="tabs-body">
+            <slot />
+          </div>
+        </template>
+      `
+
+      const slots = generator.extractSlots(template)
+
+      expect(slots).toHaveLength(1)
+      expect(slots[0]).toEqual({
+        name: "default",
+        description: "No description provided.",
+        required: false,
+        slotProps: [],
+      })
+    })
+
+    it("ignores a `@binding`-only comment and reports no description for that slot", () => {
+      const template = `
+        <template>
+          <!--
+          @binding {number} index the position of the tab
+          -->
+          <slot name="content" />
+        </template>
+      `
+
+      const slots = generator.extractSlots(template)
+
+      expect(slots).toHaveLength(1)
+      expect(slots[0].description).toBe("No description provided.")
+    })
+
+    it("reads the slot name from single-quoted and unquoted name attributes", () => {
+      const template = `
+        <slot name='brand'></slot>
+        <slot name=mascot />
+      `
+
+      expect(generator.extractSlots(template).map(slot => slot.name)).toEqual(["brand", "mascot"])
+    })
+
+    it("marks a slot required when the `required` attribute is present", () => {
+      const template = `<slot name="logo" required />`
+
+      expect(generator.extractSlots(template)[0].required).toBe(true)
+    })
+  })
+
+  describe("Slots table in generateMarkdown()", () => {
+    it("renders a slots table after the events table", () => {
+      const markdown = generator.generateMarkdown(
+        "LuxInputMultiselect",
+        [
+          {
+            name: "items",
+            description: "The options to choose from",
+            type: "Array",
+            default: "[]",
+          },
+        ],
+        [
+          {
+            name: "change",
+            description: "When the selection changes",
+            type: "Function",
+            default: "-",
+          },
+        ],
+        "",
+        [
+          {
+            name: "item",
+            description: "used to style a selected item",
+            required: false,
+            slotProps: ["itemProps"],
+          },
+          {
+            name: "hidden-input",
+            description: "a slot that allows a custom hidden input element",
+            required: false,
+            slotProps: ["selectedItems"],
+          },
+        ]
+      )
+
+      expect(markdown).toContain("## Slots")
+      expect(markdown).toContain("| Slot Name | Description | Required | Props |")
+      expect(markdown).toContain("| `item` | used to style a selected item | No | `itemProps` |")
+      expect(markdown).toContain(
+        "| `hidden-input` | a slot that allows a custom hidden input element | No | `selectedItems` |"
+      )
+
+      const eventsIndex = markdown.indexOf("## Events")
+      const slotsIndex = markdown.indexOf("## Slots")
+      expect(eventsIndex).toBeLessThan(slotsIndex)
+    })
+
+    it("renders a required slot as `Yes` and a slot with no bindings as `-`", () => {
+      const markdown = generator.generateMarkdown("LuxCard", [], [], "", [
+        {
+          name: "default",
+          description: "The contents of the card",
+          required: true,
+          slotProps: [],
+        },
+      ])
+
+      expect(markdown).toContain("| `default` | The contents of the card | Yes | - |")
+    })
+
+    it("omits the slots table when the component exposes no slots", () => {
+      const markdown = generator.generateMarkdown("LuxEmpty")
+
+      expect(markdown).not.toContain("## Slots")
+    })
   })
 })
