@@ -33,7 +33,8 @@ export class DocsGenerator {
         return this.getVueFiles(filePath)
       }
 
-      return entry.isFile() && entry.name.endsWith(".vue") ? [filePath] : []
+      const isDemo = entry.name.endsWith(".demo.vue")
+      return entry.isFile() && entry.name.endsWith(".vue") && !isDemo ? [filePath] : []
     })
   }
 
@@ -59,6 +60,8 @@ export class DocsGenerator {
     const slots = this.extractSlots(descriptor.template?.content ?? "")
     const docsBlock = descriptor.customBlocks.find(block => block.type === "docs")
 
+    this.copyDemo(filePath, docsBlock?.content ?? "")
+
     const outputPath = this.getOutputPath(filePath, componentName)
     fs.mkdirSync(path.dirname(outputPath), { recursive: true })
 
@@ -73,6 +76,17 @@ export class DocsGenerator {
     const relativeDir = path.dirname(relativePath)
 
     return path.join(this.outputDir, relativeDir, `${componentName}.md`)
+  }
+
+  copyDemo(filePath, docsContent) {
+    const match = docsContent.match(/<!--\s*@demo\s+(\S+?)\s*-->/)
+    if (!match) return
+    const demoPath = match[1].trim()
+    const sourceDemo = path.resolve(path.dirname(filePath), demoPath)
+    if (!fs.existsSync(sourceDemo)) return
+    const outputDir = path.dirname(this.getOutputPath(filePath, path.basename(filePath, ".vue")))
+    fs.mkdirSync(outputDir, { recursive: true })
+    fs.copyFileSync(sourceDemo, path.join(outputDir, path.basename(demoPath)))
   }
 
   extractProps(scriptContent) {
@@ -348,17 +362,49 @@ export class DocsGenerator {
 
     let usage = ""
     if (docsContent) {
-      usage =
-        `\n## Preview\n\n` +
-        `::: raw\n` +
-        `${this.wrapHtmlBlock(this.unwrapCodeBlocks(docsContent).trim())}\n\n` +
-        `:::\n\n` +
-        `###\n\n` +
-        `::: details View Source Code\n` +
-        `${this.dedent(docsContent).trim()}\n`
+      const demoMatch = docsContent.match(/<!--\s*@demo\s+(\S+?)\s*-->/)
+      if (demoMatch) {
+        const demoPath = demoMatch[1].trim()
+        const demoImport = this.toDemoImportName(demoPath)
+        const body = this.dedent(this.stripDemoMarker(docsContent))
+
+        usage =
+          `\n## Preview\n\n` +
+          `<script setup>\n` +
+          `import ${demoImport} from "${demoPath}"\n` +
+          `</script>\n\n` +
+          `<ClientOnly>\n` +
+          `  <${demoImport} />\n` +
+          `</ClientOnly>\n\n` +
+          `###\n\n` +
+          `::: details View Source Code\n` +
+          `${body || ""}`
+      } else {
+        usage =
+          `\n## Preview\n\n` +
+          `::: raw\n` +
+          `${this.wrapHtmlBlock(this.unwrapCodeBlocks(docsContent).trim())}\n\n` +
+          `:::\n\n` +
+          `###\n\n` +
+          `::: details View Source Code\n` +
+          `${this.dedent(docsContent).trim()}\n`
+      }
     }
 
     return `# ${componentName}\n\n${sections}${usage}`
+  }
+
+  toDemoImportName(demoPath) {
+    const base = path.basename(demoPath, ".vue")
+
+    return base
+      .split(/[._-]/)
+      .map(part => part.charAt(0).toUpperCase() + part.slice(1))
+      .join("")
+  }
+
+  stripDemoMarker(content) {
+    return content.replace(/<!--\s*@demo\s+\S+?\s*-->/g, "")
   }
 
   wrapHtmlBlock(content) {

@@ -138,8 +138,17 @@ dialog.lux-dialog {
 }
 </style>
 <docs>
+<!-- @demo ./LuxDialog.demo.vue -->
 You can use it in a vue component:
-  ```vue
+  ```js
+    <script setup>
+      import { ref, useTemplateRef } from "vue"
+      const myDialogRef = useTemplateRef("dialog")
+      const position = ref("centered")
+      function updatePosition(newValue) {
+        position.value = newValue
+      }
+    </script>
     <template>
       <div>
         <lux-input-button @buttonClicked="myDialogRef.open()">Open</lux-input-button>
@@ -158,15 +167,8 @@ You can use it in a vue component:
             ]">
             </lux-input-radio>
       </div>
-    </template>
-    <script setup>
-      import { ref, useTemplateRef } from "vue"
-      const myDialogRef = useTemplateRef("dialog")
-      const position = ref("centered")
-      function updatePosition(newValue) {
-        position.value = newValue
-      }
-    </script>
+   </template>
+
   ```
 You can also activate it using vanilla js:
   ```text

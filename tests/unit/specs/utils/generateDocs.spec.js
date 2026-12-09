@@ -1,5 +1,8 @@
 import { describe, expect, it } from "vitest"
 import { DocsGenerator } from "@/utils/generateDocs"
+import { mkdtempSync, writeFileSync, rmSync } from "node:fs"
+import { tmpdir } from "node:os"
+import { join } from "node:path"
 
 describe("DocsGenerator", () => {
   const generator = new DocsGenerator()
@@ -111,6 +114,92 @@ describe("DocsGenerator", () => {
         `
       )
       expect(results).toContain("::: raw")
+    })
+  })
+
+  describe("@demo marker", () => {
+    it("derives a PascalCase import name from a .demo.vue path", () => {
+      expect(generator.toDemoImportName("./LuxDialog.demo.vue")).toBe("LuxDialogDemo")
+      expect(generator.toDemoImportName("./lux-search-box.demo.vue")).toBe("LuxSearchBoxDemo")
+      expect(generator.toDemoImportName("../lux/foo-bar.demo.vue")).toBe("FooBarDemo")
+    })
+
+    it("strips the @demo marker from the source view", () => {
+      const stripped = generator.stripDemoMarker(
+        "<!-- @demo ./LuxDialog.demo.vue -->\nYou can use it in a vue component:"
+      )
+      expect(stripped).not.toContain("@demo")
+      expect(stripped).toContain("You can use it in a vue component:")
+    })
+
+    it("emits a live <ClientOnly> preview instead of ::: raw when a demo marker is present", () => {
+      const results = generator.generateMarkdown(
+        "LuxDialog",
+        [],
+        [],
+        `<!-- @demo ./LuxDialog.demo.vue -->
+        You can use it in a vue component:`
+      )
+
+      expect(results).toContain("<script setup>")
+      expect(results).toContain('import LuxDialogDemo from "./LuxDialog.demo.vue"')
+      expect(results).toContain("</script>")
+      expect(results).toContain("<ClientOnly>")
+      expect(results).toContain("<LuxDialogDemo />")
+      expect(results).toContain("</ClientOnly>")
+      // The interactive demo should not fall back to a raw, escaped block.
+      expect(results).not.toContain("::: raw")
+      // The demo marker must not leak into the rendered source view.
+      expect(results).not.toContain("@demo")
+    })
+
+    it("keeps a View Source Code section with the remaining docs text", () => {
+      const results = generator.generateMarkdown(
+        "LuxDialog",
+        [],
+        [],
+        `<!-- @demo ./LuxDialog.demo.vue -->
+        You can use it in a vue component:
+        And you can also open it from vanilla JS.`
+      )
+
+      expect(results).toContain("::: details View Source Code")
+      expect(results).toContain("You can use it in a vue component:")
+      expect(results).toContain("And you can also open it from vanilla JS.")
+    })
+
+    it("still uses ::: raw when there is no demo marker (regression)", () => {
+      const results = generator.generateMarkdown(
+        "LuxShowMore",
+        [],
+        [],
+        `\n        \`\`\`vue\n        <lux-show-more>hi</lux-show-more>\n        \`\`\`\n        `
+      )
+
+      expect(results).toContain("::: raw")
+      expect(results).not.toContain("<ClientOnly>")
+    })
+  })
+
+  describe("getVueFiles()", () => {
+    it("skips .demo.vue helper files so they are not generated as components", () => {
+      const dir = mkdtempSync(join(tmpdir(), "lux-demo-"))
+
+      try {
+        writeFileSync(join(dir, "LuxDialog.vue"), "<script setup>\n</script>")
+        writeFileSync(join(dir, "LuxDialog.demo.vue"), "<script setup>\n</script>")
+        writeFileSync(join(dir, "LuxAlert.vue"), "<script setup>\n</script>")
+
+        const files = generator
+          .getVueFiles(dir)
+          .map(p => p.split(/[\\/]/).pop())
+          .sort()
+
+        expect(files).toEqual(["LuxAlert.vue", "LuxDialog.vue"])
+        expect(files).not.toContain("LuxDialog.demo.vue")
+      } finally {
+        rmSync(dir, { recursive: true, force: true })
+      }
     })
   })
 
