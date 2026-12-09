@@ -31,6 +31,73 @@ describe("DocsGenerator", () => {
     expect(generator.unwrapCodeBlocks(content)).toContain("```vue")
   })
 
+  describe("wrapHtmlBlock()", () => {
+    it("wraps content that starts with a custom component tag, in a div", () => {
+      const out = generator.wrapHtmlBlock(
+        `<lux-heading>Example</lux-heading>\n  <lux-show-more>hi</lux-show-more>`
+      )
+      expect(out.startsWith("<div>\n")).toBe(true)
+      expect(out.trimEnd().endsWith("</div>")).toBe(true)
+      expect(out).toContain("<lux-heading>Example</lux-heading>")
+    })
+
+    it("leaves content that already starts with a div untouched", () => {
+      const content = `<div>\n  <lux-alert status="error">boom</lux-alert>\n</div>`
+      expect(generator.wrapHtmlBlock(content)).toBe(content)
+    })
+
+    it("leaves content starting with a <pre> untouched", () => {
+      const content = `<pre><code>const x = 1</code></pre>`
+      expect(generator.wrapHtmlBlock(content)).toBe(content)
+    })
+
+    it("handles a leading blank line when detecting the first element", () => {
+      const out = generator.wrapHtmlBlock(`\n\n<lux-show-more>hi</lux-show-more>`)
+      expect(out.startsWith("<div>\n")).toBe(true)
+    })
+
+    it("returns empty/blank content unchanged", () => {
+      expect(generator.wrapHtmlBlock("")).toBe("")
+      expect(generator.wrapHtmlBlock("\n  \n")).toBe("")
+    })
+  })
+
+  describe("generateMarkdown() preview wrapping", () => {
+    it("wraps a preview that starts with a custom component tag so it renders live", () => {
+      const results = generator.generateMarkdown(
+        "LuxShowMore",
+        [],
+        [],
+        `
+        \`\`\`vue
+        <lux-heading>Example 1</lux-heading>
+        <lux-show-more showLabel="More" contentId="moby">Call me Aspen.</lux-show-more>
+        \`\`\`
+        `
+      )
+      expect(results).toMatch(/:::\s*raw\s*\n\s*<div>/)
+      expect(results).toContain('<lux-show-more showLabel="More" contentId="moby">')
+    })
+
+    it("does not double-wrap a preview that already starts with a div", () => {
+      const results = generator.generateMarkdown(
+        "LuxAlert",
+        [],
+        [],
+        `
+        \`\`\`vue
+        <div>
+          <lux-alert status="error">boom</lux-alert>
+        </div>
+        \`\`\`
+        `
+      )
+      const raw = results.slice(results.indexOf("::: raw"))
+      const firstBlock = raw.slice(5, raw.indexOf(":::")).trimStart()
+      expect(firstBlock.startsWith("<div>\n  <div>")).toBe(false)
+    })
+  })
+
   describe("generateMarkdown()", () => {
     it("adds `::: raw`, so that vitepress styles don't overrided the lux styles", () => {
       const results = generator.generateMarkdown(

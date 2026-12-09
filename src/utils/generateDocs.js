@@ -351,7 +351,7 @@ export class DocsGenerator {
       usage =
         `\n## Preview\n\n` +
         `::: raw\n` +
-        `${this.unwrapCodeBlocks(docsContent).trim()}\n\n` +
+        `${this.wrapHtmlBlock(this.unwrapCodeBlocks(docsContent).trim())}\n\n` +
         `:::\n\n` +
         `###\n\n` +
         `::: details View Source Code\n` +
@@ -359,6 +359,20 @@ export class DocsGenerator {
     }
 
     return `# ${componentName}\n\n${sections}${usage}`
+  }
+
+  wrapHtmlBlock(content) {
+    if (!content) return content
+    const firstLine = content.split(/\r?\n/).find(line => line.trim())
+    if (!firstLine) return ""
+    if (
+      /^\s*<(div|pre|table|section|article|header|footer|main|nav|ul|ol|dl|dialog)\b/i.test(
+        firstLine
+      )
+    ) {
+      return content
+    }
+    return `<div>\n${content}\n</div>`
   }
 
   dedent(content) {
@@ -381,7 +395,11 @@ export class DocsGenerator {
    */
   unwrapCodeBlocks(content) {
     const regularExpression = /\s*```(\w*)\n([\s\S]*)\s*```/m
-    const [_, language, code] = content.match(regularExpression)
+    const match = content.match(regularExpression)
+    if (!match) {
+      return this.removeEmptyLine(content)
+    }
+    const [_, language, code] = match
     if (language.trim().toLowerCase() === "vue") {
       return this.removeEmptyLine(content)
     } else {
