@@ -239,6 +239,23 @@ describe("DocsGenerator", () => {
     ])
   })
 
+  it("sorts props alphabetically by name", () => {
+    const props = generator.extractProps(`
+      const props = defineProps({
+        /**
+         * The user's handle, e.g. @مريم
+         */
+        handle: String,
+        /**
+         * The user's name
+         */
+        name: String,
+      })
+    `)
+
+    expect(props.map(p => p.name)).toEqual(["handle", "name"])
+  })
+
   it("extracts events from defineEmits array form", () => {
     const events = generator.extractEvents(`
       const emit = defineEmits([

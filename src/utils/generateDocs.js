@@ -122,6 +122,7 @@ export class DocsGenerator {
     return propsObject.properties
       .filter(property => property.type === "ObjectProperty")
       .map(property => this.extractProp(property, scriptContent))
+      .sort((a, b) => a.name.localeCompare(b.name))
   }
 
   extractEvents(scriptContent) {
