@@ -14,7 +14,10 @@ function getComponentItems(subDir = "") {
     .readdirSync(targetDir, { withFileTypes: true })
     .filter(
       entry =>
-        entry.isFile() && entry.name.toLowerCase().endsWith(".vue") && !entry.name.startsWith("_") && !entry.name.endsWith(".demo.vue")
+        entry.isFile() &&
+        entry.name.toLowerCase().endsWith(".vue") &&
+        !entry.name.startsWith("_") &&
+        !entry.name.endsWith(".demo.vue")
     )
     .map(entry => {
       const name = path.basename(entry.name, ".vue")

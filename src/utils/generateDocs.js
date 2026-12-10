@@ -129,19 +129,21 @@ export class DocsGenerator {
 
     if (events === undefined) return []
 
+    let result = []
+
     if (events.type === "ArrayExpression") {
-      return events.elements
+      result = events.elements
         .filter(element => element && element.type === "StringLiteral")
         .map(element => this.extractEvent(element, scriptContent))
     }
 
     if (events.type === "ObjectExpression") {
-      return events.properties
+      result = events.properties
         .filter(property => property.type === "ObjectProperty")
         .map(property => this.extractProp(property, scriptContent))
     }
 
-    return []
+    return result.sort((a, b) => a.name.localeCompare(b.name))
   }
 
   extractEvent(element, scriptContent) {

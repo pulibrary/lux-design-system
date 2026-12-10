@@ -252,14 +252,14 @@ describe("DocsGenerator", () => {
 
     expect(events).toEqual([
       {
-        name: "selected",
-        description: "Emitted when the user says ¡hola! (a fun greeting)",
+        name: "input",
+        description: "No description provided.",
         type: "Function",
         default: "-",
       },
       {
-        name: "input",
-        description: "No description provided.",
+        name: "selected",
+        description: "Emitted when the user says ¡hola! (a fun greeting)",
         type: "Function",
         default: "-",
       },
