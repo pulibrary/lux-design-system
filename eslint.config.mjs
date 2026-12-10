@@ -12,6 +12,8 @@ export default defineConfig([
     "styleguide/**/*",
     "test-results/**/*",
     ".devbox/**/*",
+    "docs/.vitepress/cache/**/*",
+    "docs/.vitepress/dist/**/*",
   ]),
   pluginVue.configs["flat/essential"],
   pluginPrettier,
@@ -34,7 +36,6 @@ export default defineConfig([
       "prefer-const": "error",
     },
     files: ["**/*.vue"],
-    ignores: ["dist/*"],
   },
   {
     rules: {
@@ -46,5 +47,6 @@ export default defineConfig([
     },
     files: ["**/*.{js,mjs,jsx}"],
     ignores: ["dist/*"],
+    ignores: ["docs/*/**"],
   },
 ])

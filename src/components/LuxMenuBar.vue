@@ -202,11 +202,9 @@ function menuItemClicked(value) {
 
 const isVisible = ref(false)
 
-// eslint-disable-next-line vue/no-dupe-keys
-const activeModel = defineModel("active")
 const localActive = computed({
   get() {
-    return activeModel
+    return props.active
   },
   set(val) {
     emit("input", val)
@@ -257,6 +255,7 @@ const vClickOutside = {
 </script>
 
 <style lang="scss" scoped>
+@use "/src/assets/styles/spacing.scss" as *;
 @use "/src/assets/styles/system.scss" as *;
 @use "/src/assets/styles/media_queries.scss" as mq;
 @use "/src/assets/styles/focus.scss" as *;

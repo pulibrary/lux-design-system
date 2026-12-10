@@ -58,6 +58,7 @@ const props = defineProps({
 
 <style lang="scss">
 @use "/src/assets/styles/mixins.scss" as *;
+@use "/src/assets/styles/spacing.scss" as *;
 
 .lux-heading {
   --lux-stack-space: var(--space-base);
