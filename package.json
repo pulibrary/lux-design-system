@@ -33,7 +33,7 @@
     "design_tokens:docs:build": "node src/utils/generateDesignTokenDocs.mjs",
     "start": "npm run build; npx http-server --port 5002",
     "start:dev": "npm run build; npx http-server --port 5000",
-    "prepare": "simple-git-hooks && node scripts/patch-wds3-middleware.js"
+    "prepare": "simple-git-hooks && node scripts/patch-wds3-middleware.js && node scripts/patch-decode-uri-component.js"
   },
   "dependencies": {
     "core-js": "^3.51.0",
@@ -77,6 +77,7 @@
     "braces": "3.0.3",
     "webpack-dev-middleware": "5.3.4",
     "websocket-driver": "0.8.3",
-    "node-forge": "1.4.5"
+    "node-forge": "1.4.5",
+    "decode-uri-component": "0.5.1"
   }
 }
