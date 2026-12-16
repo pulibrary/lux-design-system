@@ -1,11 +1,17 @@
 <template>
-  <Story title="Lux Alert">
-    <div>
+  <Story title="Lux Alert" :layout="{ type: 'grid' }">
+    <Variant title="warning">
       <lux-alert status="warning" autoclear>How to disappear completely...</lux-alert>
+    </Variant>
+    <Variant title="error">
       <lux-alert status="error"></lux-alert>
+    </Variant>
+    <Variant title="success">
       <lux-alert status="success">Like a boss!</lux-alert>
+    </Variant>
+    <Variant title="info">
       <lux-alert status="info" dismissible>Here's some dismissible info for you.</lux-alert>
-    </div>
+    </Variant>
   </Story>
 </template>
 
