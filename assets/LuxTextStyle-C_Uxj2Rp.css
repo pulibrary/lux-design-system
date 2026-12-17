@@ -1,0 +1,57 @@
+/* GLOBAL MIXINS
+--------------------------------------------- */
+/* AUTO SCALING FOR TYPE WITH MIN/MAX SIZES
+
+  @param {Number}  $responsive  - Viewport-based size
+  @param {Number}  $min         - Minimum font size (px)
+  @param {Number}  $max         - Maximum font size (px) (optional)
+
+  @param {Number}  $fallback    - Fallback for viewport-based units (optional)
+
+  @example SCSS - 5vw size, 35px min & 150px max size + 50px fallback:
+
+  @include responsive-font(5vw, 35px, 150px, 50px);
+*/
+/* GLOBAL FUNCTIONS
+--------------------------------------------- */
+.lux-text-style {
+  color: var(--color-rich-black);
+  font-family: var(--font-family-text);
+  font-weight: var(--font-weight-regular);
+  font-size: var(--font-size-base);
+  line-height: var(--line-height-base);
+}
+.lux-text-style.disabled {
+  color: rgb(40%, 44%, 48.2352941176%);
+  text-decoration: line-through;
+}
+.lux-text-style.strong {
+  font-weight: var(--font-weight-semi-bold);
+}
+.lux-text-style.emphasis {
+  font-style: italic;
+}
+.lux-text-style.positive {
+  color: rgb(38.9019607843%, 56.7843137255%, 7.5294117647%);
+}
+.lux-text-style.negative {
+  color: var(--color-red);
+}
+.lux-text-style.small {
+  font-size: var(--font-size-x-small);
+}
+.lux-text-style.uppercase {
+  text-transform: uppercase;
+}
+.lux-text-style.blue {
+  color: var(--color-bleu-de-france);
+}
+.lux-text-style.red {
+  color: var(--color-red);
+}
+.lux-text-style.green {
+  color: var(--color-green);
+}
+.lux-text-style.grey-dark {
+  color: var(--color-gray-90);
+}

@@ -1,0 +1,47 @@
+
+.frames {
+  flex-basis: 1.25rem;
+  flex-grow: 0;
+  flex-shrink: 0;
+}
+.check {
+  flex-basis: 1.25rem;
+  flex-grow: 0;
+  flex-shrink: 0;
+}
+.sizer {
+  border: none;
+  background: #fff;
+  align-self: center;
+}
+.copy-paste-tooltip {
+  position: relative;
+  display: inline-block;
+  cursor: pointer;
+  width: 1.5rem;
+  height: 1.5rem;
+  aspect-ratio: 1/1;
+  font-weight: normal;
+.tooltip-text {
+    background-color: #333;
+    color: #fff;
+    font-size: var(--font-size-x-small);
+    padding: 8px 12px;
+    border-radius: 4px;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    position: absolute;
+    top: -25%;
+    z-index: 1; /* Ensure tooltip is displayed above content */
+&::after {
+      content: " ";
+      position: absolute;
+      top: 50%;
+      right: 100%; /* To the left of the tooltip */
+      margin-top: -5px;
+      border-width: 5px;
+      border-style: solid;
+      border-color: transparent #333 transparent transparent;
+}
+}
+}

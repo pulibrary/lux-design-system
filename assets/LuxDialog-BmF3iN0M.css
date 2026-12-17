@@ -1,0 +1,48 @@
+
+dialog.lux-dialog {
+  border: 1px solid var(--color-grayscale-lighter);
+  border-radius: var(--border-radius-default);
+  filter: drop-shadow(0 2px var(--color-grayscale-lighter));
+  width: min(calc(var(--card-width-large) * 1.5), 90vw);
+  font-family: var(--font-family-text);
+  padding: 0;
+.dialog-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+.lux-heading {
+      margin: var(--space-small) 0;
+      font-size: var(--font-size-large);
+}
+.lux-close-button {
+      margin: var(--space-x-small) 0 var(--space-x-small) auto;
+      padding: 0;
+}
+}
+.dialog-content {
+    margin: 0 var(--space-base);
+}
+.dialog-content:focus {
+    /* Don't display a focus indicator on :focus, only on :focus-visible */
+    outline: none !important;
+}
+.dialog-content:focus-visible {
+    outline-offset: -6px !important;
+    outline: 0.25rem solid var(--color-princeton-orange-on-white) !important;
+}
+}
+.lux-dialog-container {
+  position: relative;
+}
+.lux-dialog-footer {
+  margin: var(--space-small) 0;
+.lux-button {
+    margin: 0;
+}
+}
+.lux-dialog-inline {
+  position: absolute;
+  margin-inline-start: var(--space-x-small);
+  margin-block-start: var(--space-x-small);
+  z-index: var(--z-index-modal);
+}

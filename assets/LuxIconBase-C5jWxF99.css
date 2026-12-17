@@ -1,0 +1,9 @@
+.lux-icon[data-v-6dc5806d] {
+  display: inline-flex;
+  align-self: center;
+  margin: 0 var(--space-xx-small);
+}
+.lux-icon svg[data-v-6dc5806d] {
+  top: 0.125em;
+  position: relative;
+}

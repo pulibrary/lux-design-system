@@ -1,0 +1,12 @@
+
+.lux-input {
+  display: flex;
+  flex-wrap: wrap;
+}
+.lux-date-picker .lux-input label {
+  display: inline-block;
+  width: 100%;
+}
+.lux-holiday-highlight {
+  color: var(--color-red);
+}

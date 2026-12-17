@@ -1,0 +1,72 @@
+/* GLOBAL MIXINS
+--------------------------------------------- */
+/* AUTO SCALING FOR TYPE WITH MIN/MAX SIZES
+
+  @param {Number}  $responsive  - Viewport-based size
+  @param {Number}  $min         - Minimum font size (px)
+  @param {Number}  $max         - Maximum font size (px) (optional)
+
+  @param {Number}  $fallback    - Fallback for viewport-based units (optional)
+
+  @example SCSS - 5vw size, 35px min & 150px max size + 50px fallback:
+
+  @include responsive-font(5vw, 35px, 150px, 50px);
+*/
+/* GLOBAL FUNCTIONS
+--------------------------------------------- */
+/* GLOBAL MIXINS
+--------------------------------------------- */
+/* AUTO SCALING FOR TYPE WITH MIN/MAX SIZES
+
+  @param {Number}  $responsive  - Viewport-based size
+  @param {Number}  $min         - Minimum font size (px)
+  @param {Number}  $max         - Maximum font size (px) (optional)
+
+  @param {Number}  $fallback    - Fallback for viewport-based units (optional)
+
+  @example SCSS - 5vw size, 35px min & 150px max size + 50px fallback:
+
+  @include responsive-font(5vw, 35px, 150px, 50px);
+*/
+.lux-heading {
+  --lux-stack-space: var(--space-base);
+  font-family: var(--font-family-heading);
+  line-height: var(--line-height-heading);
+  color: var(--color-rich-black);
+}
+.lux-hidden {
+  position: absolute !important;
+  top: 0;
+  clip: rect(1px, 1px, 1px, 1px) !important;
+  overflow: hidden !important;
+  height: 1px !important;
+  width: 1px !important;
+  padding: 0 !important;
+  border: 0 !important;
+}
+.h1 {
+  letter-spacing: var(--letter-spacing-x-small);
+  font-weight: var(--font-weight-bold);
+  font-size: var(--font-size-xxx-large);
+}
+.h2 {
+  letter-spacing: var(--letter-spacing-small);
+  font-weight: var(--font-weight-bold);
+  font-size: 42px;
+}
+.h3 {
+  font-weight: var(--font-weight-bold);
+  font-size: var(--font-size-x-large);
+}
+.h4 {
+  font-weight: var(--font-weight-semi-bold);
+  font-size: var(--font-size-x-large);
+}
+.h5 {
+  font-weight: var(--font-weight-semi-bold);
+  font-size: var(--font-size-base);
+}
+.h6 {
+  font-size: var(--font-size-small);
+  font-weight: var(--font-weight-regular);
+}

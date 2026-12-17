@@ -1,0 +1,4 @@
+//#region ../../../../__resolved__virtual:story-source:src-components-logos-luxlogouniversity-story-vue
+var __resolved__virtual_story_source_src_components_logos_luxlogouniversity_story_vue_default = "<template>\n  <Story title=\"Logos/LuxLogoUniversity\" :layout=\"{ type: 'grid' }\">\n    <Variant title=\"Example 1\">\n      <lux-logo-university></lux-logo-university>\n    </Variant>\n  </Story>\n</template>\n\n<script setup>\nimport \"../../assets/styles/reset.css\"\nimport \"../../assets/styles/stack.css\"\nimport \"../../assets/styles/variables.css\"\nimport LuxLogoUniversity from \"./LuxLogoUniversity.vue\"\n<\/script>\n\n<docs lang=\"md\">\n```\n<lux-logo-university></lux-logo-university>\n```\n</docs>\n";
+//#endregion
+export { __resolved__virtual_story_source_src_components_logos_luxlogouniversity_story_vue_default as default };

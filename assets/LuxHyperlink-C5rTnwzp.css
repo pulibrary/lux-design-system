@@ -1,0 +1,77 @@
+/* VUE DESIGN SYSTEM SPACING HELPERS
+--------------------------------------------- */
+/*
+  INSET-SPACE: For interface containers.
+  INSET-SQUISH-SPACE: For buttons, form elements, cells.
+  INLINE-SPACE: For things displayed inline.
+*/
+.lux-link[data-v-7cb0fc63] {
+  pointer-events: auto;
+  color: var(--color-bleu-de-france-dark);
+  font-family: var(--font-family-text);
+  text-decoration: none;
+}
+.lux-link[data-v-7cb0fc63]:visited {
+  color: var(--color-bleu-de-france-dark);
+}
+.lux-link[data-v-7cb0fc63]:focus, .lux-link[data-v-7cb0fc63]:hover {
+  box-shadow: 0 2px currentColor;
+}
+.lux-link[data-v-7cb0fc63]:active {
+  box-shadow: 0 2px var(--color-bleu-de-france-darker);
+}
+.lux-link.button[data-v-7cb0fc63] {
+  line-height: var(--line-height-base);
+  border: 0;
+  border-radius: var(--border-radius-default);
+  cursor: pointer;
+  padding: 0.5rem 1rem;
+  text-decoration: none;
+  text-align: center;
+  transition: background 250ms ease-in-out, transform 150ms ease;
+  margin: 0 0.25rem;
+}
+.lux-link.button[data-v-7cb0fc63]:first-child {
+  margin-left: 0;
+}
+.lux-link.button[data-v-7cb0fc63]:last-child {
+  margin-right: 0;
+}
+.lux-link.button.solid[data-v-7cb0fc63] {
+  background: var(--color-bleu-de-france);
+  color: var(--color-white);
+}
+.lux-link.button.solid[data-v-7cb0fc63]:hover, .lux-link.button.solid[data-v-7cb0fc63]:focus {
+  background: var(--color-bleu-de-france-darker);
+  box-shadow: none;
+}
+.lux-link.button.outline[data-v-7cb0fc63] {
+  background: transparent;
+  color: var(--color-bleu-de-france-dark);
+  border: 2px solid var(--color-bleu-de-france);
+}
+.lux-link.button.outline[data-v-7cb0fc63]:hover, .lux-link.button.outline[data-v-7cb0fc63]:focus {
+  color: var(--color-bleu-de-france-darker);
+  border-color: var(--color-bleu-de-france-darker);
+  box-shadow: none;
+}
+.lux-link.button.small[data-v-7cb0fc63] {
+  padding: 7px 12px;
+  font-size: var(--font-size-small);
+}
+.lux-link.button.medium[data-v-7cb0fc63] {
+  padding: 9px 15px;
+  font-size: var(--font-size-base);
+}
+.lux-link.button.large[data-v-7cb0fc63] {
+  padding: 11px 18px;
+  font-size: var(--font-size-large);
+}
+.lux-link-underline[data-v-7cb0fc63] {
+  border-bottom: 2px black solid;
+}
+.lux-link-underline[data-v-7cb0fc63]:focus, .lux-link-underline[data-v-7cb0fc63]:hover {
+  border-bottom: 2px var(--color-princeton-orange-on-white) solid;
+  box-shadow: none;
+  text-decoration: none;
+}

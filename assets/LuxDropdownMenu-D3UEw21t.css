@@ -1,0 +1,161 @@
+/* GLOBAL MIXINS
+--------------------------------------------- */
+/* AUTO SCALING FOR TYPE WITH MIN/MAX SIZES
+
+  @param {Number}  $responsive  - Viewport-based size
+  @param {Number}  $min         - Minimum font size (px)
+  @param {Number}  $max         - Maximum font size (px) (optional)
+
+  @param {Number}  $fallback    - Fallback for viewport-based units (optional)
+
+  @example SCSS - 5vw size, 35px min & 150px max size + 50px fallback:
+
+  @include responsive-font(5vw, 35px, 150px, 50px);
+*/
+/* GLOBAL FUNCTIONS
+--------------------------------------------- */
+/* VUE DESIGN SYSTEM SPACING HELPERS
+--------------------------------------------- */
+/*
+  INSET-SPACE: For interface containers.
+  INSET-SQUISH-SPACE: For buttons, form elements, cells.
+  INLINE-SPACE: For things displayed inline.
+*/
+/* GLOBAL MIXINS
+--------------------------------------------- */
+/* AUTO SCALING FOR TYPE WITH MIN/MAX SIZES
+
+  @param {Number}  $responsive  - Viewport-based size
+  @param {Number}  $min         - Minimum font size (px)
+  @param {Number}  $max         - Maximum font size (px) (optional)
+
+  @param {Number}  $fallback    - Fallback for viewport-based units (optional)
+
+  @example SCSS - 5vw size, 35px min & 150px max size + 50px fallback:
+
+  @include responsive-font(5vw, 35px, 150px, 50px);
+*/
+.lux-dropdown-menu[data-v-4dce0a16] {
+  margin: 0 0.25rem 1rem;
+  font-family: var(--font-family-text);
+  font-size: var(--font-size-base);
+  line-height: 1;
+  color: rgb(20%, 25.3333333333%, 30.9803921569%);
+  position: relative;
+  display: inline-block;
+  top: 0;
+}
+.lux-dropdown-menu[data-v-4dce0a16]:first-child {
+  margin-left: 0;
+}
+.lux-dropdown-menu[data-v-4dce0a16]:last-child {
+  margin-right: 0;
+}
+.lux-dropdown-menu .lux-dropdown-button[data-v-4dce0a16] {
+  padding: 9px 16px;
+  color: rgb(20%, 25.3333333333%, 30.9803921569%);
+  transition: all 0.2s ease;
+  margin: 0;
+  padding-right: 36px;
+}
+.lux-dropdown-menu .lux-dropdown-button[data-v-4dce0a16]:hover, .lux-dropdown-menu .lux-dropdown-button[hover][data-v-4dce0a16] {
+  box-shadow: 0 1px 5px 0 rgba(0, 17, 35, 0.07), 0 0 0 1px rgb(60%, 62.6666666667%, 65.4901960784%);
+}
+.lux-dropdown-menu .lux-dropdown-button.small[data-v-4dce0a16] {
+  padding: 7px 12px;
+  font-size: var(--font-size-small);
+  padding-right: 30px;
+}
+.lux-dropdown-menu .lux-dropdown-button.medium[data-v-4dce0a16] {
+  padding: 9px 16px;
+  font-size: var(--font-size-base);
+  padding-right: 36px;
+}
+.lux-dropdown-menu .lux-dropdown-button.large[data-v-4dce0a16] {
+  padding: 11px 18px;
+  font-size: var(--font-size-large);
+  padding-right: 50px;
+}
+.lux-dropdown-menu .lux-dropdown[data-v-4dce0a16] {
+  position: relative;
+  vertical-align: middle;
+  line-height: 1;
+  margin: 0;
+}
+.lux-dropdown-menu .lux-dropdown[data-v-4dce0a16]:hover, .lux-dropdown-menu .lux-dropdown[data-v-4dce0a16]:focus {
+  background: var(--color-grayscale-lighter);
+}
+.lux-dropdown-menu .lux-menu[data-v-4dce0a16],
+.lux-dropdown-menu .lux-nav[data-v-4dce0a16] {
+  opacity: 0;
+  visibility: hidden;
+}
+.lux-dropdown-menu .lux-show[data-v-4dce0a16] {
+  opacity: 1;
+  z-index: 100000;
+  visibility: visible;
+}
+.lux-dropdown-menu[data-v-4dce0a16] .lux-nav {
+  background: var(--color-white);
+  box-shadow: var(--box-shadow-small);
+  position: absolute;
+  min-width: calc(100% - 1px);
+  margin: 1px 0 0;
+  z-index: 100000;
+}
+.lux-dropdown-menu[data-v-4dce0a16] .lux-nav ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  display: block;
+  width: 100%;
+}
+.lux-dropdown-menu[data-v-4dce0a16] .lux-nav li {
+  display: block;
+  width: 100%;
+}
+.lux-dropdown-menu[data-v-4dce0a16] .lux-nav .lux-has-children {
+  background: none;
+}
+.lux-dropdown-menu[data-v-4dce0a16] .lux-nav.lux-show .lux-nav-children {
+  visibility: visible;
+  opacity: 1;
+  display: block;
+  position: relative;
+}
+.lux-dropdown-menu[data-v-4dce0a16] .lux-nav.lux-show .lux-nav-children a {
+  padding-left: 1.5rem;
+  color: var(--color-rich-black);
+}
+.lux-dropdown-menu[data-v-4dce0a16] .lux-nav.lux-show .lux-nav-children a::before {
+  content: "-";
+  padding-right: 0.5rem;
+}
+.lux-dropdown-menu[data-v-4dce0a16] .lux-nav .lux-nav-item {
+  background: var(--color-white);
+  border: 0;
+  color: var(--color-rich-black);
+  cursor: pointer;
+  display: block;
+  padding: 0.5rem 1rem;
+  margin: 0;
+  width: 100%;
+  text-align: left;
+  font-size: var(--font-size-small);
+}
+.lux-dropdown-menu[data-v-4dce0a16] .lux-nav .lux-nav-item:hover, .lux-dropdown-menu[data-v-4dce0a16] .lux-nav .lux-nav-item:focus {
+  color: var(--color-rich-black);
+  background: var(--color-grayscale-lighter);
+  transition: opacity 0.1s ease;
+}
+.lux-dropdown-menu[data-v-4dce0a16] .lux-nav .lux-nav-item:active {
+  transform: scale(0.99);
+}
+.lux-dropdown-menu[data-v-4dce0a16] .lux-nav .lux-disabled {
+  color: var(--color-grayscale-dark);
+}
+.lux-dropdown-menu[data-v-4dce0a16] .lux-nav .lux-disabled:hover, .lux-dropdown-menu[data-v-4dce0a16] .lux-nav .lux-disabled:focus {
+  background: var(--color-white);
+  cursor: not-allowed;
+  outline: none;
+}

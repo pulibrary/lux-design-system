@@ -1,0 +1,143 @@
+/* VUE DESIGN SYSTEM SPACING HELPERS
+--------------------------------------------- */
+/*
+  INSET-SPACE: For interface containers.
+  INSET-SQUISH-SPACE: For buttons, form elements, cells.
+  INLINE-SPACE: For things displayed inline.
+*/
+/* GLOBAL MIXINS
+--------------------------------------------- */
+/* AUTO SCALING FOR TYPE WITH MIN/MAX SIZES
+
+  @param {Number}  $responsive  - Viewport-based size
+  @param {Number}  $min         - Minimum font size (px)
+  @param {Number}  $max         - Maximum font size (px) (optional)
+
+  @param {Number}  $fallback    - Fallback for viewport-based units (optional)
+
+  @example SCSS - 5vw size, 35px min & 150px max size + 50px fallback:
+
+  @include responsive-font(5vw, 35px, 150px, 50px);
+*/
+/* GLOBAL FUNCTIONS
+--------------------------------------------- */
+.lux-tag {
+  font-family: var(--font-family-heading);
+  line-height: var(--line-height-heading);
+  color: var(--color-rich-black);
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  list-style: none;
+}
+.lux-tag.end {
+  justify-content: flex-end;
+}
+.lux-tag.center {
+  justify-content: center;
+}
+.lux-tag li:first-child {
+  margin-left: 0;
+}
+.lux-tag .lux-tag-item,
+.lux-tag a:visited {
+  padding: 9px 16px;
+  font-size: var(--font-size-base);
+  font-weight: 400;
+  line-height: 1rem;
+  letter-spacing: 0.32px;
+  display: inline-flex;
+  align-items: flex-start;
+  margin: 0.25rem;
+  border-radius: var(--border-radius-default);
+  border: 1px solid rgb(80%, 81.3333333333%, 82.7450980392%);
+  text-decoration: none;
+  color: rgb(20%, 25.3333333333%, 30.9803921569%);
+  background: var(--color-white);
+}
+.lux-tag .lux-tag-item .prepend-icon,
+.lux-tag .lux-tag-item .append-icon,
+.lux-tag a:visited .prepend-icon,
+.lux-tag a:visited .append-icon {
+  line-height: 16px;
+}
+.lux-tag .lux-tag-item.small {
+  padding: 6px 11px;
+  font-size: var(--font-size-small);
+}
+.lux-tag .lux-tag-item.large {
+  padding: 16px 27px;
+  font-size: var(--font-size-large);
+}
+.lux-tag .lux-tag-item.green {
+  background: rgb(76.4476327116%, 93.0215208034%, 47.3706360593%);
+  color: rgb(24.4323290292%, 35.6633189861%, 4.7288378766%);
+  border-color: transparent;
+}
+.lux-tag a:hover.green,
+.lux-tag a:focus.green {
+  color: rgb(24.4323290292%, 35.6633189861%, 4.7288378766%);
+  border-color: rgb(30.481109517%, 44.4925872788%, 5.8995695839%);
+}
+.lux-tag .lux-tag-item.red {
+  background: rgb(97.9509803922%, 80.5882352941%, 78.3235294118%);
+  color: rgb(33.1417112299%, 6.5953654189%, 3.132798574%);
+  border-color: transparent;
+}
+.lux-tag a:hover.red,
+.lux-tag a:focus.red {
+  color: rgb(33.1417112299%, 6.5953654189%, 3.132798574%);
+  border-color: rgb(60.550802139%, 12.0499108734%, 5.7237076649%);
+}
+.lux-tag .lux-tag-item.yellow {
+  background: rgb(100%, 92.6554621849%, 73.9215686275%);
+  color: rgb(43.9215686275%, 31.5518207283%, 0%);
+  border-color: transparent;
+}
+.lux-tag a:hover.yellow,
+.lux-tag a:focus.yellow {
+  color: rgb(43.9215686275%, 31.5518207283%, 0%);
+  border-color: rgb(83.9215686275%, 60.2865146058%, 0%);
+}
+.lux-tag .lux-tag-item.blue {
+  background: rgb(58.5882352941%, 74.0026143791%, 89.6470588235%);
+  color: rgb(7.6470588235%, 19.0326797386%, 30.5882352941%);
+  border-color: transparent;
+}
+.lux-tag .lux-tag-item.pill {
+  border-radius: var(--border-radius-pill);
+  font-weight: 400;
+}
+.lux-tag a:hover.blue,
+.lux-tag a:focus.blue {
+  color: rgb(7.6470588235%, 19.0326797386%, 30.5882352941%);
+  border-color: rgb(13.6470588235%, 33.9660130719%, 54.5882352941%);
+}
+.lux-tag span {
+  vertical-align: middle;
+}
+.lux-tag .append-icon .lux-icon {
+  margin: 0 0 0 6px;
+}
+.lux-tag .prepend-icon .lux-icon {
+  margin: 0 4px 0 0;
+}
+.tag .prepend-icon {
+  padding-right: 2px;
+}
+.tag a:hover,
+.tag a:focus {
+  border-color: var(--color-bleu-de-france-dark);
+  color: var(--color-bleu-de-france-dark);
+}
+.filter .append-icon {
+  padding-left: 2px;
+}
+.filter a:hover,
+.filter a:focus {
+  color: var(--color-white);
+  background: var(--color-red);
+  border-color: var(--color-red);
+}

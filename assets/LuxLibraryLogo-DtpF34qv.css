@@ -1,0 +1,62 @@
+/* VUE DESIGN SYSTEM FOCUS AND HOVER HELPERS
+--------------------------------------------- */
+.lux-library-logo a[data-v-67c6f236]:focus, .lux-library-logo a[data-v-67c6f236]:focus-visible {
+  outline: none;
+}
+.lux-library-logo.light a[data-v-67c6f236]:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 0.15rem;
+  text-decoration-color: var(--color-princeton-orange-on-white);
+}
+.lux-library-logo.light a[data-v-67c6f236]:focus-visible {
+  outline: var(--color-princeton-orange-on-white) solid 0.25rem;
+  outline-offset: none;
+  box-shadow: none;
+}
+.lux-library-logo.light a[data-v-67c6f236]:focus-within {
+  text-decoration: underline;
+  text-decoration-color: var(--color-princeton-orange-on-white);
+}
+.lux-library-logo.light a[data-v-67c6f236]:hover, .lux-library-logo.light a[data-v-67c6f236]:focus-within {
+  outline-offset: 0.1rem;
+}
+.lux-library-logo.dark a[data-v-67c6f236]:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 0.15rem;
+  text-decoration-color: var(--color-princeton-orange-on-black);
+}
+.lux-library-logo.dark a[data-v-67c6f236]:focus-visible {
+  outline: var(--color-princeton-orange-on-black) solid 0.25rem;
+  outline-offset: none;
+  box-shadow: none;
+}
+.lux-library-logo.dark a[data-v-67c6f236]:focus-within {
+  text-decoration: underline;
+  text-decoration-color: var(--color-princeton-orange-on-black);
+}
+.lux-library-logo.dark a[data-v-67c6f236]:focus-within {
+  outline-offset: 0.1rem;
+}
+.lux-library-logo.shade a[data-v-67c6f236]:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 0.15rem;
+  text-decoration-color: var(--color-princeton-orange-on-black);
+}
+.lux-library-logo.shade a[data-v-67c6f236]:focus-visible {
+  outline: var(--color-princeton-orange-on-black) solid 0.25rem;
+  outline-offset: none;
+  box-shadow: none;
+}
+.lux-library-logo.shade a[data-v-67c6f236]:focus-within {
+  text-decoration: underline;
+  text-decoration-color: var(--color-princeton-orange-on-black);
+}
+.lux-library-logo.shade a[data-v-67c6f236]:focus-within {
+  outline-offset: 0.1rem;
+}
+.full-logo[data-v-67c6f236] {
+  display: block;
+}

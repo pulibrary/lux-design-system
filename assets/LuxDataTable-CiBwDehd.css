@@ -1,0 +1,196 @@
+/* GLOBAL MIXINS
+--------------------------------------------- */
+/* AUTO SCALING FOR TYPE WITH MIN/MAX SIZES
+
+  @param {Number}  $responsive  - Viewport-based size
+  @param {Number}  $min         - Minimum font size (px)
+  @param {Number}  $max         - Maximum font size (px) (optional)
+
+  @param {Number}  $fallback    - Fallback for viewport-based units (optional)
+
+  @example SCSS - 5vw size, 35px min & 150px max size + 50px fallback:
+
+  @include responsive-font(5vw, 35px, 150px, 50px);
+*/
+/* GLOBAL FUNCTIONS
+--------------------------------------------- */
+/* VUE DESIGN SYSTEM SPACING HELPERS
+--------------------------------------------- */
+/*
+  INSET-SPACE: For interface containers.
+  INSET-SQUISH-SPACE: For buttons, form elements, cells.
+  INLINE-SPACE: For things displayed inline.
+*/
+.lux-data-table[data-v-2338fe96] {
+  border-collapse: collapse;
+  border-spacing: 0;
+  border-left: none;
+  border-right: none;
+  border-bottom: none;
+}
+.lux-data-table caption[data-v-2338fe96] {
+  display: table-caption;
+  text-align: left;
+  font-weight: var(--font-weight-bold);
+  font-family: var(--font-family-text);
+  line-height: var(--line-height-heading);
+  font-size: var(--font-size-x-large);
+  margin-block-end: var(--space-base);
+}
+.lux-data-table thead[data-v-2338fe96] {
+  display: table-header-group;
+  vertical-align: middle;
+}
+.lux-data-table thead tr[data-v-2338fe96] {
+  background-color: var(--color-grayscale-lighter);
+  color: var(--color-rich-black);
+}
+.lux-data-table th[data-v-2338fe96] {
+  line-height: 22px;
+  padding: 20px;
+  font-weight: var(--font-weight-semi-bold);
+  font-family: var(--font-family-text);
+  font-size: var(--font-size-x-small);
+  line-height: var(--line-height-heading);
+  text-align: left;
+  text-transform: uppercase;
+  color: var(--color-grayscale-darker);
+  letter-spacing: 0.5px;
+}
+.lux-data-table th[data-v-2338fe96],
+.lux-data-table td[data-v-2338fe96] {
+  border-bottom: none;
+  border-left: none;
+  border-right: none;
+  border-top: 1px solid rgb(86.0784313725%, 86.0784313725%, 86.0784313725%);
+  padding: 14px 24px;
+  overflow: hidden;
+}
+.lux-data-table th button[data-v-2338fe96] {
+  padding: 0px;
+  font-weight: var(--font-weight-semi-bold);
+  font-family: var(--font-family-text);
+  font-size: var(--font-size-x-small);
+  line-height: var(--line-height-heading);
+  text-align: left;
+  text-transform: uppercase;
+  color: var(--color-grayscale-darker);
+  letter-spacing: 0.5px;
+  display: flex;
+  align-items: center;
+  margin: 0;
+}
+.lux-data-table th button[data-v-2338fe96] .lux-icon {
+  display: initial;
+}
+.lux-data-table tbody tr[data-v-2338fe96] {
+  display: table-row;
+  vertical-align: inherit;
+  background-color: var(--color-white);
+  color: var(--color-grayscale-darker);
+}
+.lux-data-table tbody tr[data-v-2338fe96]:hover {
+  background: var(--color-grayscale-warm-lighter);
+}
+.lux-data-table tbody tr:hover input[data-v-2338fe96] {
+  background: var(--color-grayscale-warm-lighter);
+}
+.lux-data-table tbody[data-v-2338fe96] {
+  background-color: #fff;
+}
+.lux-data-table td[data-v-2338fe96] {
+  color: var(--color-rich-black);
+  font-weight: var(--font-weight-regular);
+  font-family: var(--font-family-text);
+  font-size: var(--font-size-base);
+  line-height: 1.2;
+  text-align: left;
+}
+.lux-data-table td input[data-v-2338fe96] {
+  position: relative;
+  width: auto;
+  cursor: pointer;
+}
+.lux-data-table td input[data-v-2338fe96]:hover, .lux-data-table td input[data-v-2338fe96]:focus, .lux-data-table td input[data-v-2338fe96]:checked {
+  box-shadow: none;
+  border: 0;
+}
+.lux-data-table td input[data-v-2338fe96]::before,
+.lux-data-table td input[data-v-2338fe96]::after {
+  position: absolute;
+  content: "";
+  /*Needed for the line-height to take effect*/
+  display: inline-block;
+}
+.lux-data-table td[data-v-2338fe96] {
+  /*Outer box of the fake checkbox*/
+}
+.lux-data-table td input[data-v-2338fe96]::before {
+  height: 16px;
+  width: 16px;
+  background-color: var(--color-white);
+  border: 0;
+  border-radius: 3px;
+  box-shadow: inset 0 1px 0 0 color-mix(in srgb, var(--color-rich-black) 7%, transparent), 0 0 0 1px rgb(80%, 81.3333333333%, 82.7450980392%);
+}
+.lux-data-table td[data-v-2338fe96] {
+  /* On mouse-over, add a grey background color */
+}
+.lux-data-table td input[data-v-2338fe96]:not([disabled]):hover::before {
+  box-shadow: 0 1px 5px 0 color-mix(in srgb, var(--color-rich-black) 7%, transparent), 0 0 0 1px rgb(60%, 62.6666666667%, 65.4901960784%);
+}
+.lux-data-table td input[data-v-2338fe96]:checked::before {
+  transition: box-shadow 0.2s ease;
+  background-color: var(--color-bleu-de-france);
+  box-shadow: inset 0 0 0 1px var(--color-bleu-de-france), 0 0 0 1px rgb(44, 110, 175);
+  outline: 0;
+}
+.lux-data-table td[data-v-2338fe96] {
+  /*Checkmark of the fake checkbox*/
+}
+.lux-data-table td input[data-v-2338fe96]::after {
+  height: 5px;
+  width: 10px;
+  border-left: 2px solid var(--color-white);
+  border-bottom: 2px solid var(--color-white);
+  transform: rotate(-45deg);
+  left: 2px;
+  top: 3px;
+}
+.lux-data-table td[data-v-2338fe96] {
+  /*Hide the checkmark by default*/
+}
+.lux-data-table td input[type=checkbox][data-v-2338fe96]::after {
+  content: none;
+}
+.lux-data-table td[data-v-2338fe96] {
+  /*Unhide on the checked state*/
+}
+.lux-data-table td input[type=checkbox][data-v-2338fe96]:checked::after {
+  content: "";
+}
+.lux-data-table td[data-v-2338fe96] {
+  /*Adding focus styles on the outer-box of the fake checkbox*/
+}
+.lux-data-table td input[type=checkbox][data-v-2338fe96]:focus::before {
+  transition: box-shadow 0.08s ease;
+  box-shadow: inset 0 0 0 1px rgb(44, 110, 175), 0 0 0 1px rgb(44, 110, 175);
+}
+.lux-data-table .lux-data-table-currency[data-v-2338fe96] {
+  text-align: right;
+}
+.lux-data-table .lux-data-table-currency > span[data-v-2338fe96]::before {
+  content: "$";
+}
+.lux-data-table .lux-data-table-number[data-v-2338fe96] {
+  text-align: right;
+}
+.lux-data-table .lux-data-table-left[data-v-2338fe96] {
+  text-align: left;
+}
+.lux-data-table .lux-data-table-center[data-v-2338fe96] {
+  text-align: center;
+}
+.lux-data-table .lux-data-table-right[data-v-2338fe96] {
+  text-align: right;
+}

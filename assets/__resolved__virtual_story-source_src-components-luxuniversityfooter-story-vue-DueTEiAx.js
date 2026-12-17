@@ -1,0 +1,4 @@
+//#region ../../../../__resolved__virtual:story-source:src-components-luxuniversityfooter-story-vue
+var __resolved__virtual_story_source_src_components_luxuniversityfooter_story_vue_default = "<template>\n  <Story title=\"LuxUniversityFooter\" :layout=\"{ type: 'grid' }\">\n    <Variant title=\"dark\">\n      <lux-university-footer theme=\"dark\"></lux-university-footer>\n    </Variant>\n  </Story>\n</template>\n\n<script setup>\nimport \"../assets/styles/reset.css\"\nimport \"../assets/styles/stack.css\"\nimport \"../assets/styles/variables.css\"\nimport LuxUniversityFooter from \"./LuxUniversityFooter.vue\"\n<\/script>\n\n<docs lang=\"md\">\n```\n<lux-university-footer theme=\"dark\"></lux-university-footer>\n```\n</docs>\n";
+//#endregion
+export { __resolved__virtual_story_source_src_components_luxuniversityfooter_story_vue_default as default };

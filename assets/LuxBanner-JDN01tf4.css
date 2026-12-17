@@ -1,0 +1,99 @@
+@charset "UTF-8";
+/* GLOBAL MIXINS
+--------------------------------------------- */
+/* AUTO SCALING FOR TYPE WITH MIN/MAX SIZES
+
+  @param {Number}  $responsive  - Viewport-based size
+  @param {Number}  $min         - Minimum font size (px)
+  @param {Number}  $max         - Maximum font size (px) (optional)
+
+  @param {Number}  $fallback    - Fallback for viewport-based units (optional)
+
+  @example SCSS - 5vw size, 35px min & 150px max size + 50px fallback:
+
+  @include responsive-font(5vw, 35px, 150px, 50px);
+*/
+/* GLOBAL FUNCTIONS
+--------------------------------------------- */
+/* GLOBAL MIXINS
+--------------------------------------------- */
+/* AUTO SCALING FOR TYPE WITH MIN/MAX SIZES
+
+  @param {Number}  $responsive  - Viewport-based size
+  @param {Number}  $min         - Minimum font size (px)
+  @param {Number}  $max         - Maximum font size (px) (optional)
+
+  @param {Number}  $fallback    - Fallback for viewport-based units (optional)
+
+  @example SCSS - 5vw size, 35px min & 150px max size + 50px fallback:
+
+  @include responsive-font(5vw, 35px, 150px, 50px);
+*/
+.lux-banner-fullscreen {
+  position: fixed;
+  top: 5vh;
+  left: 50%; /* move the left edge to the center … */
+  margin-left: -25vw !important; /* … and move it to the left half the box’ width. */
+  z-index: var(--z-index-modal);
+  width: 50vw;
+}
+.lux-banner {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+  font-family: var(--font-family-text);
+}
+.lux-banner-dismissible > span {
+  width: calc(100% - 25px);
+  display: inline-block;
+}
+.lux-banner-dismissible .lux-banner__close {
+  position: absolute;
+  top: calc(var(--space-xx-small) * -1);
+  right: -5px;
+  padding: 0.75rem 1.25rem;
+  color: inherit;
+}
+.lux-announcement {
+  position: relative;
+  background: #1da3ff;
+  background: var(--color-bleu-de-france-dark);
+  color: white;
+  padding: 1.5rem 0.5rem 0.5rem 0.5rem;
+  transition: 0.2s;
+  z-index: 1;
+}
+.lux-announcement a {
+  color: white;
+  transition: 0.25s ease;
+}
+.lux-announcement a:hover {
+  opacity: 0.75;
+}
+.lux-announcement button.lux-announcement__close {
+  padding: 0;
+  cursor: pointer;
+  background: 0 0;
+  border: 0;
+  -webkit-appearance: none;
+}
+.lux-announcement__close {
+  position: absolute;
+  right: 15px;
+  top: 5px;
+  font-size: 18px;
+  width: 25px;
+  height: 25px;
+  font-weight: 600;
+  text-align: center;
+  cursor: pointer;
+  color: white;
+  opacity: 0.65;
+  transition: 0.25s ease;
+}
+.lux-announcement__close:hover {
+  opacity: 1;
+}
+.open {
+  top: 0;
+}

@@ -1,0 +1,193 @@
+/* GLOBAL MIXINS
+--------------------------------------------- */
+/* AUTO SCALING FOR TYPE WITH MIN/MAX SIZES
+
+  @param {Number}  $responsive  - Viewport-based size
+  @param {Number}  $min         - Minimum font size (px)
+  @param {Number}  $max         - Maximum font size (px) (optional)
+
+  @param {Number}  $fallback    - Fallback for viewport-based units (optional)
+
+  @example SCSS - 5vw size, 35px min & 150px max size + 50px fallback:
+
+  @include responsive-font(5vw, 35px, 150px, 50px);
+*/
+/* GLOBAL FUNCTIONS
+--------------------------------------------- */
+/* GLOBAL MIXINS
+--------------------------------------------- */
+/* AUTO SCALING FOR TYPE WITH MIN/MAX SIZES
+
+  @param {Number}  $responsive  - Viewport-based size
+  @param {Number}  $min         - Minimum font size (px)
+  @param {Number}  $max         - Maximum font size (px) (optional)
+
+  @param {Number}  $fallback    - Fallback for viewport-based units (optional)
+
+  @example SCSS - 5vw size, 35px min & 150px max size + 50px fallback:
+
+  @include responsive-font(5vw, 35px, 150px, 50px);
+*/
+/* VUE DESIGN SYSTEM FOCUS AND HOVER HELPERS
+--------------------------------------------- */
+/**
+   * Styles in a top-level App component and in layout components may be global,
+   * but all other components should always be scoped (using either scoped
+   * attribute or class based scoping).
+   */
+.lux-library-header[data-v-164e15e3] {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+  border-bottom: 1px solid var(--color-princeton-orange-on-black);
+  font-family: var(--font-family-heading);
+  position: relative;
+}
+.lux-library-header[data-v-164e15e3] .lux-main-menu {
+  width: auto;
+}
+@media (max-width: 899px) {
+.lux-library-header[data-v-164e15e3] .lux-main-menu .lux-main-menu-list.lux-show {
+    top: 50px;
+}
+}
+.lux-library-header[data-v-164e15e3] .lux-main-menu .lux-submenu-toggle {
+  padding-right: 25px;
+}
+@media (min-width: 900px) {
+.lux-library-header[data-v-164e15e3] .lux-main-menu .lux-submenu-toggle {
+    color: var(--color-white);
+}
+}
+.lux-library-header[data-v-164e15e3] .lux-main-menu-list li:last-child ul {
+  left: initial;
+  right: 0;
+}
+.lux-library-header.dark[data-v-164e15e3] {
+  background: var(--color-gray-100);
+}
+.lux-library-header.dark a.lux-app-name[data-v-164e15e3]:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 0.15rem;
+  text-decoration-color: var(--color-princeton-orange-on-black);
+}
+.lux-library-header.dark a.lux-app-name[data-v-164e15e3]:focus-visible {
+  outline: var(--color-princeton-orange-on-black) solid 0.25rem;
+  outline-offset: none;
+  box-shadow: none;
+}
+.lux-library-header.dark a.lux-app-name[data-v-164e15e3]:focus-within {
+  text-decoration: underline;
+  text-decoration-color: var(--color-princeton-orange-on-black);
+}
+.lux-library-header.shade[data-v-164e15e3] {
+  background: var(--color-grayscale-darker);
+}
+.lux-library-header.shade a.lux-app-name[data-v-164e15e3]:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 0.15rem;
+  text-decoration-color: var(--color-princeton-orange-on-black);
+}
+.lux-library-header.shade a.lux-app-name[data-v-164e15e3]:focus-visible {
+  outline: var(--color-princeton-orange-on-black) solid 0.25rem;
+  outline-offset: none;
+  box-shadow: none;
+}
+.lux-library-header.shade a.lux-app-name[data-v-164e15e3]:focus-within {
+  text-decoration: underline;
+  text-decoration-color: var(--color-princeton-orange-on-black);
+}
+.lux-library-header.light[data-v-164e15e3] {
+  background: var(--color-white);
+}
+.lux-library-header.light .lux-app-name[data-v-164e15e3]:not(:empty) {
+  color: var(--color-rich-black);
+}
+.lux-library-header.light a.lux-app-name[data-v-164e15e3]:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 0.15rem;
+  text-decoration-color: var(--color-princeton-orange-on-white);
+}
+.lux-library-header.light a.lux-app-name[data-v-164e15e3]:focus-visible {
+  outline: var(--color-princeton-orange-on-white) solid 0.25rem;
+  outline-offset: none;
+  box-shadow: none;
+}
+.lux-library-header.light a.lux-app-name[data-v-164e15e3]:focus-within {
+  text-decoration: underline;
+  text-decoration-color: var(--color-princeton-orange-on-white);
+}
+.lux-header-content[data-v-164e15e3] {
+  align-items: center;
+  display: flex;
+  padding: 0;
+}
+@media (min-width: 900px) {
+.lux-header-content[data-v-164e15e3] {
+    flex-direction: row;
+    max-width: 1440px;
+    padding: 0 1rem;
+}
+}
+.lux-library-logo[data-v-164e15e3] {
+  margin: var(--lux-library-logo-margin-small);
+  width: var(--lux-library-logo-width-small);
+}
+@media (min-width: 900px) {
+.lux-library-logo[data-v-164e15e3] {
+    margin: var(--lux-library-logo-margin-large);
+    width: var(--lux-library-logo-width-large);
+    margin-left: 0.5rem;
+}
+}
+.lux-app-name[data-v-164e15e3]:not(:empty) {
+  align-self: center;
+  border-left: 0;
+  color: var(--color-white);
+  display: flex;
+  font-size: var(--font-size-x-large);
+  font-weight: 400;
+  letter-spacing: 1px;
+  line-height: 33px;
+  padding-left: 1rem;
+  text-align: center;
+  text-decoration: none;
+  margin: 0px;
+}
+.lux-app-name:not(:empty) .full-name[data-v-164e15e3] {
+  display: none;
+}
+@media (min-width: 900px) {
+.lux-app-name[data-v-164e15e3]:not(:empty) {
+    border-left: 1px solid var(--color-grayscale-light);
+    height: 35px;
+    padding: 0 0 0 1rem;
+    text-align: left;
+}
+.lux-app-name:not(:empty) .full-name[data-v-164e15e3] {
+    display: block;
+    font-size: var(--font-size-large);
+}
+.lux-app-name:not(:empty) .abbr-name[data-v-164e15e3] {
+    display: none;
+}
+}
+@media (max-width: 899px) {
+.lux-app-name[data-v-164e15e3]:not(:empty) {
+    border-left: 1px solid var(--color-grayscale-light);
+    height: 35px;
+    margin: 0 0 0 1rem;
+    padding: 0 0 0 1rem;
+    text-align: left;
+}
+.lux-app-name:not(:empty) .full-name[data-v-164e15e3] {
+    display: none;
+}
+.lux-app-name:not(:empty) .abbr-name[data-v-164e15e3] {
+    display: block;
+    font-size: var(--font-size-base);
+}
+}

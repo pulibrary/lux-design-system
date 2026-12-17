@@ -1,0 +1,273 @@
+/* GLOBAL MIXINS
+--------------------------------------------- */
+/* AUTO SCALING FOR TYPE WITH MIN/MAX SIZES
+
+  @param {Number}  $responsive  - Viewport-based size
+  @param {Number}  $min         - Minimum font size (px)
+  @param {Number}  $max         - Maximum font size (px) (optional)
+
+  @param {Number}  $fallback    - Fallback for viewport-based units (optional)
+
+  @example SCSS - 5vw size, 35px min & 150px max size + 50px fallback:
+
+  @include responsive-font(5vw, 35px, 150px, 50px);
+*/
+/* GLOBAL FUNCTIONS
+--------------------------------------------- */
+/* GLOBAL MIXINS
+--------------------------------------------- */
+/* AUTO SCALING FOR TYPE WITH MIN/MAX SIZES
+
+  @param {Number}  $responsive  - Viewport-based size
+  @param {Number}  $min         - Minimum font size (px)
+  @param {Number}  $max         - Maximum font size (px) (optional)
+
+  @param {Number}  $fallback    - Fallback for viewport-based units (optional)
+
+  @example SCSS - 5vw size, 35px min & 150px max size + 50px fallback:
+
+  @include responsive-font(5vw, 35px, 150px, 50px);
+*/
+/* VUE DESIGN SYSTEM FOCUS AND HOVER HELPERS
+--------------------------------------------- */
+.lux-privacy-notice[data-v-fbcf6a30] {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+  font-family: var(--font-family-heading);
+  font-size: var(--font-size-base);
+  line-height: var(--line-height-heading);
+}
+.lux-privacy-notice[data-v-fbcf6a30] .lux-link {
+  box-shadow: none;
+}
+.lux-privacy-notice a[data-v-fbcf6a30] {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.lux-privacy-notice.dark a[data-v-fbcf6a30] {
+  color: var(--color-white);
+  background: var(--color-gray-100);
+}
+.lux-privacy-notice.dark a[data-v-fbcf6a30]:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 0.15rem;
+  text-decoration-color: var(--color-princeton-orange-on-black);
+}
+.lux-privacy-notice.dark a[data-v-fbcf6a30]:focus-visible {
+  outline: var(--color-princeton-orange-on-black) solid 0.25rem;
+  outline-offset: none;
+  box-shadow: none;
+}
+.lux-privacy-notice.dark a[data-v-fbcf6a30]:focus-within {
+  text-decoration: underline;
+  text-decoration-color: var(--color-princeton-orange-on-black);
+}
+.lux-privacy-notice.shade a[data-v-fbcf6a30] {
+  color: var(--color-white);
+  background: var(--color-grayscale-darker);
+}
+.lux-privacy-notice.shade a[data-v-fbcf6a30]:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 0.15rem;
+  text-decoration-color: var(--color-princeton-orange-on-black);
+}
+.lux-privacy-notice.shade a[data-v-fbcf6a30]:focus-visible {
+  outline: var(--color-princeton-orange-on-black) solid 0.25rem;
+  outline-offset: none;
+  box-shadow: none;
+}
+.lux-privacy-notice.shade a[data-v-fbcf6a30]:focus-within {
+  text-decoration: underline;
+  text-decoration-color: var(--color-princeton-orange-on-black);
+}
+.lux-privacy-notice.light a[data-v-fbcf6a30] {
+  color: var(--color-rich-black);
+  background: var(--color-white);
+}
+.lux-privacy-notice.light a[data-v-fbcf6a30]:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 0.15rem;
+  text-decoration-color: var(--color-princeton-orange-on-white);
+}
+.lux-privacy-notice.light a[data-v-fbcf6a30]:focus-visible {
+  outline: var(--color-princeton-orange-on-white) solid 0.25rem;
+  outline-offset: none;
+  box-shadow: none;
+}
+.lux-privacy-notice.light a[data-v-fbcf6a30]:focus-within {
+  text-decoration: underline;
+  text-decoration-color: var(--color-princeton-orange-on-white);
+}/* VUE DESIGN SYSTEM SPACING HELPERS
+--------------------------------------------- */
+/*
+  INSET-SPACE: For interface containers.
+  INSET-SQUISH-SPACE: For buttons, form elements, cells.
+  INLINE-SPACE: For things displayed inline.
+*/
+/* GLOBAL MIXINS
+--------------------------------------------- */
+/* AUTO SCALING FOR TYPE WITH MIN/MAX SIZES
+
+  @param {Number}  $responsive  - Viewport-based size
+  @param {Number}  $min         - Minimum font size (px)
+  @param {Number}  $max         - Maximum font size (px) (optional)
+
+  @param {Number}  $fallback    - Fallback for viewport-based units (optional)
+
+  @example SCSS - 5vw size, 35px min & 150px max size + 50px fallback:
+
+  @include responsive-font(5vw, 35px, 150px, 50px);
+*/
+/* GLOBAL FUNCTIONS
+--------------------------------------------- */
+/* VUE DESIGN SYSTEM FOCUS AND HOVER HELPERS
+--------------------------------------------- */
+.bottom-layout[data-v-ff32b8f0] {
+  border-top: 1px solid rgba(255, 255, 255, 0.3);
+}
+.lux-university-footer[data-v-ff32b8f0] {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+  font-family: var(--font-family-heading);
+  line-height: var(--line-height-heading);
+  color: var(--color-white);
+  background: var(--color-gray-100);
+}
+.lux-university-footer.dark a[data-v-ff32b8f0] {
+  text-decoration: none;
+  color: var(--color-white);
+}
+.lux-university-footer.dark a[data-v-ff32b8f0]:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 0.15rem;
+  text-decoration-color: var(--color-princeton-orange-on-black);
+}
+.lux-university-footer.dark a[data-v-ff32b8f0]:focus-visible {
+  outline: var(--color-princeton-orange-on-black) solid 0.25rem;
+  outline-offset: none;
+  box-shadow: none;
+}
+.lux-university-footer.dark a[data-v-ff32b8f0]:focus-within {
+  text-decoration: underline;
+  text-decoration-color: var(--color-princeton-orange-on-black);
+}
+.lux-university-footer.shade[data-v-ff32b8f0] {
+  background: var(--color-grayscale-darker);
+}
+.lux-university-footer.shade a[data-v-ff32b8f0] {
+  text-decoration: none;
+  color: var(--color-white);
+}
+.lux-university-footer.shade a[data-v-ff32b8f0]:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 0.15rem;
+  text-decoration-color: var(--color-princeton-orange-on-black);
+}
+.lux-university-footer.shade a[data-v-ff32b8f0]:focus-visible {
+  outline: var(--color-princeton-orange-on-black) solid 0.25rem;
+  outline-offset: none;
+  box-shadow: none;
+}
+.lux-university-footer.shade a[data-v-ff32b8f0]:focus-within {
+  text-decoration: underline;
+  text-decoration-color: var(--color-princeton-orange-on-black);
+}
+.lux-university-footer.light[data-v-ff32b8f0] {
+  background: var(--color-white);
+}
+.lux-university-footer.light a[data-v-ff32b8f0] {
+  text-decoration: none;
+  color: var(--color-rich-black);
+}
+.lux-university-footer.light a[data-v-ff32b8f0]:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 0.15rem;
+  text-decoration-color: var(--color-princeton-orange-on-black);
+}
+.lux-university-footer.light a[data-v-ff32b8f0]:focus-visible {
+  outline: var(--color-princeton-orange-on-black) solid 0.25rem;
+  outline-offset: none;
+  box-shadow: none;
+}
+.lux-university-footer.light a[data-v-ff32b8f0]:focus-within {
+  text-decoration: underline;
+  text-decoration-color: var(--color-princeton-orange-on-black);
+}
+.lux-footer-bottom[data-v-ff32b8f0] {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+}
+@media (min-width: 900px) {
+.lux-footer-bottom[data-v-ff32b8f0] {
+    max-width: 1440px;
+}
+}
+@media (max-width: 899px) {
+.lux-footer-bottom[data-v-ff32b8f0] {
+    flex-direction: column;
+    padding-top: 10px;
+    padding-bottom: 8px;
+}
+}
+.lux-footer-content[data-v-ff32b8f0] {
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  align-items: stretch;
+  padding: 0rem 1rem 0rem 1rem;
+}
+@media (min-width: 900px) {
+.lux-footer-content[data-v-ff32b8f0] {
+    max-width: 1440px;
+}
+}
+.lux-university-links[data-v-ff32b8f0] {
+  order: 0;
+  display: flex;
+  flex-flow: column wrap;
+  align-self: auto;
+  justify-content: center;
+  flex-wrap: wrap;
+  padding: 0.5rem 0 0.5rem 0;
+}
+@media (min-width: 900px) {
+.lux-university-links[data-v-ff32b8f0] {
+    flex: 1;
+    padding-left: 0.5rem;
+}
+}
+.lux-university-links .policy-links[data-v-ff32b8f0] {
+  display: flow-root;
+  text-align: left;
+  flex: 0 0 33.3333%;
+  font-size: smaller;
+}
+.lux-university-links.pu-logo-white[data-v-ff32b8f0] {
+  align-content: end;
+  padding-right: 0.5rem;
+}
+@media (max-width: 899px) {
+.lux-university-links.pu-logo-white[data-v-ff32b8f0] {
+    align-content: flex-start;
+}
+}
+@media (min-width: 900px) {
+.lux-university-links.center-panel[data-v-ff32b8f0] {
+    align-content: center;
+    text-align: center;
+}
+}
+@media (max-width: 899px) {
+.lux-university-links.center-panel[data-v-ff32b8f0] {
+    padding-top: 1em;
+}
+}

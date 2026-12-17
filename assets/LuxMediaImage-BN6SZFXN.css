@@ -1,0 +1,91 @@
+/* GLOBAL MIXINS
+--------------------------------------------- */
+/* AUTO SCALING FOR TYPE WITH MIN/MAX SIZES
+
+  @param {Number}  $responsive  - Viewport-based size
+  @param {Number}  $min         - Minimum font size (px)
+  @param {Number}  $max         - Maximum font size (px) (optional)
+
+  @param {Number}  $fallback    - Fallback for viewport-based units (optional)
+
+  @example SCSS - 5vw size, 35px min & 150px max size + 50px fallback:
+
+  @include responsive-font(5vw, 35px, 150px, 50px);
+*/
+/* GLOBAL FUNCTIONS
+--------------------------------------------- */
+/* GLOBAL MIXINS
+--------------------------------------------- */
+/* AUTO SCALING FOR TYPE WITH MIN/MAX SIZES
+
+  @param {Number}  $responsive  - Viewport-based size
+  @param {Number}  $min         - Minimum font size (px)
+  @param {Number}  $max         - Maximum font size (px) (optional)
+
+  @param {Number}  $fallback    - Fallback for viewport-based units (optional)
+
+  @example SCSS - 5vw size, 35px min & 150px max size + 50px fallback:
+
+  @include responsive-font(5vw, 35px, 150px, 50px);
+*/
+.lux-media-image[data-v-327f7a2b] {
+  --lux-stack-space: var(--space-base);
+  font-family: var(--font-family-text);
+  line-height: var(--line-height-base);
+  color: var(--color-rich-black);
+  overflow: hidden;
+  position: relative;
+  height: auto;
+}
+.lux-media-image img[data-v-327f7a2b] {
+  background-color: var(--color-grayscale-lighter);
+  height: auto;
+  max-width: 100%;
+  vertical-align: middle;
+}
+.lux-media-image .lux-cover[data-v-327f7a2b] {
+  object-fit: cover;
+}
+.lux-media-image .lux-contain[data-v-327f7a2b] {
+  object-fit: contain;
+}
+.lux-media-image .lux-icon[data-v-327f7a2b] {
+  display: none;
+}
+.lux-media-image.lux-default-thumbnail[data-v-327f7a2b] {
+  background: var(--color-grayscale);
+  display: flex;
+  align-items: center;
+}
+.lux-media-image.lux-default-thumbnail .lux-icon[data-v-327f7a2b] {
+  display: block;
+}
+.lux-media-image.lux-default-thumbnail .lux-svg-icon[data-v-327f7a2b],
+.lux-media-image.lux-default-thumbnail svg[data-v-327f7a2b] {
+  display: block;
+  margin: auto;
+}
+.lux-small[data-v-327f7a2b] {
+  height: 100px;
+  width: 100%;
+}
+.lux-small img[data-v-327f7a2b] {
+  height: 100px;
+  max-width: 100%;
+}
+.lux-medium[data-v-327f7a2b] {
+  height: 200px;
+  width: 100%;
+}
+.lux-medium img[data-v-327f7a2b] {
+  height: 200px;
+  max-width: 100%;
+}
+.lux-large[data-v-327f7a2b] {
+  height: 300px;
+  width: 100%;
+}
+.lux-large img[data-v-327f7a2b] {
+  height: 300px;
+  max-width: 100%;
+}

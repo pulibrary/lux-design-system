@@ -1,0 +1,209 @@
+/* GLOBAL MIXINS
+--------------------------------------------- */
+/* AUTO SCALING FOR TYPE WITH MIN/MAX SIZES
+
+  @param {Number}  $responsive  - Viewport-based size
+  @param {Number}  $min         - Minimum font size (px)
+  @param {Number}  $max         - Maximum font size (px) (optional)
+
+  @param {Number}  $fallback    - Fallback for viewport-based units (optional)
+
+  @example SCSS - 5vw size, 35px min & 150px max size + 50px fallback:
+
+  @include responsive-font(5vw, 35px, 150px, 50px);
+*/
+/* GLOBAL FUNCTIONS
+--------------------------------------------- */
+/* GLOBAL MIXINS
+--------------------------------------------- */
+/* AUTO SCALING FOR TYPE WITH MIN/MAX SIZES
+
+  @param {Number}  $responsive  - Viewport-based size
+  @param {Number}  $min         - Minimum font size (px)
+  @param {Number}  $max         - Maximum font size (px) (optional)
+
+  @param {Number}  $fallback    - Fallback for viewport-based units (optional)
+
+  @example SCSS - 5vw size, 35px min & 150px max size + 50px fallback:
+
+  @include responsive-font(5vw, 35px, 150px, 50px);
+*/
+.lux-logo-you-tube[data-v-48923b1f] {
+  transform: translate(0, 3px);
+}
+.lux-library-contact[data-v-48923b1f] {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-x-small);
+  font-family: var(--font-family-heading);
+  font-size: var(--font-size-base);
+  line-height: var(--line-height-base);
+  color: var(--color-rich-black);
+}
+.lux-library-contact a[data-v-48923b1f] {
+  text-decoration: none;
+  color: var(--color-rich-black);
+}
+.lux-library-contact h2[data-v-48923b1f] {
+  color: var(--color-rich-black);
+  font-family: var(--font-family-heading);
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-bold);
+  line-height: var(--line-height-heading);
+}
+.icons[data-v-48923b1f] {
+  list-style-type: none;
+  margin-block: 0 var(--space-x-small);
+  padding: 0;
+}
+.icons li[data-v-48923b1f] {
+  display: inline;
+  padding-right: 5px;
+}/* GLOBAL MIXINS
+--------------------------------------------- */
+/* AUTO SCALING FOR TYPE WITH MIN/MAX SIZES
+
+  @param {Number}  $responsive  - Viewport-based size
+  @param {Number}  $min         - Minimum font size (px)
+  @param {Number}  $max         - Maximum font size (px) (optional)
+
+  @param {Number}  $fallback    - Fallback for viewport-based units (optional)
+
+  @example SCSS - 5vw size, 35px min & 150px max size + 50px fallback:
+
+  @include responsive-font(5vw, 35px, 150px, 50px);
+*/
+/* GLOBAL FUNCTIONS
+--------------------------------------------- */
+/* GLOBAL MIXINS
+--------------------------------------------- */
+/* AUTO SCALING FOR TYPE WITH MIN/MAX SIZES
+
+  @param {Number}  $responsive  - Viewport-based size
+  @param {Number}  $min         - Minimum font size (px)
+  @param {Number}  $max         - Maximum font size (px) (optional)
+
+  @param {Number}  $fallback    - Fallback for viewport-based units (optional)
+
+  @example SCSS - 5vw size, 35px min & 150px max size + 50px fallback:
+
+  @include responsive-font(5vw, 35px, 150px, 50px);
+*/
+.lux-accessibility[data-v-877dfdf9] {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+  font-family: var(--font-family-heading);
+  font-size: var(--font-size-x-small);
+  line-height: var(--line-height-heading);
+  color: var(--color-rich-black);
+}
+.lux-accessibility a[data-v-877dfdf9] {
+  color: var(--color-rich-black);
+  text-decoration: none;
+}
+.lux-accessibility a[data-v-877dfdf9]:hover, .lux-accessibility a[data-v-877dfdf9]:focus {
+  text-decoration: underline;
+}
+.lux-copyright[data-v-77c497c0] {
+  margin-block-end: var(--space-xx-small);
+  font-family: var(--font-family-heading);
+  font-size: var(--font-size-x-small);
+  line-height: var(--line-height-heading);
+  color: var(--color-rich-black);
+}
+/* VUE DESIGN SYSTEM SPACING HELPERS
+--------------------------------------------- */
+/*
+  INSET-SPACE: For interface containers.
+  INSET-SQUISH-SPACE: For buttons, form elements, cells.
+  INLINE-SPACE: For things displayed inline.
+*/
+/* GLOBAL MIXINS
+--------------------------------------------- */
+/* AUTO SCALING FOR TYPE WITH MIN/MAX SIZES
+
+  @param {Number}  $responsive  - Viewport-based size
+  @param {Number}  $min         - Minimum font size (px)
+  @param {Number}  $max         - Maximum font size (px) (optional)
+
+  @param {Number}  $fallback    - Fallback for viewport-based units (optional)
+
+  @example SCSS - 5vw size, 35px min & 150px max size + 50px fallback:
+
+  @include responsive-font(5vw, 35px, 150px, 50px);
+*/
+/* GLOBAL FUNCTIONS
+--------------------------------------------- */
+/* GLOBAL MIXINS
+--------------------------------------------- */
+/* AUTO SCALING FOR TYPE WITH MIN/MAX SIZES
+
+  @param {Number}  $responsive  - Viewport-based size
+  @param {Number}  $min         - Minimum font size (px)
+  @param {Number}  $max         - Maximum font size (px) (optional)
+
+  @param {Number}  $fallback    - Fallback for viewport-based units (optional)
+
+  @example SCSS - 5vw size, 35px min & 150px max size + 50px fallback:
+
+  @include responsive-font(5vw, 35px, 150px, 50px);
+*/
+.lux-special-collections-footer[data-v-d9aaa3b7] {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+  font-family: var(--font-family-heading);
+  line-height: var(--line-height-heading);
+  color: var(--color-rich-black);
+  background: var(--color-grayscale-lighter);
+  padding-bottom: 1em;
+}
+.lux-footer-content[data-v-d9aaa3b7] {
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  justify-content: center;
+  align-content: stretch;
+  align-items: flex-start;
+  padding: 1em;
+}
+@media (min-width: 900px) {
+.lux-footer-content[data-v-d9aaa3b7] {
+    flex-direction: row;
+    max-width: 1170px;
+}
+}
+.lux-library-links[data-v-d9aaa3b7] {
+  order: 0;
+  align-self: auto;
+}
+@media (min-width: 900px) {
+.lux-library-links[data-v-d9aaa3b7] {
+    flex: 1;
+}
+}
+.lux-library-links h2[data-v-d9aaa3b7] {
+  font-family: var(--font-family-heading);
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-bold);
+}
+.lux-library-links a[data-v-d9aaa3b7] {
+  text-decoration: none;
+  color: var(--color-rich-black);
+}
+.lux-library-links a[data-v-d9aaa3b7]:hover, .lux-library-links a[data-v-d9aaa3b7]:focus {
+  text-decoration: underline;
+}
+.lux-library-links ul[data-v-d9aaa3b7] {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+.lux-library-links ul li[data-v-d9aaa3b7] {
+  line-height: var(--line-height-base);
+  font-size: var(--font-size-small);
+}

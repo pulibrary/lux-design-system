@@ -1,0 +1,91 @@
+/* VUE DESIGN SYSTEM SPACING HELPERS
+--------------------------------------------- */
+/*
+  INSET-SPACE: For interface containers.
+  INSET-SQUISH-SPACE: For buttons, form elements, cells.
+  INLINE-SPACE: For things displayed inline.
+*/
+/* GLOBAL MIXINS
+--------------------------------------------- */
+/* AUTO SCALING FOR TYPE WITH MIN/MAX SIZES
+
+  @param {Number}  $responsive  - Viewport-based size
+  @param {Number}  $min         - Minimum font size (px)
+  @param {Number}  $max         - Maximum font size (px) (optional)
+
+  @param {Number}  $fallback    - Fallback for viewport-based units (optional)
+
+  @example SCSS - 5vw size, 35px min & 150px max size + 50px fallback:
+
+  @include responsive-font(5vw, 35px, 150px, 50px);
+*/
+/* GLOBAL FUNCTIONS
+--------------------------------------------- */
+/* GLOBAL MIXINS
+--------------------------------------------- */
+/* AUTO SCALING FOR TYPE WITH MIN/MAX SIZES
+
+  @param {Number}  $responsive  - Viewport-based size
+  @param {Number}  $min         - Minimum font size (px)
+  @param {Number}  $max         - Maximum font size (px) (optional)
+
+  @param {Number}  $fallback    - Fallback for viewport-based units (optional)
+
+  @example SCSS - 5vw size, 35px min & 150px max size + 50px fallback:
+
+  @include responsive-font(5vw, 35px, 150px, 50px);
+*/
+/* VUE DESIGN SYSTEM FOCUS AND HOVER HELPERS
+--------------------------------------------- */
+fieldset[data-v-97288885] {
+  border: 0;
+  padding: 0;
+}
+.lux-input[data-v-97288885] {
+  font-weight: var(--font-weight-regular);
+  font-family: var(--font-family-text);
+  font-size: var(--font-size-base);
+}
+.lux-input legend[data-v-97288885] {
+  margin-bottom: var(--space-x-small);
+}
+.lux-input label[data-v-97288885] {
+  padding-inline-end: var(--space-base);
+}
+.lux-radio[data-v-97288885] {
+  font-family: var(--font-family-text);
+  line-height: var(--line-height-base);
+  display: flex;
+}
+.lux-radio label[data-v-97288885] {
+  cursor: pointer;
+  padding-inline-start: var(--space-xx-small);
+  margin-top: calc(var(--font-size-base) * 0.175);
+  margin-bottom: calc(var(--font-size-base) * 0.175);
+}
+.lux-inline[data-v-97288885] {
+  display: inline-block;
+}
+[disabled] + label[data-v-97288885] {
+  cursor: not-allowed;
+  color: var(--color-grayscale);
+}
+input[type=radio][data-v-97288885] {
+  width: calc(var(--font-size-base) * 1.35);
+  height: calc(var(--font-size-base) * 1.35);
+}
+input[type=radio][data-v-97288885]:focus-visible:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 0.15rem;
+  text-decoration-color: var(--color-princeton-orange-on-black);
+}
+input[type=radio][data-v-97288885]:focus-visible:focus-visible {
+  outline: var(--color-princeton-orange-on-black) solid 0.25rem;
+  outline-offset: none;
+  box-shadow: none;
+}
+input[type=radio][data-v-97288885]:focus-visible:focus-within {
+  text-decoration: underline;
+  text-decoration-color: var(--color-princeton-orange-on-black);
+}

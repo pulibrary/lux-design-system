@@ -1,0 +1,3118 @@
+{
+  "stories": [
+    {
+      "id": "src-components-luxalert-story-vue",
+      "title": "Lux Alert",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-luxalert-story-vue-0",
+          "title": "warning"
+        },
+        {
+          "id": "src-components-luxalert-story-vue-1",
+          "title": "error"
+        },
+        {
+          "id": "src-components-luxalert-story-vue-2",
+          "title": "success"
+        },
+        {
+          "id": "src-components-luxalert-story-vue-3",
+          "title": "info"
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/LuxAlert.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "Lux Alert"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    },
+    {
+      "id": "src-components-luxautocompleteinput-story-vue",
+      "title": "LuxAutocompleteInput",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-luxautocompleteinput-story-vue-0",
+          "title": "Fruit"
+        },
+        {
+          "id": "src-components-luxautocompleteinput-story-vue-1",
+          "title": "Fruit with IDs"
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/LuxAutocompleteInput.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "LuxAutocompleteInput"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    },
+    {
+      "id": "src-components-luxbadge-story-vue",
+      "title": "LuxBadge",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-luxbadge-story-vue-0",
+          "title": "A Green Badge"
+        },
+        {
+          "id": "src-components-luxbadge-story-vue-1",
+          "title": "yellow"
+        },
+        {
+          "id": "src-components-luxbadge-story-vue-2",
+          "title": "blue"
+        },
+        {
+          "id": "src-components-luxbadge-story-vue-3",
+          "title": "gray"
+        },
+        {
+          "id": "src-components-luxbadge-story-vue-4",
+          "title": "red"
+        },
+        {
+          "id": "src-components-luxbadge-story-vue-5",
+          "title": "purple"
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/LuxBadge.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "LuxBadge"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    },
+    {
+      "id": "src-components-luxbanner-story-vue",
+      "title": "LuxBanner",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-luxbanner-story-vue-0",
+          "title": "Fall Semester Announcements We’re currently…"
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/LuxBanner.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "LuxBanner"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    },
+    {
+      "id": "src-components-luxcard-story-vue",
+      "title": "LuxCard",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-luxcard-story-vue-0",
+          "title": "Card without sections"
+        },
+        {
+          "id": "src-components-luxcard-story-vue-1",
+          "title": "Card with sections"
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/LuxCard.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "LuxCard"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    },
+    {
+      "id": "src-components-luxcopytoclipboard-story-vue",
+      "title": "LuxCopyToClipboard",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-luxcopytoclipboard-story-vue-0",
+          "title": "Copy to clipboard"
+        },
+        {
+          "id": "src-components-luxcopytoclipboard-story-vue-1",
+          "title": "Copy to clipboard (1)"
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/LuxCopyToClipboard.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "LuxCopyToClipboard"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    },
+    {
+      "id": "src-components-luxdatatable-story-vue",
+      "title": "LuxDataTable",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-luxdatatable-story-vue-0",
+          "title": "Staff Emails"
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/LuxDataTable.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "LuxDataTable"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    },
+    {
+      "id": "src-components-luxdatepicker-story-vue",
+      "title": "LuxDatePicker",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-luxdatepicker-story-vue-0",
+          "title": "dateRange"
+        },
+        {
+          "id": "src-components-luxdatepicker-story-vue-1",
+          "title": "today"
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/LuxDatePicker.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "LuxDatePicker"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    },
+    {
+      "id": "src-components-luxdialog-story-vue",
+      "title": "LuxDialog",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-luxdialog-story-vue-0",
+          "title": "Open Close Welcome to my dialog!"
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/LuxDialog.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "LuxDialog"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    },
+    {
+      "id": "src-components-luxdropdownmenu-story-vue",
+      "title": "LuxDropdownMenu",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-luxdropdownmenu-story-vue-0",
+          "title": "links"
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/LuxDropdownMenu.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "LuxDropdownMenu"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    },
+    {
+      "id": "src-components-luxgridcontainer-story-vue",
+      "title": "LuxGridContainer",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-luxgridcontainer-story-vue-0",
+          "title": "Grid container can be used to contain grid …"
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/LuxGridContainer.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "LuxGridContainer"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    },
+    {
+      "id": "src-components-luxgriditem-story-vue",
+      "title": "LuxGridItem",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-luxgriditem-story-vue-0",
+          "title": "Grid items can be used to layout a page usi…"
+        },
+        {
+          "id": "src-components-luxgriditem-story-vue-1",
+          "title": "inline styling for demonstration purposes only"
+        },
+        {
+          "id": "src-components-luxgriditem-story-vue-2",
+          "title": "inline styling for demonstration purposes only (1)"
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/LuxGridItem.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "LuxGridItem"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    },
+    {
+      "id": "src-components-luxheading-story-vue",
+      "title": "LuxHeading",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-luxheading-story-vue-0",
+          "title": "h1"
+        },
+        {
+          "id": "src-components-luxheading-story-vue-1",
+          "title": "h2"
+        },
+        {
+          "id": "src-components-luxheading-story-vue-2",
+          "title": "h3"
+        },
+        {
+          "id": "src-components-luxheading-story-vue-3",
+          "title": "h4"
+        },
+        {
+          "id": "src-components-luxheading-story-vue-4",
+          "title": "do"
+        },
+        {
+          "id": "src-components-luxheading-story-vue-5",
+          "title": "dont"
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/LuxHeading.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "LuxHeading"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    },
+    {
+      "id": "src-components-luxhyperlink-story-vue",
+      "title": "LuxHyperlink",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-luxhyperlink-story-vue-0",
+          "title": "Foo"
+        },
+        {
+          "id": "src-components-luxhyperlink-story-vue-1",
+          "title": "button solid"
+        },
+        {
+          "id": "src-components-luxhyperlink-story-vue-2",
+          "title": "button solid (1)"
+        },
+        {
+          "id": "src-components-luxhyperlink-story-vue-3",
+          "title": "button outline"
+        },
+        {
+          "id": "src-components-luxhyperlink-story-vue-4",
+          "title": "true"
+        },
+        {
+          "id": "src-components-luxhyperlink-story-vue-5",
+          "title": "true (1)"
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/LuxHyperlink.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "LuxHyperlink"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    },
+    {
+      "id": "src-components-luxinputasyncselect-story-vue",
+      "title": "LuxInputAsyncSelect",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-luxinputasyncselect-story-vue-0",
+          "title": "Please choose your query"
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/LuxInputAsyncSelect.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "LuxInputAsyncSelect"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    },
+    {
+      "id": "src-components-luxinputbutton-story-vue",
+      "title": "LuxInputButton",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-luxinputbutton-story-vue-0",
+          "title": "use :focused sparingly and only when necessary t…"
+        },
+        {
+          "id": "src-components-luxinputbutton-story-vue-1",
+          "title": "solid"
+        },
+        {
+          "id": "src-components-luxinputbutton-story-vue-2",
+          "title": "button"
+        },
+        {
+          "id": "src-components-luxinputbutton-story-vue-3",
+          "title": "button (1)"
+        },
+        {
+          "id": "src-components-luxinputbutton-story-vue-4",
+          "title": "submit"
+        },
+        {
+          "id": "src-components-luxinputbutton-story-vue-5",
+          "title": "button (2)"
+        },
+        {
+          "id": "src-components-luxinputbutton-story-vue-6",
+          "title": "button (3)"
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/LuxInputButton.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "LuxInputButton"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    },
+    {
+      "id": "src-components-luxinputcheckbox-story-vue",
+      "title": "LuxInputCheckbox",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-luxinputcheckbox-story-vue-0",
+          "title": "Where is my mind?"
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/LuxInputCheckbox.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "LuxInputCheckbox"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    },
+    {
+      "id": "src-components-luxinputmultiselect-story-vue",
+      "title": "LuxInputMultiselect",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-luxinputmultiselect-story-vue-0",
+          "title": "Please choose a fruit"
+        },
+        {
+          "id": "src-components-luxinputmultiselect-story-vue-1",
+          "title": "Please choose your query"
+        },
+        {
+          "id": "src-components-luxinputmultiselect-story-vue-2",
+          "title": "Your second fruit"
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/LuxInputMultiselect.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "LuxInputMultiselect"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    },
+    {
+      "id": "src-components-luxinputradio-story-vue",
+      "title": "LuxInputRadio",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-luxinputradio-story-vue-0",
+          "title": "foo"
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/LuxInputRadio.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "LuxInputRadio"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    },
+    {
+      "id": "src-components-luxinputselect-story-vue",
+      "title": "LuxInputSelect",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-luxinputselect-story-vue-0",
+          "title": "Select..."
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/LuxInputSelect.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "LuxInputSelect"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    },
+    {
+      "id": "src-components-luxinputtext-story-vue",
+      "title": "LuxInputText",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-luxinputtext-story-vue-0",
+          "title": "foo"
+        },
+        {
+          "id": "src-components-luxinputtext-story-vue-1",
+          "title": "foo (1)"
+        },
+        {
+          "id": "src-components-luxinputtext-story-vue-2",
+          "title": "foo (2)"
+        },
+        {
+          "id": "src-components-luxinputtext-story-vue-3",
+          "title": "bar"
+        },
+        {
+          "id": "src-components-luxinputtext-story-vue-4",
+          "title": "use :focused sparingly and only when necessary t…"
+        },
+        {
+          "id": "src-components-luxinputtext-story-vue-5",
+          "title": "foe"
+        },
+        {
+          "id": "src-components-luxinputtext-story-vue-6",
+          "title": "with icons"
+        },
+        {
+          "id": "src-components-luxinputtext-story-vue-7",
+          "title": "foo (3)"
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/LuxInputText.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "LuxInputText"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    },
+    {
+      "id": "src-components-luxlibraryfooter-story-vue",
+      "title": "LuxLibraryFooter",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-luxlibraryfooter-story-vue-0",
+          "title": "dark"
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/LuxLibraryFooter.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "LuxLibraryFooter"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    },
+    {
+      "id": "src-components-luxlibraryheader-story-vue",
+      "title": "LuxLibraryHeader",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-luxlibraryheader-story-vue-0",
+          "title": "Leave and Travel Requests"
+        },
+        {
+          "id": "src-components-luxlibraryheader-story-vue-1",
+          "title": "do"
+        },
+        {
+          "id": "src-components-luxlibraryheader-story-vue-2",
+          "title": "dont"
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/LuxLibraryHeader.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "LuxLibraryHeader"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    },
+    {
+      "id": "src-components-luxlibrarylogo-story-vue",
+      "title": "LuxLibraryLogo",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-luxlibrarylogo-story-vue-0",
+          "title": "light"
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/LuxLibraryLogo.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "LuxLibraryLogo"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    },
+    {
+      "id": "src-components-luxloader-story-vue",
+      "title": "LuxLoader",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-luxloader-story-vue-0",
+          "title": "medium"
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/LuxLoader.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "LuxLoader"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    },
+    {
+      "id": "src-components-luxmediaimage-story-vue",
+      "title": "LuxMediaImage",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-luxmediaimage-story-vue-0",
+          "title": "https://picsum.photos/400/300/?random"
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/LuxMediaImage.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "LuxMediaImage"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    },
+    {
+      "id": "src-components-luxmenubar-story-vue",
+      "title": "LuxMenuBar",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-luxmenubar-story-vue-0",
+          "title": "main-menu"
+        },
+        {
+          "id": "src-components-luxmenubar-story-vue-1",
+          "title": "links"
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/LuxMenuBar.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "LuxMenuBar"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    },
+    {
+      "id": "src-components-luxsearchbox-story-vue",
+      "title": "LuxSearchBox",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-luxsearchbox-story-vue-0",
+          "title": "Example 1"
+        },
+        {
+          "id": "src-components-luxsearchbox-story-vue-1",
+          "title": "Example 2"
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/LuxSearchBox.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "LuxSearchBox"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    },
+    {
+      "id": "src-components-luxshowmore-story-vue",
+      "title": "LuxShowMore",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-luxshowmore-story-vue-0",
+          "title": "h3"
+        },
+        {
+          "id": "src-components-luxshowmore-story-vue-1",
+          "title": "It shows a snippet of the provided text when col…"
+        },
+        {
+          "id": "src-components-luxshowmore-story-vue-2",
+          "title": "h3 (1)"
+        },
+        {
+          "id": "src-components-luxshowmore-story-vue-3",
+          "title": "The content can contain HTML, but it will be str…"
+        },
+        {
+          "id": "src-components-luxshowmore-story-vue-4",
+          "title": "h3 (2)"
+        },
+        {
+          "id": "src-components-luxshowmore-story-vue-5",
+          "title": "The content can even contain components"
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/LuxShowMore.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "LuxShowMore"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    },
+    {
+      "id": "src-components-luxspacer-story-vue",
+      "title": "LuxSpacer",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-luxspacer-story-vue-0",
+          "title": "Example 1"
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/LuxSpacer.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "LuxSpacer"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    },
+    {
+      "id": "src-components-luxspecialcollectionsfooter-story-vue",
+      "title": "LuxSpecialCollectionsFooter",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-luxspecialcollectionsfooter-story-vue-0",
+          "title": "Example 1"
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/LuxSpecialCollectionsFooter.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "LuxSpecialCollectionsFooter"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    },
+    {
+      "id": "src-components-luxtabwrapper-story-vue",
+      "title": "LuxTabWrapper",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-luxtabwrapper-story-vue-0",
+          "title": "Aspen is a cute dog! Aspen is a majestic tr…"
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/LuxTabWrapper.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "LuxTabWrapper"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    },
+    {
+      "id": "src-components-luxtag-story-vue",
+      "title": "LuxTag",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-luxtag-story-vue-0",
+          "title": "tag"
+        },
+        {
+          "id": "src-components-luxtag-story-vue-1",
+          "title": "filter"
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/LuxTag.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "LuxTag"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    },
+    {
+      "id": "src-components-luxtextstyle-story-vue",
+      "title": "LuxTextStyle",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-luxtextstyle-story-vue-0",
+          "title": "default"
+        },
+        {
+          "id": "src-components-luxtextstyle-story-vue-1",
+          "title": "disabled"
+        },
+        {
+          "id": "src-components-luxtextstyle-story-vue-2",
+          "title": "strong"
+        },
+        {
+          "id": "src-components-luxtextstyle-story-vue-3",
+          "title": "emphasis"
+        },
+        {
+          "id": "src-components-luxtextstyle-story-vue-4",
+          "title": "strong (1)"
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/LuxTextStyle.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "LuxTextStyle"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    },
+    {
+      "id": "src-components-luxuniversityfooter-story-vue",
+      "title": "LuxUniversityFooter",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-luxuniversityfooter-story-vue-0",
+          "title": "dark"
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/LuxUniversityFooter.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "LuxUniversityFooter"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    },
+    {
+      "id": "src-components-luxuniversityfootercreativecommons-story-vue",
+      "title": "LuxUniversityFooterCreativeCommons",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-luxuniversityfootercreativecommons-story-vue-0",
+          "title": "dark"
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/LuxUniversityFooterCreativeCommons.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "LuxUniversityFooterCreativeCommons"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    },
+    {
+      "id": "src-components-luxwrapper-story-vue",
+      "title": "LuxWrapper",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-luxwrapper-story-vue-0",
+          "title": "Wrapper can be used to wrap any components …"
+        },
+        {
+          "id": "src-components-luxwrapper-story-vue-1",
+          "title": "Wrapper can be used to wrap any components … (1)"
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/LuxWrapper.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "LuxWrapper"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    },
+    {
+      "id": "src-components-newluxdatepicker-story-vue",
+      "title": "NewLuxDatePicker",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-newluxdatepicker-story-vue-0",
+          "title": "Presentation date"
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/NewLuxDatePicker.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "NewLuxDatePicker"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    },
+    {
+      "id": "src-components-logos-luxlogofacebook-story-vue",
+      "title": "LuxLogoFacebook",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-logos-luxlogofacebook-story-vue-0",
+          "title": "Example 1"
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/logos/LuxLogoFacebook.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "Logos",
+        "LuxLogoFacebook"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    },
+    {
+      "id": "src-components-logos-luxlogofriends-story-vue",
+      "title": "LuxLogoFriends",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-logos-luxlogofriends-story-vue-0",
+          "title": "Example 1"
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/logos/LuxLogoFriends.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "Logos",
+        "LuxLogoFriends"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    },
+    {
+      "id": "src-components-logos-luxlogogovdocs-story-vue",
+      "title": "LuxLogoGovDocs",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-logos-luxlogogovdocs-story-vue-0",
+          "title": "Example 1"
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/logos/LuxLogoGovDocs.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "Logos",
+        "LuxLogoGovDocs"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    },
+    {
+      "id": "src-components-logos-luxlogoinstagram-story-vue",
+      "title": "LuxLogoInstagram",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-logos-luxlogoinstagram-story-vue-0",
+          "title": "Example 1"
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/logos/LuxLogoInstagram.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "Logos",
+        "LuxLogoInstagram"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    },
+    {
+      "id": "src-components-logos-luxlogolibrary-story-vue",
+      "title": "LuxLogoLibrary",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-logos-luxlogolibrary-story-vue-0",
+          "title": "Example 1"
+        },
+        {
+          "id": "src-components-logos-luxlogolibrary-story-vue-1",
+          "title": "#000000"
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/logos/LuxLogoLibrary.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "Logos",
+        "LuxLogoLibrary"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    },
+    {
+      "id": "src-components-logos-luxlogolibraryicon-story-vue",
+      "title": "LuxLogoLibraryIcon",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-logos-luxlogolibraryicon-story-vue-0",
+          "title": "Example 1"
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/logos/LuxLogoLibraryIcon.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "Logos",
+        "LuxLogoLibraryIcon"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    },
+    {
+      "id": "src-components-logos-luxlogouniversity-story-vue",
+      "title": "LuxLogoUniversity",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-logos-luxlogouniversity-story-vue-0",
+          "title": "Example 1"
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/logos/LuxLogoUniversity.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "Logos",
+        "LuxLogoUniversity"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    },
+    {
+      "id": "src-components-logos-luxlogouniversitywhite-story-vue",
+      "title": "LuxLogoUniversityWhite",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-logos-luxlogouniversitywhite-story-vue-0",
+          "title": "background-color:#000000"
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/logos/LuxLogoUniversityWhite.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "Logos",
+        "LuxLogoUniversityWhite"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    },
+    {
+      "id": "src-components-logos-luxlogoyoutube-story-vue",
+      "title": "LuxLogoYouTube",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-logos-luxlogoyoutube-story-vue-0",
+          "title": "Example 1"
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/logos/LuxLogoYouTube.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "Logos",
+        "LuxLogoYouTube"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    },
+    {
+      "id": "src-components-icons-luxiconadd-story-vue",
+      "title": "LuxIconAdd",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-icons-luxiconadd-story-vue-0",
+          "title": "you can pass in a smaller width and height as pr…"
+        },
+        {
+          "id": "src-components-icons-luxiconadd-story-vue-1",
+          "title": "or you can use the default, which is 18"
+        },
+        {
+          "id": "src-components-icons-luxiconadd-story-vue-2",
+          "title": "or make it a little bigger too, with colors :)"
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/icons/LuxIconAdd.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "Icons",
+        "LuxIconAdd"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    },
+    {
+      "id": "src-components-icons-luxiconalert-story-vue",
+      "title": "LuxIconAlert",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-icons-luxiconalert-story-vue-0",
+          "title": "you can pass in a smaller width and height as pr…"
+        },
+        {
+          "id": "src-components-icons-luxiconalert-story-vue-1",
+          "title": "or you can use the default, which is 18"
+        },
+        {
+          "id": "src-components-icons-luxiconalert-story-vue-2",
+          "title": "or make it a little bigger too, with colors :)"
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/icons/LuxIconAlert.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "Icons",
+        "LuxIconAlert"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    },
+    {
+      "id": "src-components-icons-luxiconapproved-story-vue",
+      "title": "LuxIconApproved",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-icons-luxiconapproved-story-vue-0",
+          "title": "you can pass in a smaller width and height as pr…"
+        },
+        {
+          "id": "src-components-icons-luxiconapproved-story-vue-1",
+          "title": "or you can use the default, which is 18"
+        },
+        {
+          "id": "src-components-icons-luxiconapproved-story-vue-2",
+          "title": "or make it a little bigger too, with colors :)"
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/icons/LuxIconApproved.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "Icons",
+        "LuxIconApproved"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    },
+    {
+      "id": "src-components-icons-luxiconarrowdown-story-vue",
+      "title": "LuxIconArrowDown",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-icons-luxiconarrowdown-story-vue-0",
+          "title": "you can pass in a smaller width and height as pr…"
+        },
+        {
+          "id": "src-components-icons-luxiconarrowdown-story-vue-1",
+          "title": "or you can use the default, which is 18"
+        },
+        {
+          "id": "src-components-icons-luxiconarrowdown-story-vue-2",
+          "title": "or make it a little bigger too, with colors :)"
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/icons/LuxIconArrowDown.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "Icons",
+        "LuxIconArrowDown"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    },
+    {
+      "id": "src-components-icons-luxiconarrowright-story-vue",
+      "title": "LuxIconArrowRight",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-icons-luxiconarrowright-story-vue-0",
+          "title": "you can pass in a smaller width and height as pr…"
+        },
+        {
+          "id": "src-components-icons-luxiconarrowright-story-vue-1",
+          "title": "or you can use the default, which is 18"
+        },
+        {
+          "id": "src-components-icons-luxiconarrowright-story-vue-2",
+          "title": "or make it a little bigger too, with colors :)"
+        },
+        {
+          "id": "src-components-icons-luxiconarrowright-story-vue-3",
+          "title": "or put it in a circle"
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/icons/LuxIconArrowRight.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "Icons",
+        "LuxIconArrowRight"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    },
+    {
+      "id": "src-components-icons-luxiconarrowup-story-vue",
+      "title": "LuxIconArrowUp",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-icons-luxiconarrowup-story-vue-0",
+          "title": "you can pass in a smaller width and height as pr…"
+        },
+        {
+          "id": "src-components-icons-luxiconarrowup-story-vue-1",
+          "title": "or you can use the default, which is 18"
+        },
+        {
+          "id": "src-components-icons-luxiconarrowup-story-vue-2",
+          "title": "or make it a little bigger too, with colors :)"
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/icons/LuxIconArrowUp.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "Icons",
+        "LuxIconArrowUp"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    },
+    {
+      "id": "src-components-icons-luxiconascending-story-vue",
+      "title": "LuxIconAscending",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-icons-luxiconascending-story-vue-0",
+          "title": "you can pass in a smaller width and height as pr…"
+        },
+        {
+          "id": "src-components-icons-luxiconascending-story-vue-1",
+          "title": "or you can use the default, which is 18"
+        },
+        {
+          "id": "src-components-icons-luxiconascending-story-vue-2",
+          "title": "or make it a little bigger too, with colors :)"
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/icons/LuxIconAscending.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "Icons",
+        "LuxIconAscending"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    },
+    {
+      "id": "src-components-icons-luxiconbase-story-vue",
+      "title": "LuxIconBase",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-icons-luxiconbase-story-vue-0",
+          "title": "file"
+        },
+        {
+          "id": "src-components-icons-luxiconbase-story-vue-1",
+          "title": "You can also surround the icon in a circle of th…"
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/icons/LuxIconBase.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "Icons",
+        "LuxIconBase"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    },
+    {
+      "id": "src-components-icons-luxiconbookmark-story-vue",
+      "title": "LuxIconBookmark",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-icons-luxiconbookmark-story-vue-0",
+          "title": "you can pass in a smaller width and height as pr…"
+        },
+        {
+          "id": "src-components-icons-luxiconbookmark-story-vue-1",
+          "title": "or you can use the default, which is 18"
+        },
+        {
+          "id": "src-components-icons-luxiconbookmark-story-vue-2",
+          "title": "you can make the stroke color different from the…"
+        },
+        {
+          "id": "src-components-icons-luxiconbookmark-story-vue-3",
+          "title": "or put it in a circle!"
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/icons/LuxIconBookmark.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "Icons",
+        "LuxIconBookmark"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    },
+    {
+      "id": "src-components-icons-luxiconcalendar-story-vue",
+      "title": "LuxIconCalendar",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-icons-luxiconcalendar-story-vue-0",
+          "title": "you can pass in a smaller width and height as pr…"
+        },
+        {
+          "id": "src-components-icons-luxiconcalendar-story-vue-1",
+          "title": "or you can use the default, which is 18"
+        },
+        {
+          "id": "src-components-icons-luxiconcalendar-story-vue-2",
+          "title": "or make it a little bigger too, with colors :)"
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/icons/LuxIconCalendar.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "Icons",
+        "LuxIconCalendar"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    },
+    {
+      "id": "src-components-icons-luxiconcheck-story-vue",
+      "title": "LuxIconCheck",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-icons-luxiconcheck-story-vue-0",
+          "title": "you can pass in a smaller width and height as pr…"
+        },
+        {
+          "id": "src-components-icons-luxiconcheck-story-vue-1",
+          "title": "or you can use the default, which is 18"
+        },
+        {
+          "id": "src-components-icons-luxiconcheck-story-vue-2",
+          "title": "or make it a little bigger too, with colors :)"
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/icons/LuxIconCheck.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "Icons",
+        "LuxIconCheck"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    },
+    {
+      "id": "src-components-icons-luxiconclock-story-vue",
+      "title": "LuxIconClock",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-icons-luxiconclock-story-vue-0",
+          "title": "you can pass in a smaller width and height as pr…"
+        },
+        {
+          "id": "src-components-icons-luxiconclock-story-vue-1",
+          "title": "or you can use the default, which is 18"
+        },
+        {
+          "id": "src-components-icons-luxiconclock-story-vue-2",
+          "title": "or make it a little bigger too, with colors :)"
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/icons/LuxIconClock.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "Icons",
+        "LuxIconClock"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    },
+    {
+      "id": "src-components-icons-luxiconclose-story-vue",
+      "title": "LuxIconClose",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-icons-luxiconclose-story-vue-0",
+          "title": "you can pass in a smaller width and height as pr…"
+        },
+        {
+          "id": "src-components-icons-luxiconclose-story-vue-1",
+          "title": "or you can use the default, which is 18"
+        },
+        {
+          "id": "src-components-icons-luxiconclose-story-vue-2",
+          "title": "or make it a little bigger too, with colors :)"
+        },
+        {
+          "id": "src-components-icons-luxiconclose-story-vue-3",
+          "title": "or in a circle"
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/icons/LuxIconClose.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "Icons",
+        "LuxIconClose"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    },
+    {
+      "id": "src-components-icons-luxiconconsulting-story-vue",
+      "title": "LuxIconConsulting",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-icons-luxiconconsulting-story-vue-0",
+          "title": "you can pass in a smaller width and height as pr…"
+        },
+        {
+          "id": "src-components-icons-luxiconconsulting-story-vue-1",
+          "title": "or you can use the default, which is 18"
+        },
+        {
+          "id": "src-components-icons-luxiconconsulting-story-vue-2",
+          "title": "or make it a little bigger too, with colors :)"
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/icons/LuxIconConsulting.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "Icons",
+        "LuxIconConsulting"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    },
+    {
+      "id": "src-components-icons-luxiconcopy-story-vue",
+      "title": "LuxIconCopy",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-icons-luxiconcopy-story-vue-0",
+          "title": "you can pass in a smaller width and height as pr…"
+        },
+        {
+          "id": "src-components-icons-luxiconcopy-story-vue-1",
+          "title": "or you can use the default, which is 18"
+        },
+        {
+          "id": "src-components-icons-luxiconcopy-story-vue-2",
+          "title": "or make it a little bigger too, with colors :)"
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/icons/LuxIconCopy.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "Icons",
+        "LuxIconCopy"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    },
+    {
+      "id": "src-components-icons-luxiconcreativecommons-story-vue",
+      "title": "LuxIconCreativeCommons",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-icons-luxiconcreativecommons-story-vue-0",
+          "title": "creative-commons"
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/icons/LuxIconCreativeCommons.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "Icons",
+        "LuxIconCreativeCommons"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    },
+    {
+      "id": "src-components-icons-luxiconcreativecommonsby-story-vue",
+      "title": "LuxIconCreativeCommonsBy",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-icons-luxiconcreativecommonsby-story-vue-0",
+          "title": "creative-commons-by"
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/icons/LuxIconCreativeCommonsBy.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "Icons",
+        "LuxIconCreativeCommonsBy"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    },
+    {
+      "id": "src-components-icons-luxicondelivery-story-vue",
+      "title": "LuxIconDelivery",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-icons-luxicondelivery-story-vue-0",
+          "title": "you can pass in a smaller width and height as pr…"
+        },
+        {
+          "id": "src-components-icons-luxicondelivery-story-vue-1",
+          "title": "or you can use the default, which is 18"
+        },
+        {
+          "id": "src-components-icons-luxicondelivery-story-vue-2",
+          "title": "or make it a little bigger too, with colors :)"
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/icons/LuxIconDelivery.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "Icons",
+        "LuxIconDelivery"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    },
+    {
+      "id": "src-components-icons-luxicondenied-story-vue",
+      "title": "LuxIconDenied",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-icons-luxicondenied-story-vue-0",
+          "title": "you can pass in a smaller width and height as pr…"
+        },
+        {
+          "id": "src-components-icons-luxicondenied-story-vue-1",
+          "title": "or you can use the default, which is 18"
+        },
+        {
+          "id": "src-components-icons-luxicondenied-story-vue-2",
+          "title": "or make it a little bigger too, with colors :)"
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/icons/LuxIconDenied.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "Icons",
+        "LuxIconDenied"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    },
+    {
+      "id": "src-components-icons-luxiconderivativeshealthy-story-vue",
+      "title": "LuxIconDerivativesHealthy",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-icons-luxiconderivativeshealthy-story-vue-0",
+          "title": "you can pass in a smaller width and height as pr…"
+        },
+        {
+          "id": "src-components-icons-luxiconderivativeshealthy-story-vue-1",
+          "title": "or you can use the default, which is 18"
+        },
+        {
+          "id": "src-components-icons-luxiconderivativeshealthy-story-vue-2",
+          "title": "or make it a little bigger too, with colors :)"
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/icons/LuxIconDerivativesHealthy.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "Icons",
+        "LuxIconDerivativesHealthy"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    },
+    {
+      "id": "src-components-icons-luxiconderivativesunhealthy-story-vue",
+      "title": "LuxIconDerivativesUnhealthy",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-icons-luxiconderivativesunhealthy-story-vue-0",
+          "title": "you can pass in a smaller width and height as pr…"
+        },
+        {
+          "id": "src-components-icons-luxiconderivativesunhealthy-story-vue-1",
+          "title": "or you can use the default, which is 18"
+        },
+        {
+          "id": "src-components-icons-luxiconderivativesunhealthy-story-vue-2",
+          "title": "or make it a little bigger too, with colors :)"
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/icons/LuxIconDerivativesUnhealthy.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "Icons",
+        "LuxIconDerivativesUnhealthy"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    },
+    {
+      "id": "src-components-icons-luxicondescending-story-vue",
+      "title": "LuxIconDescending",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-icons-luxicondescending-story-vue-0",
+          "title": "you can pass in a smaller width and height as pr…"
+        },
+        {
+          "id": "src-components-icons-luxicondescending-story-vue-1",
+          "title": "or you can use the default, which is 18"
+        },
+        {
+          "id": "src-components-icons-luxicondescending-story-vue-2",
+          "title": "or make it a little bigger too, with colors :)"
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/icons/LuxIconDescending.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "Icons",
+        "LuxIconDescending"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    },
+    {
+      "id": "src-components-icons-luxiconedit-story-vue",
+      "title": "LuxIconEdit",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-icons-luxiconedit-story-vue-0",
+          "title": "you can pass in a smaller width and height as pr…"
+        },
+        {
+          "id": "src-components-icons-luxiconedit-story-vue-1",
+          "title": "or you can use the default, which is 18"
+        },
+        {
+          "id": "src-components-icons-luxiconedit-story-vue-2",
+          "title": "or make it a little bigger too, with colors :)"
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/icons/LuxIconEdit.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "Icons",
+        "LuxIconEdit"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    },
+    {
+      "id": "src-components-icons-luxiconexclamation-story-vue",
+      "title": "LuxIconExclamation",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-icons-luxiconexclamation-story-vue-0",
+          "title": "you can pass in a smaller width and height as pr…"
+        },
+        {
+          "id": "src-components-icons-luxiconexclamation-story-vue-1",
+          "title": "or you can use the default, which is 18"
+        },
+        {
+          "id": "src-components-icons-luxiconexclamation-story-vue-2",
+          "title": "or make it a little bigger too, with colors :)"
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/icons/LuxIconExclamation.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "Icons",
+        "LuxIconExclamation"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    },
+    {
+      "id": "src-components-icons-luxiconfile-story-vue",
+      "title": "LuxIconFile",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-icons-luxiconfile-story-vue-0",
+          "title": "you can pass in a smaller width and height as pr…"
+        },
+        {
+          "id": "src-components-icons-luxiconfile-story-vue-1",
+          "title": "or you can use the default, which is 18"
+        },
+        {
+          "id": "src-components-icons-luxiconfile-story-vue-2",
+          "title": "or make it a little bigger too, with colors :)"
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/icons/LuxIconFile.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "Icons",
+        "LuxIconFile"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    },
+    {
+      "id": "src-components-icons-luxiconfilehealthy-story-vue",
+      "title": "LuxIconFileHealthy",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-icons-luxiconfilehealthy-story-vue-0",
+          "title": "you can pass in a smaller width and height as pr…"
+        },
+        {
+          "id": "src-components-icons-luxiconfilehealthy-story-vue-1",
+          "title": "or you can use the default, which is 18"
+        },
+        {
+          "id": "src-components-icons-luxiconfilehealthy-story-vue-2",
+          "title": "or make it a little bigger too, with colors :)"
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/icons/LuxIconFileHealthy.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "Icons",
+        "LuxIconFileHealthy"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    },
+    {
+      "id": "src-components-icons-luxiconfileunhealthy-story-vue",
+      "title": "LuxIconFileUnhealthy",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-icons-luxiconfileunhealthy-story-vue-0",
+          "title": "you can pass in a smaller width and height as pr…"
+        },
+        {
+          "id": "src-components-icons-luxiconfileunhealthy-story-vue-1",
+          "title": "or you can use the default, which is 18"
+        },
+        {
+          "id": "src-components-icons-luxiconfileunhealthy-story-vue-2",
+          "title": "or make it a little bigger too, with colors :)"
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/icons/LuxIconFileUnhealthy.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "Icons",
+        "LuxIconFileUnhealthy"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    },
+    {
+      "id": "src-components-icons-luxiconfilter-story-vue",
+      "title": "LuxIconFilter",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-icons-luxiconfilter-story-vue-0",
+          "title": "you can pass in a smaller width and height as pr…"
+        },
+        {
+          "id": "src-components-icons-luxiconfilter-story-vue-1",
+          "title": "or you can use the default, which is 18"
+        },
+        {
+          "id": "src-components-icons-luxiconfilter-story-vue-2",
+          "title": "or make it a little bigger too, with colors :)"
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/icons/LuxIconFilter.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "Icons",
+        "LuxIconFilter"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    },
+    {
+      "id": "src-components-icons-luxiconflower-story-vue",
+      "title": "LuxIconFlower",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-icons-luxiconflower-story-vue-0",
+          "title": "you can pass in a smaller width and height as pr…"
+        },
+        {
+          "id": "src-components-icons-luxiconflower-story-vue-1",
+          "title": "or you can use the default, which is 18"
+        },
+        {
+          "id": "src-components-icons-luxiconflower-story-vue-2",
+          "title": "or make it a little bigger too, with colors :)"
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/icons/LuxIconFlower.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "Icons",
+        "LuxIconFlower"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    },
+    {
+      "id": "src-components-icons-luxiconglobe-story-vue",
+      "title": "LuxIconGlobe",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-icons-luxiconglobe-story-vue-0",
+          "title": "you can pass in a smaller width and height as pr…"
+        },
+        {
+          "id": "src-components-icons-luxiconglobe-story-vue-1",
+          "title": "or you can use the default, which is 18"
+        },
+        {
+          "id": "src-components-icons-luxiconglobe-story-vue-2",
+          "title": "or make it a little bigger too, with colors :)"
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/icons/LuxIconGlobe.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "Icons",
+        "LuxIconGlobe"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    },
+    {
+      "id": "src-components-icons-luxiconhospital-story-vue",
+      "title": "LuxIconHospital",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-icons-luxiconhospital-story-vue-0",
+          "title": "you can pass in a smaller width and height as pr…"
+        },
+        {
+          "id": "src-components-icons-luxiconhospital-story-vue-1",
+          "title": "or you can use the default, which is 18"
+        },
+        {
+          "id": "src-components-icons-luxiconhospital-story-vue-2",
+          "title": "or make it a little bigger too, with colors :)"
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/icons/LuxIconHospital.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "Icons",
+        "LuxIconHospital"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    },
+    {
+      "id": "src-components-icons-luxiconinfo-story-vue",
+      "title": "LuxIconInfo",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-icons-luxiconinfo-story-vue-0",
+          "title": "you can pass in a smaller width and height as pr…"
+        },
+        {
+          "id": "src-components-icons-luxiconinfo-story-vue-1",
+          "title": "or you can use the default, which is 18"
+        },
+        {
+          "id": "src-components-icons-luxiconinfo-story-vue-2",
+          "title": "or make it a little bigger too, with colors :)"
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/icons/LuxIconInfo.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "Icons",
+        "LuxIconInfo"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    },
+    {
+      "id": "src-components-icons-luxiconlockclose-story-vue",
+      "title": "LuxIconLockClose",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-icons-luxiconlockclose-story-vue-0",
+          "title": "you can pass in a smaller width and height as pr…"
+        },
+        {
+          "id": "src-components-icons-luxiconlockclose-story-vue-1",
+          "title": "or you can use the default, which is 18"
+        },
+        {
+          "id": "src-components-icons-luxiconlockclose-story-vue-2",
+          "title": "or make it a little bigger too, with colors :)"
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/icons/LuxIconLockClose.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "Icons",
+        "LuxIconLockClose"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    },
+    {
+      "id": "src-components-icons-luxiconlockopen-story-vue",
+      "title": "LuxIconLockOpen",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-icons-luxiconlockopen-story-vue-0",
+          "title": "you can pass in a smaller width and height as pr…"
+        },
+        {
+          "id": "src-components-icons-luxiconlockopen-story-vue-1",
+          "title": "or you can use the default, which is 18"
+        },
+        {
+          "id": "src-components-icons-luxiconlockopen-story-vue-2",
+          "title": "or make it a little bigger too, with colors :)"
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/icons/LuxIconLockOpen.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "Icons",
+        "LuxIconLockOpen"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    },
+    {
+      "id": "src-components-icons-luxiconnewtab-story-vue",
+      "title": "LuxIconNewTab",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-icons-luxiconnewtab-story-vue-0",
+          "title": "you can pass in a smaller width and height as pr…"
+        },
+        {
+          "id": "src-components-icons-luxiconnewtab-story-vue-1",
+          "title": "or you can use the default, which is 18"
+        },
+        {
+          "id": "src-components-icons-luxiconnewtab-story-vue-2",
+          "title": "or make it a little bigger too, with colors :)"
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/icons/LuxIconNewTab.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "Icons",
+        "LuxIconNewTab"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    },
+    {
+      "id": "src-components-icons-luxiconnote-story-vue",
+      "title": "LuxIconNote",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-icons-luxiconnote-story-vue-0",
+          "title": "you can pass in a smaller width and height as pr…"
+        },
+        {
+          "id": "src-components-icons-luxiconnote-story-vue-1",
+          "title": "or you can use the default, which is 18"
+        },
+        {
+          "id": "src-components-icons-luxiconnote-story-vue-2",
+          "title": "or make it a little bigger too, with colors :)"
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/icons/LuxIconNote.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "Icons",
+        "LuxIconNote"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    },
+    {
+      "id": "src-components-icons-luxiconperson-story-vue",
+      "title": "LuxIconPerson",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-icons-luxiconperson-story-vue-0",
+          "title": "you can pass in a smaller width and height as pr…"
+        },
+        {
+          "id": "src-components-icons-luxiconperson-story-vue-1",
+          "title": "or you can use the default, which is 18"
+        },
+        {
+          "id": "src-components-icons-luxiconperson-story-vue-2",
+          "title": "or make it a little bigger too, with colors :)"
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/icons/LuxIconPerson.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "Icons",
+        "LuxIconPerson"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    },
+    {
+      "id": "src-components-icons-luxiconpicture-story-vue",
+      "title": "LuxIconPicture",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-icons-luxiconpicture-story-vue-0",
+          "title": "you can pass in a smaller width and height as pr…"
+        },
+        {
+          "id": "src-components-icons-luxiconpicture-story-vue-1",
+          "title": "or you can use the default, which is 18"
+        },
+        {
+          "id": "src-components-icons-luxiconpicture-story-vue-2",
+          "title": "or make it a little bigger too, with colors :)"
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/icons/LuxIconPicture.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "Icons",
+        "LuxIconPicture"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    },
+    {
+      "id": "src-components-icons-luxiconquestion-story-vue",
+      "title": "LuxIconQuestion",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-icons-luxiconquestion-story-vue-0",
+          "title": "you can pass in a smaller width and height as pr…"
+        },
+        {
+          "id": "src-components-icons-luxiconquestion-story-vue-1",
+          "title": "or you can use the default, which is 18"
+        },
+        {
+          "id": "src-components-icons-luxiconquestion-story-vue-2",
+          "title": "or make it a little bigger too, with colors :)"
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/icons/LuxIconQuestion.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "Icons",
+        "LuxIconQuestion"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    },
+    {
+      "id": "src-components-icons-luxiconquestionfilled-story-vue",
+      "title": "LuxIconQuestionFilled",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-icons-luxiconquestionfilled-story-vue-0",
+          "title": "you can pass in a smaller width and height as pr…"
+        },
+        {
+          "id": "src-components-icons-luxiconquestionfilled-story-vue-1",
+          "title": "or you can use the default, which is 18"
+        },
+        {
+          "id": "src-components-icons-luxiconquestionfilled-story-vue-2",
+          "title": "or make it a little bigger too, with colors :)"
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/icons/LuxIconQuestionFilled.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "Icons",
+        "LuxIconQuestionFilled"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    },
+    {
+      "id": "src-components-icons-luxiconrefresh-story-vue",
+      "title": "LuxIconRefresh",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-icons-luxiconrefresh-story-vue-0",
+          "title": "you can pass in a smaller width and height as pr…"
+        },
+        {
+          "id": "src-components-icons-luxiconrefresh-story-vue-1",
+          "title": "or you can use the default, which is 18"
+        },
+        {
+          "id": "src-components-icons-luxiconrefresh-story-vue-2",
+          "title": "or make it a little bigger too, with colors :)"
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/icons/LuxIconRefresh.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "Icons",
+        "LuxIconRefresh"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    },
+    {
+      "id": "src-components-icons-luxiconrelax-story-vue",
+      "title": "LuxIconRelax",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-icons-luxiconrelax-story-vue-0",
+          "title": "you can pass in a smaller width and height as pr…"
+        },
+        {
+          "id": "src-components-icons-luxiconrelax-story-vue-1",
+          "title": "or you can use the default, which is 18"
+        },
+        {
+          "id": "src-components-icons-luxiconrelax-story-vue-2",
+          "title": "or make it a little bigger too, with colors :)"
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/icons/LuxIconRelax.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "Icons",
+        "LuxIconRelax"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    },
+    {
+      "id": "src-components-icons-luxiconreporthealthy-story-vue",
+      "title": "LuxIconReportHealthy",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-icons-luxiconreporthealthy-story-vue-0",
+          "title": "you can pass in a smaller width and height as pr…"
+        },
+        {
+          "id": "src-components-icons-luxiconreporthealthy-story-vue-1",
+          "title": "or you can use the default, which is 18"
+        },
+        {
+          "id": "src-components-icons-luxiconreporthealthy-story-vue-2",
+          "title": "or make it a little bigger too, with colors :)"
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/icons/LuxIconReportHealthy.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "Icons",
+        "LuxIconReportHealthy"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    },
+    {
+      "id": "src-components-icons-luxiconreportremove-story-vue",
+      "title": "LuxIconReportRemove",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-icons-luxiconreportremove-story-vue-0",
+          "title": "you can pass in a smaller width and height as pr…"
+        },
+        {
+          "id": "src-components-icons-luxiconreportremove-story-vue-1",
+          "title": "or you can use the default, which is 18"
+        },
+        {
+          "id": "src-components-icons-luxiconreportremove-story-vue-2",
+          "title": "or make it a little bigger too, with colors :)"
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/icons/LuxIconReportRemove.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "Icons",
+        "LuxIconReportRemove"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    },
+    {
+      "id": "src-components-icons-luxiconreportunhealthy-story-vue",
+      "title": "LuxIconReportUnhealthy",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-icons-luxiconreportunhealthy-story-vue-0",
+          "title": "you can pass in a smaller width and height as pr…"
+        },
+        {
+          "id": "src-components-icons-luxiconreportunhealthy-story-vue-1",
+          "title": "or you can use the default, which is 18"
+        },
+        {
+          "id": "src-components-icons-luxiconreportunhealthy-story-vue-2",
+          "title": "or make it a little bigger too, with colors :)"
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/icons/LuxIconReportUnhealthy.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "Icons",
+        "LuxIconReportUnhealthy"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    },
+    {
+      "id": "src-components-icons-luxiconreported-story-vue",
+      "title": "LuxIconReported",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-icons-luxiconreported-story-vue-0",
+          "title": "you can pass in a smaller width and height as pr…"
+        },
+        {
+          "id": "src-components-icons-luxiconreported-story-vue-1",
+          "title": "or you can use the default, which is 18"
+        },
+        {
+          "id": "src-components-icons-luxiconreported-story-vue-2",
+          "title": "or make it a little bigger too, with colors :)"
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/icons/LuxIconReported.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "Icons",
+        "LuxIconReported"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    },
+    {
+      "id": "src-components-icons-luxiconresearch-story-vue",
+      "title": "LuxIconResearch",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-icons-luxiconresearch-story-vue-0",
+          "title": "you can pass in a smaller width and height as pr…"
+        },
+        {
+          "id": "src-components-icons-luxiconresearch-story-vue-1",
+          "title": "or you can use the default, which is 18"
+        },
+        {
+          "id": "src-components-icons-luxiconresearch-story-vue-2",
+          "title": "or make it a little bigger too, with colors :)"
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/icons/LuxIconResearch.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "Icons",
+        "LuxIconResearch"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    },
+    {
+      "id": "src-components-icons-luxiconscales-story-vue",
+      "title": "LuxIconScales",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-icons-luxiconscales-story-vue-0",
+          "title": "you can pass in a smaller width and height as pr…"
+        },
+        {
+          "id": "src-components-icons-luxiconscales-story-vue-1",
+          "title": "or you can use the default, which is 18"
+        },
+        {
+          "id": "src-components-icons-luxiconscales-story-vue-2",
+          "title": "or make it a little bigger too, with colors :)"
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/icons/LuxIconScales.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "Icons",
+        "LuxIconScales"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    },
+    {
+      "id": "src-components-icons-luxiconsearch-story-vue",
+      "title": "LuxIconSearch",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-icons-luxiconsearch-story-vue-0",
+          "title": "you can pass in a smaller width and height as pr…"
+        },
+        {
+          "id": "src-components-icons-luxiconsearch-story-vue-1",
+          "title": "or you can use the default, which is 18"
+        },
+        {
+          "id": "src-components-icons-luxiconsearch-story-vue-2",
+          "title": "or make it a little bigger too, with colors :)"
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/icons/LuxIconSearch.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "Icons",
+        "LuxIconSearch"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    },
+    {
+      "id": "src-components-icons-luxiconunsorted-story-vue",
+      "title": "LuxIconUnsorted",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-icons-luxiconunsorted-story-vue-0",
+          "title": "you can pass in a smaller width and height as pr…"
+        },
+        {
+          "id": "src-components-icons-luxiconunsorted-story-vue-1",
+          "title": "or you can use the default, which is 18"
+        },
+        {
+          "id": "src-components-icons-luxiconunsorted-story-vue-2",
+          "title": "or make it a little bigger too, with colors :)"
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/icons/LuxIconUnsorted.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "Icons",
+        "LuxIconUnsorted"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    },
+    {
+      "id": "src-components-icons-luxiconuserhome-story-vue",
+      "title": "LuxIconUserHome",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-icons-luxiconuserhome-story-vue-0",
+          "title": "you can pass in a smaller width and height as pr…"
+        },
+        {
+          "id": "src-components-icons-luxiconuserhome-story-vue-1",
+          "title": "or you can use the default, which is 18"
+        },
+        {
+          "id": "src-components-icons-luxiconuserhome-story-vue-2",
+          "title": "or make it a little bigger too, with colors :)"
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/icons/LuxIconUserHome.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "Icons",
+        "LuxIconUserHome"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    },
+    {
+      "id": "src-components-icons-luxiconvacation-story-vue",
+      "title": "LuxIconVacation",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-icons-luxiconvacation-story-vue-0",
+          "title": "you can pass in a smaller width and height as pr…"
+        },
+        {
+          "id": "src-components-icons-luxiconvacation-story-vue-1",
+          "title": "or you can use the default, which is 18"
+        },
+        {
+          "id": "src-components-icons-luxiconvacation-story-vue-2",
+          "title": "or make it a little bigger too, with colors :)"
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/icons/LuxIconVacation.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "Icons",
+        "LuxIconVacation"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    },
+    {
+      "id": "src-components-icons-luxiconview-story-vue",
+      "title": "LuxIconView",
+      "layout": {
+        "type": "grid"
+      },
+      "docsOnly": false,
+      "variants": [
+        {
+          "id": "src-components-icons-luxiconview-story-vue-0",
+          "title": "you can pass in a smaller width and height as pr…"
+        },
+        {
+          "id": "src-components-icons-luxiconview-story-vue-1",
+          "title": "or you can use the default, which is 18"
+        },
+        {
+          "id": "src-components-icons-luxiconview-story-vue-2",
+          "title": "or make it a little bigger too, with colors :)"
+        }
+      ],
+      "hasCustomControls": false,
+      "layoutExplicit": true,
+      "relativePath": "src/components/icons/LuxIconView.story.vue",
+      "fileOrigin": "project",
+      "supportPluginId": "vue3",
+      "treePath": [
+        "Icons",
+        "LuxIconView"
+      ],
+      "virtual": false,
+      "markdownFile": null
+    }
+  ],
+  "markdownFiles": [],
+  "buildInfo": {
+    "builtAt": "2026-12-17T17:10:27.673Z",
+    "version": "7.17.1",
+    "commit": "f31ecbf0cf92c4d87fa46eac3cba3d3305ca801c",
+    "branch": "vue3-historie"
+  },
+  "capture": {
+    "schemaVersion": 1,
+    "base": "/",
+    "defaultColorScheme": "auto",
+    "backgroundColor": "transparent",
+    "textDirection": "ltr",
+    "globals": {},
+    "buildId": "caa63eefdde34f550e8e931165093731d5244336510f09dd23c3e48d187cd1ff"
+  }
+}

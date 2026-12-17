@@ -1,0 +1,199 @@
+/* VUE DESIGN SYSTEM SPACING HELPERS
+--------------------------------------------- */
+/*
+  INSET-SPACE: For interface containers.
+  INSET-SQUISH-SPACE: For buttons, form elements, cells.
+  INLINE-SPACE: For things displayed inline.
+*/
+/* GLOBAL MIXINS
+--------------------------------------------- */
+/* AUTO SCALING FOR TYPE WITH MIN/MAX SIZES
+
+  @param {Number}  $responsive  - Viewport-based size
+  @param {Number}  $min         - Minimum font size (px)
+  @param {Number}  $max         - Maximum font size (px) (optional)
+
+  @param {Number}  $fallback    - Fallback for viewport-based units (optional)
+
+  @example SCSS - 5vw size, 35px min & 150px max size + 50px fallback:
+
+  @include responsive-font(5vw, 35px, 150px, 50px);
+*/
+/* GLOBAL FUNCTIONS
+--------------------------------------------- */
+/* GLOBAL MIXINS
+--------------------------------------------- */
+/* AUTO SCALING FOR TYPE WITH MIN/MAX SIZES
+
+  @param {Number}  $responsive  - Viewport-based size
+  @param {Number}  $min         - Minimum font size (px)
+  @param {Number}  $max         - Maximum font size (px) (optional)
+
+  @param {Number}  $fallback    - Fallback for viewport-based units (optional)
+
+  @example SCSS - 5vw size, 35px min & 150px max size + 50px fallback:
+
+  @include responsive-font(5vw, 35px, 150px, 50px);
+*/
+/* VUE DESIGN SYSTEM FOCUS AND HOVER HELPERS
+--------------------------------------------- */
+.lux-input[data-v-f2a652b7] {
+  font-weight: var(--font-weight-regular);
+  font-family: var(--font-family-text);
+  font-size: var(--font-size-base);
+  line-height: var(--line-height-heading);
+  width: auto;
+}
+.lux-input label[data-v-f2a652b7] {
+  display: block;
+  font-size: var(--font-size-base);
+  color: rgb(20%, 25.3333333333%, 30.9803921569%);
+  margin-bottom: var(--space-x-small);
+}
+.lux-input label.lux-hidden[data-v-f2a652b7] {
+  position: absolute !important;
+  left: 0;
+  clip: rect(1px, 1px, 1px, 1px) !important;
+  overflow: hidden !important;
+  height: 1px !important;
+  width: 1px !important;
+  padding: 0 !important;
+  border: 0 !important;
+}
+.lux-input .lux-error[data-v-f2a652b7] {
+  margin-top: var(--space-x-small);
+  font-size: var(--font-size-small);
+  color: var(--color-red);
+}
+.lux-input .lux-input-error[data-v-f2a652b7] {
+  border: 1px solid var(--color-red);
+}
+.lux-input .lux-helper[data-v-f2a652b7] {
+  margin-top: var(--space-x-small);
+  font-size: var(--font-size-small);
+  color: var(--color-grayscale-dark);
+}
+.lux-input .lux-input-field[data-v-f2a652b7] {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+  box-shadow: inset 0 1px 0 0 rgba(0, 17, 35, 0.07), 0 0 0 1px rgb(80%, 81.3333333333%, 82.7450980392%);
+  background: var(--color-white);
+  border-radius: var(--border-radius-default);
+  display: flex;
+  width: auto;
+}
+.lux-input .lux-input-field.lux-input-expand[data-v-f2a652b7] {
+  width: 100%;
+}
+.lux-input .lux-input-field input[data-v-f2a652b7],
+.lux-input .lux-input-field textarea[data-v-f2a652b7] {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+  padding: 8px 16px 9px;
+  transition: all 0.2s ease;
+  -webkit-appearance: none;
+  appearance: none;
+  font-family: var(--font-family-text);
+  background: var(--color-white);
+  border-radius: var(--border-radius-default);
+  color: rgb(0, 17, 35);
+  margin: 0;
+  border: 0;
+  width: 100%;
+}
+.lux-input .lux-input-field input[data-v-f2a652b7]::-webkit-input-placeholder,
+.lux-input .lux-input-field textarea[data-v-f2a652b7]::-webkit-input-placeholder {
+  -webkit-font-smoothing: antialiased;
+  color: rgb(79.2156862745%, 80.5882352941%, 82.7450980392%);
+}
+.lux-input .lux-input-field input[data-v-f2a652b7]::-moz-placeholder,
+.lux-input .lux-input-field textarea[data-v-f2a652b7]::-moz-placeholder {
+  color: rgb(79.2156862745%, 80.5882352941%, 82.7450980392%);
+  -moz-osx-font-smoothing: grayscale;
+  opacity: 1;
+}
+.lux-input .lux-input-field input[data-v-f2a652b7]:hover,
+.lux-input .lux-input-field textarea[data-v-f2a652b7]:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 0.15rem;
+  text-decoration-color: var(--color-princeton-orange-on-white);
+}
+.lux-input .lux-input-field input[data-v-f2a652b7]:focus-visible,
+.lux-input .lux-input-field textarea[data-v-f2a652b7]:focus-visible {
+  outline: var(--color-princeton-orange-on-white) solid 0.25rem;
+  outline-offset: none;
+  box-shadow: none;
+}
+.lux-input .lux-input-field input[data-v-f2a652b7]:focus-within,
+.lux-input .lux-input-field textarea[data-v-f2a652b7]:focus-within {
+  text-decoration: underline;
+  text-decoration-color: var(--color-princeton-orange-on-white);
+}
+.lux-input .lux-input-field input[data-v-f2a652b7]:focus, .lux-input .lux-input-field input[data-v-f2a652b7]:hover,
+.lux-input .lux-input-field textarea[data-v-f2a652b7]:focus,
+.lux-input .lux-input-field textarea[data-v-f2a652b7]:hover {
+  text-decoration: none;
+}
+.lux-input .lux-input-field textarea[data-v-f2a652b7] {
+  resize: none;
+}
+.lux-input .lux-input-field[data-v-f2a652b7]:hover, .lux-input .lux-input-field[hover][data-v-f2a652b7] {
+  box-shadow: 0 1px 5px 0 rgba(0, 17, 35, 0.07), 0 0 0 1px rgb(60%, 62.6666666667%, 65.4901960784%);
+}
+.lux-input .lux-input-field[data-v-f2a652b7]:focus, .lux-input .lux-input-field[focus][data-v-f2a652b7] {
+  transition: box-shadow 0.2s ease;
+  box-shadow: inset 0 0 0 1px rgb(44, 110, 175), 0 0 0 1px rgb(44, 110, 175);
+  outline: 0;
+}
+.lux-input .lux-input-field[disabled][data-v-f2a652b7], .lux-input .lux-input-field.disabled[data-v-f2a652b7] {
+  box-shadow: inset 0 1px 0 0 color-mix(in srgb, var(--color-rich-black) 7%, transparent), 0 0 0 1px rgb(80%, 81.3333333333%, 82.7450980392%);
+  background: hsl(216.6666666667, 9.2783505155%, 122.9803921569%);
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+.lux-input .lux-input-field[disabled] input[data-v-f2a652b7],
+.lux-input .lux-input-field[disabled] textarea[data-v-f2a652b7], .lux-input .lux-input-field.disabled input[data-v-f2a652b7],
+.lux-input .lux-input-field.disabled textarea[data-v-f2a652b7] {
+  cursor: not-allowed;
+}
+.lux-input .small input[data-v-f2a652b7],
+.lux-input .small textarea[data-v-f2a652b7] {
+  padding: 7px 12px;
+  font-size: var(--font-size-small);
+}
+.lux-input .medium input[data-v-f2a652b7],
+.lux-input .medium textarea[data-v-f2a652b7] {
+  padding: 9px 16px;
+  font-size: var(--font-size-base);
+}
+.lux-input .large input[data-v-f2a652b7],
+.lux-input .large textarea[data-v-f2a652b7] {
+  padding: 11px 18px;
+  font-size: var(--font-size-large);
+}
+.lux-input .lux-error[data-v-f2a652b7] {
+  margin-top: var(--space-x-small);
+  font-size: var(--font-size-small);
+  color: var(--color-red);
+}
+.lux-input .lux-input-error[data-v-f2a652b7] {
+  border: 1px solid var(--color-red);
+}
+.lux-input .lux-helper[data-v-f2a652b7] {
+  margin-top: var(--space-x-small);
+  font-size: var(--font-size-small);
+  color: var(--color-grayscale-dark);
+  width: 100%;
+}
+.lux-has-icon input[data-v-f2a652b7] {
+  flex: 1;
+}
+.lux-has-icon .append-icon[data-v-f2a652b7] {
+  padding: var(--space-xx-small);
+  background-color: var(--color-white);
+  border-top-right-radius: var(--border-radius-default);
+  border-bottom-right-radius: var(--border-radius-default);
+}

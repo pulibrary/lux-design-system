@@ -1,0 +1,167 @@
+/* GLOBAL MIXINS
+--------------------------------------------- */
+/* AUTO SCALING FOR TYPE WITH MIN/MAX SIZES
+
+  @param {Number}  $responsive  - Viewport-based size
+  @param {Number}  $min         - Minimum font size (px)
+  @param {Number}  $max         - Maximum font size (px) (optional)
+
+  @param {Number}  $fallback    - Fallback for viewport-based units (optional)
+
+  @example SCSS - 5vw size, 35px min & 150px max size + 50px fallback:
+
+  @include responsive-font(5vw, 35px, 150px, 50px);
+*/
+/* GLOBAL FUNCTIONS
+--------------------------------------------- */
+/* GLOBAL MIXINS
+--------------------------------------------- */
+/* AUTO SCALING FOR TYPE WITH MIN/MAX SIZES
+
+  @param {Number}  $responsive  - Viewport-based size
+  @param {Number}  $min         - Minimum font size (px)
+  @param {Number}  $max         - Maximum font size (px) (optional)
+
+  @param {Number}  $fallback    - Fallback for viewport-based units (optional)
+
+  @example SCSS - 5vw size, 35px min & 150px max size + 50px fallback:
+
+  @include responsive-font(5vw, 35px, 150px, 50px);
+*/
+/* VUE DESIGN SYSTEM FOCUS AND HOVER HELPERS
+--------------------------------------------- */
+.lux-card {
+  font-family: var(--font-family-text);
+  line-height: var(--line-height-base);
+  background: var(--color-white);
+  box-shadow: var(--box-shadow-small);
+  color: var(--color-rich-black);
+  position: relative;
+}
+.lux-card:active {
+  cursor: move;
+}
+.lux-card:focus, .lux-card-selected {
+  box-shadow: var(--box-shadow-selected);
+}
+.lux-card-edited {
+  background: var(--color-princeton-orange-on-white);
+}
+.lux-card-disabled {
+  opacity: 0.2;
+  cursor: not-allowed;
+}
+.lux-card.small {
+  width: var(--card-width-small);
+}
+.lux-card.medium {
+  width: var(--card-width-medium);
+}
+.lux-card.large {
+  width: var(--card-width-large);
+}
+.lux-card .lux-text-style {
+  padding: 0 1rem 1rem 1rem;
+}
+.lux-card .lux-heading {
+  padding: 0 1rem;
+}
+.lux-card .lux-heading,
+.lux-card .lux-text-style,
+.lux-card .lux-media-image {
+  pointer-events: none;
+}
+.full-width {
+  width: 100%;
+  display: flex;
+  align-items: flex-start;
+  flex-flow: row wrap;
+}
+.full-width .lux-card-media + .lux-card-header {
+  padding-left: 0;
+}
+.full-width .lux-card-media + .lux-card-content,
+.full-width .lux-card-content:only-child {
+  flex: 1;
+}
+.full-width .lux-heading,
+.full-width .lux-text-style {
+  padding: 0;
+}
+@media (min-width: 600px) {
+.full-width .lux-card-header {
+    flex: 1;
+}
+}
+.lux-card a.lux-link {
+  color: var(--color-rich-black);
+  outline: 0;
+}
+.lux-card a.lux-link::after {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 1;
+  pointer-events: auto;
+  content: "";
+  background-color: rgba(0, 0, 0, 0);
+}
+.lux-card a.lux-link:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 0.15rem;
+  text-decoration-color: var(--color-princeton-orange-on-white);
+}
+.lux-card a.lux-link:focus-visible {
+  outline: var(--color-princeton-orange-on-white) solid 0.25rem;
+  outline-offset: none;
+  box-shadow: none;
+}
+.lux-card a.lux-link:focus-within {
+  text-decoration: underline;
+  text-decoration-color: var(--color-princeton-orange-on-white);
+}
+.lux-card a.lux-link:visited {
+  color: var(--color-rich-black);
+}
+.full-width {
+[data-v-d3ace9c3] .lux-card-content {
+    padding: 1rem;
+@media (min-width: 900px) {
+      padding: var(--space-base);
+}
+}
+}
+
+.lux-card-content[data-v-2df80e91] {
+  padding: 0 var(--space-small) var(--space-small);
+@media (min-width: 900px) {
+    padding: var(--space-base);
+}
+}
+
+.lux-heading[data-v-f8ba1e8e] {
+  margin-bottom: 0;
+}
+.lux-card-header {
+&[data-v-f8ba1e8e] {
+  padding: var(--space-small);
+  }
+@media (min-width: 900px) {
+    &[data-v-f8ba1e8e] {
+    padding: var(--space-base);
+    }
+}
+.lux-heading + .lux-text-style[data-v-f8ba1e8e] {
+    padding-top: var(--space-xx-small);
+}
+}
+
+.lux-card-media .lux-icon[data-v-70863029-s] {
+  padding: var(--space-small);
+@media (min-width: 900px) {
+    padding: var(--space-base);
+}
+}

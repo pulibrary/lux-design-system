@@ -1,0 +1,26 @@
+
+.lux-calendar {
+  border-radius: var(--border-radius-default);
+}
+.lux-highlight-today {
+  background-color: var(--color-bleu-de-france-darker);
+  color: var(--color-white);
+}
+.lux-highlight-selected {
+  background-color: var(--color-light-blue);
+  color: var(--color-gray-90);
+  border-radius: var(--border-radius-circle);
+  border: 1px solid var(--color-bleu-de-france-light);
+}
+td.lux-day {
+  height: var(--lux-cell-size);
+  width: var(--lux-cell-size);
+  text-align: center;
+}
+td:focus {
+  border: 0.25rem var(--color-princeton-orange-on-white) solid;
+}
+
+.lux-datepicker-input-group {
+  display: flex;
+}

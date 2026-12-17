@@ -1,0 +1,120 @@
+/* VUE DESIGN SYSTEM SPACING HELPERS
+--------------------------------------------- */
+/*
+  INSET-SPACE: For interface containers.
+  INSET-SQUISH-SPACE: For buttons, form elements, cells.
+  INLINE-SPACE: For things displayed inline.
+*/
+/* GLOBAL MIXINS
+--------------------------------------------- */
+/* AUTO SCALING FOR TYPE WITH MIN/MAX SIZES
+
+  @param {Number}  $responsive  - Viewport-based size
+  @param {Number}  $min         - Minimum font size (px)
+  @param {Number}  $max         - Maximum font size (px) (optional)
+
+  @param {Number}  $fallback    - Fallback for viewport-based units (optional)
+
+  @example SCSS - 5vw size, 35px min & 150px max size + 50px fallback:
+
+  @include responsive-font(5vw, 35px, 150px, 50px);
+*/
+/* GLOBAL FUNCTIONS
+--------------------------------------------- */
+.lux-autocomplete {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-x-small);
+  font-weight: var(--font-weight-regular);
+  font-family: var(--font-family-text);
+  font-size: var(--font-size-base);
+  line-height: var(--line-height-heading);
+  position: relative;
+  width: auto;
+}
+.lux-autocomplete.lux-input-expand {
+  width: 100%;
+}
+.lux-autocomplete label {
+  display: block;
+  font-size: var(--font-size-base);
+  color: rgb(20%, 25.3333333333%, 30.9803921569%);
+}
+.lux-autocomplete label.lux-hidden {
+  position: absolute !important;
+  left: 0;
+  clip: rect(1px, 1px, 1px, 1px) !important;
+  overflow: hidden !important;
+  height: 1px !important;
+  width: 1px !important;
+  padding: 0 !important;
+  border: 0 !important;
+}
+.lux-autocomplete input {
+  padding: 8px 16px 9px;
+  appearance: none;
+  -webkit-appearance: none;
+  background: var(--color-white);
+  border-radius: var(--border-radius-default);
+  border: 0;
+  color: rgb(0, 17, 35);
+  font-family: var(--font-family-text);
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-regular);
+  line-height: var(--line-height-heading);
+  margin: 0;
+  transition: all 0.2s ease;
+  width: 100%;
+}
+.lux-autocomplete input::-webkit-input-placeholder {
+  -webkit-font-smoothing: antialiased;
+  color: rgb(79.2156862745%, 80.5882352941%, 82.7450980392%);
+}
+.lux-autocomplete input::-moz-placeholder {
+  color: rgb(79.2156862745%, 80.5882352941%, 82.7450980392%);
+  -moz-osx-font-smoothing: grayscale;
+  opacity: 1;
+}
+.lux-autocomplete input:hover, .lux-autocomplete input[hover] {
+  box-shadow: 0 1px 5px 0 color-mix(in srgb, var(--color-rich-black) 7%, transparent), 0 0 0 1px rgb(60%, 62.6666666667%, 65.4901960784%);
+}
+.lux-autocomplete input:focus, .lux-autocomplete input[focus] {
+  transition: box-shadow 0.2s ease;
+  box-shadow: inset 0 0 0 1px var(--color-bleu-de-france), 0 0 0 1px var(--color-bleu-de-france);
+  outline: 0;
+}
+.lux-autocomplete-input {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+  background: var(--color-white);
+  border-radius: var(--border-radius-default);
+  box-shadow: inset 0 1px 0 0 color-mix(in srgb, var(--color-rich-black) 7%, transparent), 0 0 0 1px rgb(80%, 81.3333333333%, 82.7450980392%);
+}
+.lux-autocomplete-results {
+  padding: 0;
+  margin: 0;
+  border: 1px solid var(--color-gray-10);
+  height: 120px;
+  overflow: auto;
+  color: rgb(0, 17, 35);
+  font-family: var(--font-family-text);
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-regular);
+  line-height: var(--line-height-heading);
+  position: absolute;
+  background: white;
+  width: 100%;
+  z-index: 999;
+}
+.lux-autocomplete-result {
+  list-style: none;
+  text-align: left;
+  padding: 4px 2px;
+  cursor: pointer;
+}
+.lux-autocomplete-result.is-active,
+.lux-autocomplete-result:hover {
+  background: var(--color-grayscale-light);
+  color: var(--color-rich-black);
+}

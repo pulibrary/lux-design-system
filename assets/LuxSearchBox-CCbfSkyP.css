@@ -1,0 +1,87 @@
+/* GLOBAL MIXINS
+--------------------------------------------- */
+/* AUTO SCALING FOR TYPE WITH MIN/MAX SIZES
+
+  @param {Number}  $responsive  - Viewport-based size
+  @param {Number}  $min         - Minimum font size (px)
+  @param {Number}  $max         - Maximum font size (px) (optional)
+
+  @param {Number}  $fallback    - Fallback for viewport-based units (optional)
+
+  @example SCSS - 5vw size, 35px min & 150px max size + 50px fallback:
+
+  @include responsive-font(5vw, 35px, 150px, 50px);
+*/
+/* GLOBAL FUNCTIONS
+--------------------------------------------- */
+/* GLOBAL MIXINS
+--------------------------------------------- */
+/* AUTO SCALING FOR TYPE WITH MIN/MAX SIZES
+
+  @param {Number}  $responsive  - Viewport-based size
+  @param {Number}  $min         - Minimum font size (px)
+  @param {Number}  $max         - Maximum font size (px) (optional)
+
+  @param {Number}  $fallback    - Fallback for viewport-based units (optional)
+
+  @example SCSS - 5vw size, 35px min & 150px max size + 50px fallback:
+
+  @include responsive-font(5vw, 35px, 150px, 50px);
+*/
+.lux-search-box[data-v-07f43295] {
+  box-sizing: border-box;
+  display: flex;
+  background: var(--color-white);
+  margin-bottom: 1rem;
+  border: 2px solid #212529;
+}
+.lux-search-box.rounded[data-v-07f43295] {
+  border-radius: 3rem;
+}
+.lux-search-box.rounded[data-v-07f43295] .lux-button {
+  border-radius: 0 3rem 3rem 0;
+}
+.lux-search-box[data-v-07f43295]:hover, .lux-search-box[hover][data-v-07f43295] {
+  box-shadow: 0 1px 5px 0 rgba(0, 17, 35, 0.07), 0 0 0 1px rgb(60%, 62.6666666667%, 65.4901960784%);
+}
+.lux-search-box[data-v-07f43295] .lux-input-field {
+  border: 0;
+  box-shadow: initial;
+  width: 100%;
+}
+.lux-search-box[data-v-07f43295] .lux-input-field:hover, .lux-search-box[data-v-07f43295] .lux-input-field[hover] {
+  box-shadow: initial;
+}
+.lux-search-box[data-v-07f43295] .lux-input {
+  flex: 1;
+  margin-bottom: 0;
+  padding: 0.375rem 0.75rem;
+}
+.lux-search-box[data-v-07f43295] .lux-input input {
+  font-size: 1.5rem;
+  border-top-right-radius: 0;
+  border-bottom-right-radius: 0;
+  border-top-left-radius: 0;
+  border-bottom-left-radius: 0;
+}
+.lux-search-box[data-v-07f43295] div.lux-input {
+  height: 3rem;
+}
+.lux-search-box[data-v-07f43295] input.lux-input {
+  height: 2.25rem;
+}
+.lux-search-box[data-v-07f43295] .default-button {
+  background-color: transparent;
+  padding: 12px 15px;
+}
+.lux-search-box[data-v-07f43295] .lux-button {
+  margin: 0;
+}
+.lux-search-box[data-v-07f43295] .lux-button.lux-icon {
+  background: var(--color-white);
+  padding: 2px;
+}
+.lux-search-box[data-v-07f43295] .lux-button svg {
+  height: max(24px, 1.5rem);
+  width: max(24px, 1.5rem);
+}

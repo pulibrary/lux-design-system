@@ -1,0 +1,19 @@
+
+.lux-flex-container {
+&[data-v-ff6365ae] {
+  padding: 0 1rem 1rem 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  width: 100%;
+}
+&.start[data-v-ff6365ae] {
+    justify-content: flex-start;
+}
+&.center[data-v-ff6365ae] {
+    justify-content: center;
+}
+&.end[data-v-ff6365ae] {
+    justify-content: flex-end;
+}
+}

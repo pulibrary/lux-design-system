@@ -1,0 +1,172 @@
+/* VUE DESIGN SYSTEM SPACING HELPERS
+--------------------------------------------- */
+/*
+  INSET-SPACE: For interface containers.
+  INSET-SQUISH-SPACE: For buttons, form elements, cells.
+  INLINE-SPACE: For things displayed inline.
+*/
+/* GLOBAL MIXINS
+--------------------------------------------- */
+/* AUTO SCALING FOR TYPE WITH MIN/MAX SIZES
+
+  @param {Number}  $responsive  - Viewport-based size
+  @param {Number}  $min         - Minimum font size (px)
+  @param {Number}  $max         - Maximum font size (px) (optional)
+
+  @param {Number}  $fallback    - Fallback for viewport-based units (optional)
+
+  @example SCSS - 5vw size, 35px min & 150px max size + 50px fallback:
+
+  @include responsive-font(5vw, 35px, 150px, 50px);
+*/
+/* GLOBAL FUNCTIONS
+--------------------------------------------- */
+/* GLOBAL MIXINS
+--------------------------------------------- */
+/* AUTO SCALING FOR TYPE WITH MIN/MAX SIZES
+
+  @param {Number}  $responsive  - Viewport-based size
+  @param {Number}  $min         - Minimum font size (px)
+  @param {Number}  $max         - Maximum font size (px) (optional)
+
+  @param {Number}  $fallback    - Fallback for viewport-based units (optional)
+
+  @example SCSS - 5vw size, 35px min & 150px max size + 50px fallback:
+
+  @include responsive-font(5vw, 35px, 150px, 50px);
+*/
+/* VUE DESIGN SYSTEM FOCUS AND HOVER HELPERS
+--------------------------------------------- */
+.lux-creative-commons-statement[data-v-5774a018] {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+  font-family: var(--font-family-heading);
+  font-size: var(--font-size-base);
+  line-height: var(--line-height-heading);
+}
+.lux-creative-commons-statement .shade[data-v-5774a018] {
+  color: var(--color-white);
+  background: var(--color-grayscale-darker);
+}
+.lux-creative-commons-statement[data-v-5774a018] .lux-link {
+  box-shadow: none;
+}
+.lux-creative-commons-statement a[data-v-5774a018] {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.lux-creative-commons-statement.dark[data-v-5774a018] {
+  color: var(--color-white);
+  background: var(--color-gray-100);
+}
+.lux-creative-commons-statement.dark a[data-v-5774a018] {
+  color: var(--color-white);
+  background: var(--color-gray-100);
+}
+.lux-creative-commons-statement.dark a[data-v-5774a018]:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 0.15rem;
+  text-decoration-color: var(--color-princeton-orange-on-black);
+}
+.lux-creative-commons-statement.dark a[data-v-5774a018]:focus-visible {
+  outline: var(--color-princeton-orange-on-black) solid 0.25rem;
+  outline-offset: none;
+  box-shadow: none;
+}
+.lux-creative-commons-statement.dark a[data-v-5774a018]:focus-within {
+  text-decoration: underline;
+  text-decoration-color: var(--color-princeton-orange-on-black);
+}
+.lux-creative-commons-statement.shade[data-v-5774a018] {
+  color: var(--color-white);
+  background: var(--color-grayscale-darker);
+}
+.lux-creative-commons-statement.shade a[data-v-5774a018] {
+  color: var(--color-white);
+  background: var(--color-grayscale-darker);
+}
+.lux-creative-commons-statement.shade a[data-v-5774a018]:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 0.15rem;
+  text-decoration-color: var(--color-princeton-orange-on-black);
+}
+.lux-creative-commons-statement.shade a[data-v-5774a018]:focus-visible {
+  outline: var(--color-princeton-orange-on-black) solid 0.25rem;
+  outline-offset: none;
+  box-shadow: none;
+}
+.lux-creative-commons-statement.shade a[data-v-5774a018]:focus-within {
+  text-decoration: underline;
+  text-decoration-color: var(--color-princeton-orange-on-black);
+}
+.lux-creative-commons-statement.light[data-v-5774a018] {
+  color: var(--color-rich-black);
+  background: var(--color-white);
+}
+.lux-creative-commons-statement.light a[data-v-5774a018] {
+  color: var(--color-rich-black);
+  background: var(--color-white);
+}
+.lux-creative-commons-statement.light a[data-v-5774a018]:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 0.15rem;
+  text-decoration-color: var(--color-princeton-orange-on-white);
+}
+.lux-creative-commons-statement.light a[data-v-5774a018]:focus-visible {
+  outline: var(--color-princeton-orange-on-white) solid 0.25rem;
+  outline-offset: none;
+  box-shadow: none;
+}
+.lux-creative-commons-statement.light a[data-v-5774a018]:focus-within {
+  text-decoration: underline;
+  text-decoration-color: var(--color-princeton-orange-on-white);
+}/* VUE DESIGN SYSTEM SPACING HELPERS
+--------------------------------------------- */
+/*
+  INSET-SPACE: For interface containers.
+  INSET-SQUISH-SPACE: For buttons, form elements, cells.
+  INLINE-SPACE: For things displayed inline.
+*/
+/* GLOBAL MIXINS
+--------------------------------------------- */
+/* AUTO SCALING FOR TYPE WITH MIN/MAX SIZES
+
+  @param {Number}  $responsive  - Viewport-based size
+  @param {Number}  $min         - Minimum font size (px)
+  @param {Number}  $max         - Maximum font size (px) (optional)
+
+  @param {Number}  $fallback    - Fallback for viewport-based units (optional)
+
+  @example SCSS - 5vw size, 35px min & 150px max size + 50px fallback:
+
+  @include responsive-font(5vw, 35px, 150px, 50px);
+*/
+/* GLOBAL FUNCTIONS
+--------------------------------------------- */
+/* VUE DESIGN SYSTEM FOCUS AND HOVER HELPERS
+--------------------------------------------- */
+.lux-university-footer-creative-commons[data-v-b2a6d018] {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+  background: var(--color-gray-100);
+  padding: 1rem;
+}
+.lux-footer-creative-commons-content[data-v-b2a6d018] {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-items: center;
+  justify-content: center;
+  padding: 0rem 1rem 0rem 1rem;
+  gap: 0.3rem;
+}
+@media (min-width: 900px) {
+.lux-footer-creative-commons-content[data-v-b2a6d018] {
+    max-width: 1440px;
+}
+}

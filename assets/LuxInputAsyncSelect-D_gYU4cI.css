@@ -1,0 +1,22 @@
+
+.autocomplete-container {
+  position: relative;
+.lux-autocomplete-input {
+    border: none;
+    box-shadow: none;
+}
+input {
+    padding-right: var(--space-large);
+    border-radius: 8px;
+    border: 1px solid var(--Neutral-Medium-Gray, #d0d0d0);
+    background: var(--Neutral-White, #fff);
+}
+input::placeholder {
+    color: var(--color-gray-80);
+}
+}
+.search-icon {
+  position: absolute;
+  top: calc(100% - 36px);
+  right: var(--space-x-small);
+}
