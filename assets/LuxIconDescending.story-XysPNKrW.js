@@ -1,0 +1,70 @@
+import { t as _plugin_vue_export_helper_default } from "./_plugin-vue_export-helper-Oj7U5EUj.js";
+import { t as LuxIconDescending_default } from "./LuxIconDescending-GLhpUQl1.js";
+import { t as LuxIconBase_default } from "./LuxIconBase-CgBzMIo0.js";
+import { Ft as openBlock, Jt as withCtx, bt as createVNode, mt as createBlock, zt as resolveComponent } from "./vendor-ogurhM8n.js";
+// src/components/icons/LuxIconDescending.story.vue?vue&type=docs&index=0&lang.md
+var LuxIconDescending_story_vue_vue_type_docs_index_0_lang_default = (Comp) => {
+	Comp.doc = "<div class=\"__histoire-code\"><pre class=\"shiki github-dark\" style=\"background-color:#24292e;color:#e1e4e8\" tabindex=\"0\"><code><span class=\"line\"><span>&#x3C;lux-icon-base width=\"16\" height=\"16\" icon-name=\"Add Item\"></span></span>\n<span class=\"line\"><span>        &#x3C;lux-icon-descending>&#x3C;/lux-icon-descending></span></span>\n<span class=\"line\"><span>      &#x3C;/lux-icon-base></span></span>\n<span class=\"line\"><span>&#x3C;lux-icon-base icon-name=\"Add Item\"></span></span>\n<span class=\"line\"><span>        &#x3C;lux-icon-descending>&#x3C;/lux-icon-descending></span></span>\n<span class=\"line\"><span>      &#x3C;/lux-icon-base></span></span>\n<span class=\"line\"><span>&#x3C;lux-icon-base width=\"30\" height=\"30\" icon-name=\"Add Item\" icon-color=\"red\"></span></span>\n<span class=\"line\"><span>        &#x3C;lux-icon-descending>&#x3C;/lux-icon-descending></span></span>\n<span class=\"line\"><span>      &#x3C;/lux-icon-base></span></span>\n<span class=\"line\"><span></span></span></code></pre>\n</div>\n";
+};
+// src/components/icons/LuxIconDescending.story.vue
+var _sfc_main = {
+	__name: "LuxIconDescending.story",
+	setup(__props, { expose: __expose }) {
+		__expose();
+		const __returned__ = {
+			LuxIconDescending: LuxIconDescending_default,
+			LuxIconBase: LuxIconBase_default
+		};
+		Object.defineProperty(__returned__, "__isScriptSetup", {
+			enumerable: false,
+			value: true
+		});
+		return __returned__;
+	}
+};
+function _sfc_render(_ctx, _cache, $props, $setup, $data, $options) {
+	const _component_Variant = resolveComponent("Variant");
+	const _component_Story = resolveComponent("Story");
+	return openBlock(), createBlock(_component_Story, {
+		title: "Icons/LuxIconDescending",
+		layout: { type: "grid" }
+	}, {
+		default: withCtx(() => [
+			createVNode(_component_Variant, { title: "you can pass in a smaller width and height as pr…" }, {
+				default: withCtx(() => [createVNode($setup["LuxIconBase"], {
+					width: "16",
+					height: "16",
+					"icon-name": "Add Item"
+				}, {
+					default: withCtx(() => [createVNode($setup["LuxIconDescending"])]),
+					_: 1
+				})]),
+				_: 1
+			}),
+			createVNode(_component_Variant, { title: "or you can use the default, which is 18" }, {
+				default: withCtx(() => [createVNode($setup["LuxIconBase"], { "icon-name": "Add Item" }, {
+					default: withCtx(() => [createVNode($setup["LuxIconDescending"])]),
+					_: 1
+				})]),
+				_: 1
+			}),
+			createVNode(_component_Variant, { title: "or make it a little bigger too, with colors :)" }, {
+				default: withCtx(() => [createVNode($setup["LuxIconBase"], {
+					width: "30",
+					height: "30",
+					"icon-name": "Add Item",
+					"icon-color": "red"
+				}, {
+					default: withCtx(() => [createVNode($setup["LuxIconDescending"])]),
+					_: 1
+				})]),
+				_: 1
+			})
+		]),
+		_: 1
+	});
+}
+if (typeof LuxIconDescending_story_vue_vue_type_docs_index_0_lang_default === "function") LuxIconDescending_story_vue_vue_type_docs_index_0_lang_default(_sfc_main);
+var LuxIconDescending_story_default = /*#__PURE__*/ _plugin_vue_export_helper_default(_sfc_main, [["render", _sfc_render], ["__file", "/Users/christinachortaria/apps_team/historie/lux-design-system/src/components/icons/LuxIconDescending.story.vue"]]);
+_sfc_main.__file = "src/components/icons/LuxIconDescending.story.vue";
+export { LuxIconDescending_story_default as default };
