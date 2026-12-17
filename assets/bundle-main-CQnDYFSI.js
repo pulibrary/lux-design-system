@@ -556,7 +556,7 @@ function subscribeSource(listener) {
 //#endregion
 //#region ../../../../../__resolved__virtual:$histoire-build-info
 var buildInfo = {
-	"builtAt": "2026-12-17T17:43:43.696Z",
+	"builtAt": "2026-12-17T18:22:48.541Z",
 	"version": "7.17.1",
 	"commit": "b6a3ee6eddb5db7aa6290002cb9d6c75488a265d",
 	"branch": "vue3-historie"
