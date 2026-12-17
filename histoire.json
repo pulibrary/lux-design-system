@@ -3101,18 +3101,18 @@
   ],
   "markdownFiles": [],
   "buildInfo": {
-    "builtAt": "2026-12-17T18:22:48.541Z",
+    "builtAt": "2026-12-17T18:25:52.741Z",
     "version": "7.17.1",
     "commit": "b6a3ee6eddb5db7aa6290002cb9d6c75488a265d",
     "branch": "vue3-historie"
   },
   "capture": {
     "schemaVersion": 1,
-    "base": "/",
+    "base": "/lux-design-system/",
     "defaultColorScheme": "auto",
     "backgroundColor": "transparent",
     "textDirection": "ltr",
     "globals": {},
-    "buildId": "2620b5ea15a541287bf196dfe63452632ffc5f1f6a5e43aa5a90b45bc57ddd51"
+    "buildId": "12b5c58b733692e994252fbba0cfeae090a56746bcbae2ba3185d975ef5fa070"
   }
 }
