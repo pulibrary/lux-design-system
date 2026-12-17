@@ -559,9 +559,9 @@ function subscribeSource(listener) {
 //#endregion
 //#region ../../../../../__resolved__virtual:$histoire-build-info
 var buildInfo = {
-	"builtAt": "2026-12-17T18:25:52.741Z",
+	"builtAt": "2026-12-17T18:35:27.175Z",
 	"version": "7.17.1",
-	"commit": "b6a3ee6eddb5db7aa6290002cb9d6c75488a265d",
+	"commit": "985e704a699a9cb536be7d6b13a1bc442590ce2b",
 	"branch": "vue3-historie"
 };
 var handlers$1 = /* @__PURE__ */ new Set();
