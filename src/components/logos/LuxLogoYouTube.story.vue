@@ -1,5 +1,5 @@
 <template>
-  <Story title="LuxLogoYouTube" :layout="{ type: 'grid' }">
+  <Story title="Logos/LuxLogoYouTube" :layout="{ type: 'grid' }">
     <Variant title="Example 1">
       <lux-logo-you-tube></lux-logo-you-tube>
     </Variant>

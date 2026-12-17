@@ -1,5 +1,5 @@
 <template>
-  <Story title="LuxLogoFriends" :layout="{ type: 'grid' }">
+  <Story title="Logos/LuxLogoFriends" :layout="{ type: 'grid' }">
     <Variant title="Example 1">
       <lux-logo-friends></lux-logo-friends>
     </Variant>

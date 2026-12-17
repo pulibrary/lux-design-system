@@ -1,5 +1,5 @@
 <template>
-  <Story title="LuxLogoFacebook" :layout="{ type: 'grid' }">
+  <Story title="Logos/LuxLogoFacebook" :layout="{ type: 'grid' }">
     <Variant title="Example 1">
       <lux-logo-facebook></lux-logo-facebook>
     </Variant>

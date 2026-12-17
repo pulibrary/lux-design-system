@@ -1,5 +1,5 @@
 <template>
-  <Story title="LuxLogoUniversityWhite" :layout="{ type: 'grid' }">
+  <Story title="Logos/LuxLogoUniversityWhite" :layout="{ type: 'grid' }">
     <Variant title="background-color:#000000">
       <lux-logo-university-white style="background-color: #000000"></lux-logo-university-white>
     </Variant>

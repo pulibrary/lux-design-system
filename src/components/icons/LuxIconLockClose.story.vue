@@ -1,5 +1,5 @@
 <template>
-  <Story title="LuxIconLockClose" :layout="{ type: 'grid' }">
+  <Story title="Icons/LuxIconLockClose" :layout="{ type: 'grid' }">
     <Variant title="you can pass in a smaller width and height as pr…">
       <lux-icon-base width="12" height="12" icon-name="Closed Lock">
         <lux-icon-lock-close></lux-icon-lock-close>

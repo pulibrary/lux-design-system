@@ -1,5 +1,5 @@
 <template>
-  <Story title="LuxIconCreativeCommons" :layout="{ type: 'grid' }">
+  <Story title="Icons/LuxIconCreativeCommons" :layout="{ type: 'grid' }">
     <Variant title="creative-commons">
       <lux-icon-base width="30" height="30" icon-name="creative-commons">
         <lux-icon-creative-commons></lux-icon-creative-commons>

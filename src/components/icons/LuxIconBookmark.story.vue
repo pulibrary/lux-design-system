@@ -1,5 +1,5 @@
 <template>
-  <Story title="LuxIconBookmark" :layout="{ type: 'grid' }">
+  <Story title="Icons/LuxIconBookmark" :layout="{ type: 'grid' }">
     <Variant title="you can pass in a smaller width and height as pr…">
       <lux-icon-base width="12" height="12" icon-name="bookmark">
         <lux-icon-bookmark></lux-icon-bookmark>

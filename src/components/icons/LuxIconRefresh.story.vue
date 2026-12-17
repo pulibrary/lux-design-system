@@ -1,5 +1,5 @@
 <template>
-  <Story title="LuxIconRefresh" :layout="{ type: 'grid' }">
+  <Story title="Icons/LuxIconRefresh" :layout="{ type: 'grid' }">
     <Variant title="you can pass in a smaller width and height as pr…">
       <lux-icon-base width="12" height="12" icon-name="refresh">
         <lux-icon-refresh></lux-icon-refresh>
