@@ -31,6 +31,7 @@
 import "../assets/styles/reset.css"
 import "../assets/styles/stack.css"
 import "../assets/styles/variables.css"
+import "v-calendar/style.css"
 import LuxDatePicker from "./LuxDatePicker.vue"
 </script>
 
