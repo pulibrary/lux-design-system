@@ -3101,9 +3101,9 @@
   ],
   "markdownFiles": [],
   "buildInfo": {
-    "builtAt": "2026-12-17T17:10:27.673Z",
+    "builtAt": "2026-12-17T17:43:43.696Z",
     "version": "7.17.1",
-    "commit": "f31ecbf0cf92c4d87fa46eac3cba3d3305ca801c",
+    "commit": "b6a3ee6eddb5db7aa6290002cb9d6c75488a265d",
     "branch": "vue3-historie"
   },
   "capture": {
@@ -3113,6 +3113,6 @@
     "backgroundColor": "transparent",
     "textDirection": "ltr",
     "globals": {},
-    "buildId": "caa63eefdde34f550e8e931165093731d5244336510f09dd23c3e48d187cd1ff"
+    "buildId": "c6a358906d3ebbc96e309e236b8fcc2d71531c8eabe8d094c2a424ecab04f5c6"
   }
 }

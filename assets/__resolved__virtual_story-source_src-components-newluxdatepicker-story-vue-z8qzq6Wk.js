@@ -1,4 +1,0 @@
-//#region ../../../../__resolved__virtual:story-source:src-components-newluxdatepicker-story-vue
-var __resolved__virtual_story_source_src_components_newluxdatepicker_story_vue_default = "<template>\n  <Story title=\"NewLuxDatePicker\" :layout=\"{ type: 'grid' }\">\n    <Variant title=\"Presentation date\">\n      <new-lux-date-picker label=\"Presentation date\"></new-lux-date-picker>\n    </Variant>\n  </Story>\n</template>\n\n<script setup>\nimport \"../assets/styles/reset.css\"\nimport \"../assets/styles/stack.css\"\nimport \"../assets/styles/variables.css\"\nimport NewLuxDatePicker from \"./NewLuxDatePicker.vue\"\n<\/script>\n\n<docs lang=\"md\">\n```\n<new-lux-date-picker label=\"Presentation date\"></new-lux-date-picker>\n```\n</docs>\n";
-//#endregion
-export { __resolved__virtual_story_source_src_components_newluxdatepicker_story_vue_default as default };
