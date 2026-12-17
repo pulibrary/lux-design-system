@@ -3101,10 +3101,10 @@
   ],
   "markdownFiles": [],
   "buildInfo": {
-    "builtAt": "2026-12-17T23:10:03.020Z",
+    "builtAt": "2026-12-17T23:10:57.555Z",
     "version": "7.17.1",
-    "commit": "1d58c6ded93d8751e893621d3dbc893848b80069",
-    "branch": "main"
+    "commit": "6f7c945799c05e011fe16c8daaafb6ae0bd0b5d2",
+    "branch": "sandbergja-patch-2"
   },
   "capture": {
     "schemaVersion": 1,
@@ -3113,6 +3113,6 @@
     "backgroundColor": "transparent",
     "textDirection": "ltr",
     "globals": {},
-    "buildId": "69a3058334b53a2d0f8f4c1f031b8fb532101d17914d0571d7cc81d1dc9f5417"
+    "buildId": "197ac8fae9ef31315f7475377ab11b1d686c9d80d5ee41901648408f3ea06a81"
   }
 }
