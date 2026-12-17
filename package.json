@@ -26,7 +26,7 @@
     "build": "vite build",
     "test": "TZ=UTC vitest",
     "lint": "eslint --ext .mjs,.js,.vue . --fix",
-    "deploy": "HISTOIRE_BASE=/lux-design-system/ npm run story:build && gh-pages -d .histoire/dist",
+    "deploy": "HISTOIRE_BASE=/lux-design-system/ npm run story:build && gh-pages -d --nojekyll .histoire/dist",
     "release": "npm run build && np && npm run deploy",
     "styleguide": "npm run design_tokens:docs:build && vue-cli-service styleguidist",
     "styleguide:build": "npm run design_tokens:docs:build && vue-cli-service styleguidist:build",
