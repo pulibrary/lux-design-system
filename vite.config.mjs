@@ -6,7 +6,7 @@ import copy from "rollup-plugin-copy"
 export const vueDocsPlugin = {
   name: "vue-docs",
   transform(code, id) {
-    if (!/vue&type=docs/.test(id)) return
+    if (!/vue&type=docs/.test(id) || /\.story\.vue\?vue&type=docs/.test(id)) return
     return `export default ''`
   },
 }
